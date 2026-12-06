@@ -8,9 +8,9 @@ import 'package:magic_pinecone_course_demo/features/course_selection/data/course
 void main() {
   test('static course URLs use current semester branch', () {
     expect(staticRemoteCoursesUrl, contains('/magic-pinecone-lite/'));
-    expect(staticRemoteCoursesUrl, contains('/115-1/courses.json'));
+    expect(staticRemoteCoursesUrl, contains('/115-2/courses.json'));
     expect(staticRemoteCourseDetailsBaseUrl, contains('/magic-pinecone-lite/'));
-    expect(staticRemoteCourseDetailsBaseUrl, contains('/115-1/detail'));
+    expect(staticRemoteCourseDetailsBaseUrl, contains('/115-2/detail'));
   });
 
   test('StaticRemoteCourseRepository filters and paginates courses', () async {
