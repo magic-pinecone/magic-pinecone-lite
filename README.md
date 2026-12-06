@@ -39,7 +39,7 @@ Generated data is published to dedicated branches and consumed directly through 
   https://raw.githubusercontent.com/magic-pinecone/magic-pinecone-lite/<semester>/detail/<serial_no>.json
   ```
 
-- Scholarship and part-time job data:
+- Scholarship and part-time job data (paused: school systems currently block WAN access, so this branch is not updated):
   ```text
   https://raw.githubusercontent.com/magic-pinecone/magic-pinecone-lite/data-scholarship/scholarships.json
   ```
@@ -73,7 +73,6 @@ The scraper writes generated files to `dist/`:
 - `dist/semester.txt`
 - `dist/courses.json`
 - `dist/detail/<serial_no>.json`
-- `dist/scholarships.json`
 
 ## Deployment
 

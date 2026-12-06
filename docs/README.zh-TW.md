@@ -33,7 +33,7 @@ Magic Pinecone Lite（神奇松果 Lite）是目前的試行版本，聚焦於�
   https://raw.githubusercontent.com/magic-pinecone/magic-pinecone-lite/<semester>/detail/<serial_no>.json
   ```
 
-- 獎助學金與工讀資訊：
+- 獎助學金與工讀資訊（暫停：學校系統目前暫停校外連線，此分支不再更新）：
   ```text
   https://raw.githubusercontent.com/magic-pinecone/magic-pinecone-lite/data-scholarship/scholarships.json
   ```
@@ -67,7 +67,6 @@ uv run python scripts/fetch_data.py
 - `dist/semester.txt`
 - `dist/courses.json`
 - `dist/detail/<serial_no>.json`
-- `dist/scholarships.json`
 
 ## 部署
 
