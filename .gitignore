@@ -9,9 +9,18 @@
 __pycache__/
 *.py[cod]
 *$py.class
-.antigravitycli
 
 # Databases
 db/
 dist/
 
+# AI agents / tooling
+.codegraph/
+.antigravitycli
+.claude/
+.cursor/
+.codex/
+.gemini/
+.windsurf/
+.continue/
+.aider*
