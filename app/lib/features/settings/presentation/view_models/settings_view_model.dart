@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:magic_pinecone_course_demo/core/app/app_theme.dart';
 import 'package:magic_pinecone_course_demo/features/settings/data/settings_repository.dart';
 import 'package:magic_pinecone_course_demo/features/settings/models/settings_models.dart';

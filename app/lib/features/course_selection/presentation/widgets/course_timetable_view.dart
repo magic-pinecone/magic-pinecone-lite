@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:magic_pinecone_course_demo/features/course_selection/models/course_schedule_models.dart';
 import 'package:magic_pinecone_course_demo/features/course_selection/presentation/course_selection_layout.dart';
 import 'package:magic_pinecone_course_demo/features/course_selection/presentation/widgets/calendar_item.dart';

@@ -1,8 +1,7 @@
 import 'dart:async';
 
 import 'package:dio/dio.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart' show ScrollCacheExtent;
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:magic_pinecone_course_demo/core/widgets/owned_change_notifier_builder.dart';
 import 'package:magic_pinecone_course_demo/features/course_selection/data/course_repository.dart';
