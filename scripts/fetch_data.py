@@ -366,20 +366,8 @@ async def main():
     logger.info("Starting synchronization scrape process...")
     os.makedirs("dist", exist_ok=True)
     
-    # 1. Fetch Scholarship Data
-    logger.info("Fetching scholarships and part-time jobs...")
-    try:
-        scholarships = await fetch_scholarship_data()
-        scholarship_payload = {
-            "last_updated": datetime.now(timezone.utc).isoformat(),
-            "scholarships": scholarships
-        }
-        with open("dist/scholarships.json", "w", encoding="utf-8") as f:
-            json.dump(scholarship_payload, f, ensure_ascii=False, indent=2)
-        logger.info(f"Successfully saved {len(scholarships)} scholarship records.")
-    except Exception as e:
-        logger.error(f"Error fetching scholarships: {e}")
-        raise
+    # Scholarship fetch paused: school systems blocked WAN access. Re-enable by
+    # calling fetch_scholarship_data() and restoring the sync.yml deploy step.
 
     # 2. Fetch Course Data
     logger.info("Fetching colleges and departments...")

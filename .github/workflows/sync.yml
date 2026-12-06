@@ -36,20 +36,6 @@ jobs:
       - name: Run Scraper Script
         run: uv run python scripts/fetch_data.py
 
-      - name: Deploy Scholarship to separate branch
-        run: |
-          mkdir -p dist-scholarship
-          cp dist/scholarships.json dist-scholarship/
-          cd dist-scholarship
-          git init
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -b data-scholarship
-          git add .
-          git commit -m "Update scholarship data: $(date -u +'%Y-%m-%d %H:%M:%S UTC')"
-          git remote add origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
-          git push -f origin data-scholarship
-
       - name: Deploy Courses to semester branch
         run: |
           SEMESTER=$(cat dist/semester.txt)
@@ -57,7 +43,6 @@ jobs:
 
           # Remove files we don't want in the course branch
           rm -f dist/semester.txt
-          rm -f dist/scholarships.json
 
           cd dist
           git init
