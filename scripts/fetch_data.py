@@ -24,9 +24,13 @@ COURSE_HEADER = {
 DETAIL_URL_TEMPLATE = "https://cis.ncu.edu.tw/Course/main/support/courseDetail.html?crs={}"
 SCHOLARSHIP_URL = 'https://cis.ncu.edu.tw/Scholarship/'
 
+def ncu_client() -> httpx.AsyncClient:
+    # NCU servers drop connections from CI intermittently; transport retries only cover connect failures.
+    return httpx.AsyncClient(transport=httpx.AsyncHTTPTransport(verify=False, retries=3), timeout=15.0)
+
 async def fetch_colleges_with_departments():
     colleges = []
-    async with httpx.AsyncClient(verify=False) as client:
+    async with ncu_client() as client:
         response = await client.get('https://cis.ncu.edu.tw/Course/main/query/byUnion', headers=COURSE_HEADER)
         response.raise_for_status()
 
@@ -64,7 +68,7 @@ async def fetch_colleges_with_departments():
 
 async def fetch_course_bases(department_code: str, department_name: str, college_name: str):
     courses = []
-    async with httpx.AsyncClient(verify=False) as client:
+    async with ncu_client() as client:
         response = await client.get(COURSE_REMOTE_URL, headers=COURSE_HEADER, params={"id": department_code})
         if response.status_code != 200:
             return courses
@@ -115,7 +119,7 @@ async def fetch_course_bases(department_code: str, department_name: str, college
 async def fetch_all_course_extras():
     course_extras = {}
     page_no = 1
-    async with httpx.AsyncClient(verify=False) as client:
+    async with ncu_client() as client:
         while True:
             response = await client.get(
                 'https://cis.ncu.edu.tw/Course/main/query/byKeywords',
@@ -252,7 +256,7 @@ async def fetch_course_detail(client: httpx.AsyncClient, serial_no: str, semapho
 
 async def fetch_scholarship_data():
     results = []
-    async with httpx.AsyncClient(verify=False) as client:
+    async with ncu_client() as client:
         response = await client.get(SCHOLARSHIP_URL)
         response.raise_for_status()
         response.encoding = 'utf-8'
@@ -314,7 +318,7 @@ async def fetch_current_semester() -> str:
     """從關鍵字查詢頁面取得目前系統預設的學年度與學期，並組合為例如 '115-1' 的格式。
     若解析失敗，則使用基於目前日期的推估值作為 Fallback，以確保爬蟲不中斷。
     """
-    async with httpx.AsyncClient(verify=False) as client:
+    async with ncu_client() as client:
         try:
             response = await client.get('https://cis.ncu.edu.tw/Course/main/query/byKeywords', headers=COURSE_HEADER)
             if response.status_code != 200:
