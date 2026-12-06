@@ -570,7 +570,16 @@ class _CourseSelectionPageContentState
   }
 
   Future<void> _restoreSelectedCourses() async {
+    final isOtherSemesterShare =
+        widget.initialShareCode == null && hasOtherSemesterShareCode(Uri.base);
     final restoreState = await _initialShareCode();
+    // Notify after the await: this runs from build(), where showing a SnackBar is not allowed.
+    if (isOtherSemesterShare && mounted) {
+      clearCourseShareCodeFromBrowserUrl();
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('這個分享連結是其他學期的課表，無法載入')));
+    }
     if (restoreState == null) return;
 
     await _restoreCourseSelection(restoreState);
@@ -642,8 +651,7 @@ class _CourseSelectionPageContentState
 
   Future<_CourseShareRestoreState?> _initialShareCode() async {
     final sharedCode =
-        widget.initialShareCode?.trim() ??
-        Uri.base.queryParameters['c']?.trim();
+        widget.initialShareCode?.trim() ?? courseShareCodeFromUri(Uri.base);
     if (sharedCode != null && sharedCode.isNotEmpty) {
       return _CourseShareRestoreState(code: sharedCode, isPreview: true);
     }
