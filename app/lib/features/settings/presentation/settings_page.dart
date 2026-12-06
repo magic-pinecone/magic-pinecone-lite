@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:magic_pinecone_course_demo/features/settings/models/settings_models.dart';
 import 'package:magic_pinecone_course_demo/features/settings/presentation/view_models/settings_view_model.dart';

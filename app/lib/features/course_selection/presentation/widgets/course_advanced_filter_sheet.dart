@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:magic_pinecone_course_demo/features/course_selection/presentation/course_selection_layout.dart';
 import 'package:magic_pinecone_course_demo/features/course_selection/presentation/view_models/course_selection_controller.dart';
 import 'package:magic_pinecone_course_demo/features/course_selection/presentation/widgets/course_class_time_picker.dart';
