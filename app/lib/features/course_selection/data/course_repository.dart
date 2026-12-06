@@ -21,8 +21,11 @@ abstract class CourseRepository {
   });
 }
 
+/// Semester branch the app reads; bump this when a new semester's data is deployed.
+const courseDataSemester = '115-2';
+
 const staticRemoteCoursesUrl =
-    'https://raw.githubusercontent.com/magic-pinecone/magic-pinecone-lite/115-2/courses.json';
+    'https://raw.githubusercontent.com/magic-pinecone/magic-pinecone-lite/$courseDataSemester/courses.json';
 
 class StaticRemoteCourseRepository implements CourseRepository {
   StaticRemoteCourseRepository({

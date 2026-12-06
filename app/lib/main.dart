@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:magic_pinecone_course_demo/core/app/app_theme.dart';
+import 'package:magic_pinecone_course_demo/features/course_selection/data/course_share_url.dart';
 import 'package:magic_pinecone_course_demo/features/course_selection/presentation/course_selection_page.dart';
 import 'package:magic_pinecone_course_demo/features/settings/data/settings_repository.dart';
 import 'package:magic_pinecone_course_demo/features/settings/presentation/view_models/settings_view_model.dart';
@@ -7,12 +8,6 @@ import 'package:magic_pinecone_course_demo/features/settings/presentation/view_m
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
   runApp(const CourseDemoApp());
-}
-
-String? courseShareCodeFromUri(Uri uri) {
-  final shareCode = uri.queryParameters['c']?.trim();
-  if (shareCode == null || shareCode.isEmpty) return null;
-  return shareCode;
 }
 
 class CourseDemoApp extends StatefulWidget {

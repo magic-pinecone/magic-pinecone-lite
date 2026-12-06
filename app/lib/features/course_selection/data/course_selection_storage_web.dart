@@ -1,5 +1,6 @@
 import 'dart:js_interop';
 
+import 'package:magic_pinecone_course_demo/features/course_selection/data/course_repository.dart';
 import 'package:magic_pinecone_course_demo/features/course_selection/data/course_selection_storage.dart';
 
 @JS('window.localStorage.getItem')
@@ -12,7 +13,9 @@ external void _setLocalStorageItem(JSString key, JSString value);
 external void _removeLocalStorageItem(JSString key);
 
 class PlatformCourseSelectionStorage implements CourseSelectionStorage {
-  static const _shareCodeKey = 'magic_pinecone.course_selection.share_code';
+  // Serial numbers are reused across semesters, so each semester keeps its own selection.
+  static const _shareCodeKey =
+      'magic_pinecone.course_selection.share_code.$courseDataSemester';
 
   @override
   Future<String?> readShareCode() async {

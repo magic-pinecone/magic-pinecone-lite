@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:dio/dio.dart';
+import 'package:magic_pinecone_course_demo/features/course_selection/data/course_repository.dart';
 import 'package:magic_pinecone_course_demo/features/course_selection/models/course_detail_models.dart';
 
 abstract class CourseSupplementalDetailRepository {
@@ -16,7 +17,7 @@ class CourseSupplementalDetailCatalog {
 }
 
 const staticRemoteCourseDetailsBaseUrl =
-    'https://raw.githubusercontent.com/magic-pinecone/magic-pinecone-lite/115-2/detail';
+    'https://raw.githubusercontent.com/magic-pinecone/magic-pinecone-lite/$courseDataSemester/detail';
 
 class StaticRemoteCourseSupplementalDetailRepository
     implements CourseSupplementalDetailRepository {
