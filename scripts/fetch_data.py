@@ -173,16 +173,6 @@ def clean_text_with_newlines(element) -> str:
         
     return '\n'.join(lines).strip()
 
-# The shape of a detail file for a course page that has no syllabus.
-EMPTY_DETAIL = {
-    'objectives': None,
-    'content': None,
-    'books': None,
-    'teaching_method': None,
-    'grading_policy': None,
-    'distribution_conditions': [],
-}
-
 def parse_course_detail(html_content: bytes) -> dict:
     soup = BeautifulSoup(html_content, 'html.parser')
     rows = soup.select('table.classBase tr')
@@ -243,19 +233,21 @@ def parse_course_detail(html_content: bytes) -> dict:
                             "rule": rule
                         })
                 data['distribution_conditions'] = conditions
-                
-    if not any(data.values()):
-        return {}
+
     return data
 
 async def fetch_course_detail(client: httpx.AsyncClient, serial_no: str, semaphore: asyncio.Semaphore) -> dict | None:
-    """The parsed detail, {} when the course page has no syllabus, or None when the page couldn't be fetched."""
+    """The parsed detail (every section empty when the course has no syllabus), or None when the page couldn't be fetched."""
     url = DETAIL_URL_TEMPLATE.format(serial_no)
     async with semaphore:
         for attempt in range(3):
             try:
                 response = await client.get(url, headers=COURSE_HEADER, timeout=12.0)
                 if response.status_code == 200:
+                    # A real course page shows its serial number; anything else (a notice, an unknown course) is not a syllabus.
+                    if serial_no not in response.text:
+                        logger.warning(f"Course page for {serial_no} does not show the course")
+                        return None
                     return parse_course_detail(response.content)
                 else:
                     logger.warning(f"Failed to fetch details for course {serial_no} (HTTP {response.status_code})")
@@ -455,9 +447,8 @@ async def main():
                 # tell "no syllabus" from a missing file. A failed fetch writes nothing, as before.
                 if detail is not None:
                     detail_payload = {
-                        **EMPTY_DETAIL,
-                        **detail,
                         "serial_no": serial,
+                        **detail
                     }
                     with open(file_path, "w", encoding="utf-8") as f:
                         json.dump(detail_payload, f, ensure_ascii=False, indent=2)
