@@ -228,31 +228,35 @@ def parse_course_detail(html_content: bytes) -> dict:
                         priority = r_tds[0].get_text(strip=True)
                         rule = r_tds[1].get_text(strip=True)
                         conditions.append({
-                            "priority": int(priority) if priority.isdigit() else priority,
+                            # Clients read priority as a number; a non-numeric cell has no usable order.
+                            "priority": int(priority) if priority.isdigit() else None,
                             "rule": rule
                         })
                 data['distribution_conditions'] = conditions
-                
-    if not any(data.values()):
-        return {}
+
     return data
 
-async def fetch_course_detail(client: httpx.AsyncClient, serial_no: str, semaphore: asyncio.Semaphore) -> dict:
+async def fetch_course_detail(client: httpx.AsyncClient, serial_no: str, semaphore: asyncio.Semaphore) -> dict | None:
+    """The parsed detail (every section empty when the course has no syllabus), or None when the page couldn't be fetched."""
     url = DETAIL_URL_TEMPLATE.format(serial_no)
     async with semaphore:
         for attempt in range(3):
             try:
                 response = await client.get(url, headers=COURSE_HEADER, timeout=12.0)
                 if response.status_code == 200:
+                    # A real course page shows its serial number; anything else (a notice, an unknown course) is not a syllabus.
+                    if serial_no not in response.text:
+                        logger.warning(f"Course page for {serial_no} does not show the course")
+                        return None
                     return parse_course_detail(response.content)
                 else:
                     logger.warning(f"Failed to fetch details for course {serial_no} (HTTP {response.status_code})")
-                    return {}
+                    return None
             except Exception as e:
                 logger.warning(f"Error fetching course details for {serial_no} (attempt {attempt + 1}): {e}")
                 if attempt < 2:
                     await asyncio.sleep(1.0 * (attempt + 1))
-        return {}
+        return None
 
 async def fetch_scholarship_data():
     results = []
@@ -439,7 +443,9 @@ async def main():
                 
                 # Fetch fresh details directly (no cache check)
                 detail = await fetch_course_detail(client, serial, semaphore)
-                if detail:
+                # A course page without a syllabus still gets a file, with every section empty, so clients can
+                # tell "no syllabus" from a missing file. A failed fetch writes nothing, as before.
+                if detail is not None:
                     detail_payload = {
                         "serial_no": serial,
                         **detail
