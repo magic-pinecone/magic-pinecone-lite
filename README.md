@@ -23,7 +23,7 @@ This repository contains two parts:
 - **Timetable Preview**: Add or remove courses and preview the resulting timetable locally.
 - **Share Links**: Encode selected courses into a compact share code that can be opened by another user.
 - **Static Data Pipeline**: Scrape course, course detail, scholarship, and part-time job data into JSON files.
-- **GitHub Pages Deployment**: Build and deploy the Flutter web app from release tags.
+- **GitHub Pages Deployment**: Build Lite's KMP web app from mpc-compose and deploy it from release tags.
 
 ## Data Branches
 
@@ -76,16 +76,18 @@ The scraper writes generated files to `dist/`:
 
 ## Deployment
 
-The Flutter web app is deployed to GitHub Pages by `.github/workflows/pages.yml`.
+The web app at <https://magic-pinecone.github.io/magic-pinecone-lite/> is now the Kotlin Multiplatform
+build of Lite, from the `:webApp` module of [mpc-compose](https://github.com/magic-pinecone/mpc-compose).
+The Flutter app in `app/` is no longer deployed.
 
-Release tags matching `v*.*.*` trigger:
+`.github/workflows/pages.yml` checks out mpc-compose (`refactor/lite` by default), then runs:
 
 ```bash
-flutter pub get
-flutter analyze
-flutter test
-flutter build web --release --base-href /magic-pinecone-lite/
+./gradlew :core:jsTest :webApp:jsBrowserDistribution
 ```
+
+and publishes `webApp/build/dist/js/productionExecutable` to GitHub Pages. The `github-pages`
+environment only accepts deploys from release tags, so push a `v*.*.*` tag to deploy.
 
 The data synchronization workflow runs on schedule and can also be triggered manually from GitHub Actions.
 
