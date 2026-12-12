@@ -1,0 +1,9 @@
+{
+  "serial_no": "22038",
+  "objectives": "提供學生在量子物理的基礎理解。",
+  "content": "1. 量子物理的實驗基礎\n2. 德布羅伊關係式\n3. 不確定性原理\n4. 薛定格方程式\n5. 位阱, 簡諧振子, 氫原子\n6. 狄拉克表示法及矩陣力學\n7. 自旋\n8. 玻色子及費米子\n9. 應用",
+  "books": "Stefanos Trachanas, An Introduction to Quantum Physics (WILEY-VCH)\nDavid J. Griffiths, Introduction to Quantum Mechanics (Cambridge University Press)",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "小考: 10%\n期中測驗: 45％\n期末測驗: 45％",
+  "distribution_conditions": []
+}

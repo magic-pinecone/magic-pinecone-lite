@@ -1,0 +1,22 @@
+{
+  "serial_no": "33003",
+  "objectives": "本課程之目標在於使學生能夠了解完控制器於諸多應用中的重要性以及微控制器所涵括的各種功能，例如訊號讀取與輸出、計時器、中斷與各式通訊方式，並透過課程實作使同學能夠針對不同應用情綜合使用相對應之功能，實作內容包含程式撰寫上的邏輯思考、位元操作以應用於寄存器讀寫、定時輸出、中斷觸發、PWM訊號產生用以控制馬達以及利用各式通訊用以跟其他模組溝通。",
+  "content": "1.\t微控制器架構介紹\n2.\t計算機資料表示與操作(x進制、資料型別與補數、位元操作、邏輯設計)\n3.\t電位與電壓訊號(Analog、Digital、PWM(equivalent voltage)、TTL、RS232)\n4.\t腳位與I/O與輸出模式(pin mode、pullup、pulldown、open-drain/source、push-pull)\n5.\t晶振與Clock\n6.\t中斷(ISR、PWM(period、duty cycle、resolution)、Encoder(double-edge trigger)\n7.\t通訊(UART、I2C、SPI、WiFi、CAN)",
+  "books": "自編講義",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "作業 40%\n課堂操作 20%\n期末專題 30%\n課程表現 10%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系。年級:限一年級。班別:限A、D。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限機械工程學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限工學院學士班。"
+    }
+  ]
+}

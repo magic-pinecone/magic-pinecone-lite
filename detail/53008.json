@@ -1,0 +1,22 @@
+{
+  "serial_no": "53008",
+  "objectives": "對數位通訊系統有深刻的了解。",
+  "content": "週次\t內容\t備註\n1\tIntroduction of SystemView\n2\tPCM\n3\tASK\n4\tBPSK\n5\tFSK\n6\tDPSK\n7\tReview\n8\tMidterm Examination\n9\tQPSK\n10\tOQPSK\n11\t8PSK\n12\tMSK\n13\tQAM\n14\tDSSS\n15\tReview\n16\tFinal Examination",
+  "books": "軟體：SystemView；硬體：computers",
+  "teaching_method": "實習/實驗",
+  "grading_policy": "出席率20％\n實驗報告50％\n期中測驗15％\n期末測驗15％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限通訊工程學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限通訊工程學系。年級:限四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限資訊電機學院學士班、雙主修-通訊工程學系。"
+    }
+  ]
+}

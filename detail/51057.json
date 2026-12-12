@@ -1,0 +1,18 @@
+{
+  "serial_no": "51057",
+  "objectives": "藉由實作，讓學生更進一步了解微波電路。",
+  "content": "課程概述：分析、設計、製作與量測微波電路。\n課程目標：藉由實作，讓學生更進一步了解微波電路。\n\n◎Microstrip Ring Resonator\n-Discussions on Ethics for Engineers.\n-Effective dielectric constant\n-Dielectric constant measurement\n◎Microstrip Line and Quarter-Wavelength Impedance Transformer\n-Microstrip line\n-Via hole\n-Impedance transformer\n◎Stepped-Impedance Low-pass Filter\n-Transmission line equivalent inductance and capacitance\n-Stepped-impedance LPF\n◎Wilkinson Power Divider\n-Even- and odd-mode analysis\n-Power divider\n◎Branch-Line Coupler\n-90-degree coupler\n◎CPW-to-Slotline Transition\n-CPW and slotline\n-CPW-slotline transition\n◎Coupled-Line Bandpass Filter\n-Coupled-line BPF\n◎Microstrip Antenna\n-Microstrip patch antenna\n◎Microstrip Ring Resonator\n-Discussions on Ethics for Engineers.\n-Effective dielectric constant\n-Dielectric constant measurement\n◎Microstrip Line and Quarter-Wavelength Impedance Transformer\n-Microstrip line\n-Via hole\n-Impedance transformer\n◎Stepped-Impedance Low-pass Filter\n-Transmission line equivalent inductance and capacitance\n-Stepped-impedance LPF\n◎Wilkinson Power Divider\n-Even- and odd-mode analysis\n-Power divider\n◎Branch-Line Coupler\n-90-degree coupler\n◎CPW-to-Slotline Transition\n-CPW and slotline\n-CPW-slotline transition\n◎Coupled-Line Bandpass Filter\n-Coupled-line BPF\n◎Microstrip Antenna\n-Microstrip patch antenna\n◎Project\n-Project",
+  "books": "\"教科書 Microwave Engineering, 3rd edition by David M. Pozar, John Wiley & Sons, ISBN:047164451X\"",
+  "teaching_method": "講授",
+  "grading_policy": "Report 80%\nProject 20%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系碩士班、電機工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限電機工程學系、通訊工程學系、資訊電機學院學士班、雙主修-電機工程學系。年級:限四年級。"
+    }
+  ]
+}

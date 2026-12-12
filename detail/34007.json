@@ -1,0 +1,22 @@
+{
+  "serial_no": "34007",
+  "objectives": "為本系學生建立工程用數學知識基礎與進階應用，作為學習專業課程的準備。本課程分為三大重點內容，修習本課程後學生應熟悉聯立微分方程、傅力葉級數/積分、偏微分方程式。",
+  "content": "Introduction to Engineering Mathematics II and Theory of linear systems\n\nSystems of differential equations with constant coefficients  I_Homogeneous linear system\n\nSystems of differential equations with constant coefficients II_Homogeneous linear system\n\nSystems of differential equations with constant coefficients III Nonhomogeneous linear system\n\nSystems of differential equations with constant coefficients IV_Systems of Nonlinear Differental equations\n\nFourier series I_Orthogonal functions\n\nFourier series II_Fourier series\n\nFourier series III_Fourer cosine and sine series\n\nFourier integral\n\nFourier Transforms\n\nFourier integral for PDE\n\nSeparation of variables for PDE I\n\nSeparation of variables for PDE II_Classical PDEs and boundary-value problems\n\nSeparation of variables for PDE III_Wave functions\n\nSeparation of variables for PDE IV_Laplace’s functions\n\nSeparation of variables for PDE V_reviews",
+  "books": "Advanced Engineering Mathematics, 8th edition, Peter V. O‘Neil.\nAdvanced Engineering Mathematics, 7th edition, Dennis G. Zill.",
+  "teaching_method": "講授",
+  "grading_policy": "Quiz: 20％\nMid-term exam 1: 25％\nMid-term exam 2: 25％\nFinal exam: 30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學工程與材料工程學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。"
+    }
+  ]
+}

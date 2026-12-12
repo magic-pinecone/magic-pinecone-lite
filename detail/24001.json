@@ -1,0 +1,26 @@
+{
+  "serial_no": "24001",
+  "objectives": "本課程用以增進學生基礎分子遺傳、植物生理、動物生理、神經生理與行為等學識素養，加強學生對專有名詞的理解，以利學生學習相關專業科目。",
+  "content": "1. Molecular inheritance (DNA replication)\n2. Chromosomal inheritance\n3. Genomes structure (+ bioinformatics)\n4. Cell function unit-Gene regulation, RNA biology\n5. Cell function unit-- protein synthesis, folding, functionality\n6. Plant anatomy ＆ physiology\n7. Plant anatomy ＆ physiology\n8. Midterm exam\n9. Animal anatomy ＆ physiology\n10. Animal anatomy ＆ physiology\n11. Animal anatomy ＆ physiology\n12. Animal anatomy ＆ physiology\n13. Neuron function ＆ behavior\n14. Neuron function ＆ behavior\n15. Final Exam\n16. Discussion of the core concepts",
+  "books": "Campbell Biology, A global approach",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "1. Midterm Exam 30％\n2. Final Exam 30％\n3. Video Notes 15 ％\n4. Group activities 25％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限非一年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限理學院學士班。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限輔系-生命科學系、雙主修-生命科學系、學分學程-生科職涯、第二專長-生物多樣性、第二專長-生物科技。"
+    }
+  ]
+}

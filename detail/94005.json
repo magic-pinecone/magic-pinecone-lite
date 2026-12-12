@@ -1,0 +1,26 @@
+{
+  "serial_no": "94005",
+  "objectives": "Introduction to Business is a fundamental course in business and organizational management education. This course is offered by many departments in the management school. Although its contents may be varied due to the different professional focuses of the departments, the main teaching subjects and learning objectives (see below) of this course are maintained to be consistent among its instances. The major teaching subjects include global economic systems, organization structures, basic management functions (human resources, information technologies, marketing, etc.), leadership ＆ teamwork, and business ethics.",
+  "content": "Course introduction\nChapter 1 Teamwork in Business\nChapter 2 The Foundations of Business\nChapter 3 Economics and Business\nChapter 4 Ethics and Social Responsibility\nChapter 5 Business in a Global Environment\nChapter 6 Forms of Business Ownership\nChapter 7 Entrepreneurship: Starting a Business\nChapter 8 Management and Leadership\nChapter 9 Structuring Organizations\nChapter 10 Operations Management\nChapter 11 Motivating Employees\nChapter 12 Managing Human Resources\nChapter 13 Union/Management Issues\nChapter 14 Marketing: Providing Value to Customers\nChapter 15 Pricing Strategy\nChapter 16 Hospitality and Tourism\nChapter 17 Accounting and Financial Information\nChapter 18 Personal Finances\nTerm project final presentation: Showing your accomplishment",
+  "books": "鄭仁偉 (2017)，企業概論 (Ebert/ Business Essentials 11/e)，華泰文化。",
+  "teaching_method": "講授\n\n其他",
+  "grading_policy": "依老師上課說明",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限經濟學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限經濟學系。年級:限四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限經濟學系。"
+    },
+    {
+      "priority": 5,
+      "rule": "系所:限輔系-經濟學系、雙主修-經濟學系。"
+    }
+  ]
+}

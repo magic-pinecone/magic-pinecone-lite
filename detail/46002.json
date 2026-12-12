@@ -1,0 +1,14 @@
+{
+  "serial_no": "46002",
+  "objectives": "針對工業管理領域典型的幾種決策問題，包含生產決策問題、報童問題、協調機制問題，探討決策者之間的競爭與合作決策，加上考慮決策者的風險態度對決策的影響；期望達到學生可以了解問題，針對問題寫出相對應的OR模型，以及利用合適的方法求出合適解及最佳解，可以進一步做分析與比較。",
+  "content": "Ch1: Production Problem\nCh2: Newsvendor Problem\nCh3: Coordination Mechanism\nCh4: Risk Averse Decisions in Newsvendor Problem\nCh5: Risk Averse Decisions in Coordinations\nCh6: Competition Problems\nCh7: Deterministic Problems vs Stochastic Problems\nCh8: Different Structues of Supply Chain\nCh9: Multi-dimension (factors) of utility function",
+  "books": "N/A",
+  "teaching_method": "講授\n研討\n實習/實驗",
+  "grading_policy": "問題實作與課堂報告 70％\n出席與討論 30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    }
+  ]
+}

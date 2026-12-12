@@ -1,0 +1,18 @@
+{
+  "serial_no": "21001",
+  "objectives": "\"學習微分與積分的基本知識, 培養列式, 求解及解釋問題的應用能力\"",
+  "content": "\"In this course, we will study the following topics:\n10. Infinite Sequences and Series: Sequences, Infinite Series, The Integral Test, Comparison Tests, Absolute Convergence; The Ratio and Root Tests, Alternating Series and Conditional Convergence, Power Series, Taylor and Maclaurin Series, Convergence of Taylor Series, The Binomial Series and Applications of Taylor Series, etc.\n11. Parametric Equations and Polar Coordinates: Parametrizations of Plane Curves, Calculus with Parametric Curves, Polar Coordinates, Graphing Polar Coordinate Equations, etc.\n12. Vectors and the Geometry of Space: Three-Dimensional Coordinate Systems, Vectors, The Dot Product, The Cross Product , Lines and Planes in Space, Cylinders and Quadric Surfaces, etc.\n13 Vector-Valued Functions and Motion in Space: Curves in Space and Their Tangents, Integrals of Vector Functions; Projectile Motion, Arc Length in Space, Curvature and Normal Vectors of a Curve, etc.\n14 Partial Derivatives: Functions of Several Variables, Limits and Continuity in Higher Dimensions, Partial Derivatives, The Chain Rule, Directional Derivatives and Gradient Vectors, Tangent Planes and Differentials, Extreme Values and Saddle Points, Lagrange Multipliers, etc.\n15 Multiple Integrals: Double and Iterated Integrals over Rectangles, Double Integrals over General Regions, Area by Double Integration, Double Integrals in Polar Form, Triple Integrals in Rectangular Coordinates, Triple Integrals in Cylindrical and Spherical Coordinates, Substitutions in Multiple Integrals, etc.\n16 Integrals and Vector Fields: Line Integrals, Vector Fields and Line Integrals: Work, Circulation, and Flux, Path Independence, Conservative Fields, and Potential Functions, Green’s Theorem in the Plane, Surfaces and Area, etc.\"",
+  "books": "\"Thomas' Calculus 13/e in SI Units, Thomas.\"",
+  "teaching_method": "講授",
+  "grading_policy": "\"小考(20%)期中考試(25%,25%)期末考試(30%)\"",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系。年級:限一年級。班別:限A。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限數學系。年級:限非一年級。班別:限A。"
+    }
+  ]
+}

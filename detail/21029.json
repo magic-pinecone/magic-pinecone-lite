@@ -1,0 +1,38 @@
+{
+  "serial_no": "21029",
+  "objectives": "Many physical phenomena, engineering, and economic problems can be mathematically described using ordinary or partial differential equations. However, these types of problems often cannot be solved analytically using mathematical methods and require various numerical methods to obtain their numerical approximate solutions. This course explores how to use numerical methods to solve ordinary differential equations or partial differential equations.\nThis course will discuss various numerical methods to compute numerical solutions for multiple problems. These problems traditionally include initial-value problems, boundary-value problems, mixed problems (initial and boundary-value problems), and elliptic and parabolic partial differential equation problems. The course content will also introduce several commonly used numerical methods, such as the finite difference method. For each numerical method, the course will cover the derivation of their convergence rate and stability analysis to assess the strengths and weaknesses of each technique.",
+  "content": "Topics to be covered:\n* Approximating functions\n* Numerical differentiation and integration\n* Numerical ordinary differential equations for initial and boundary conditions.\n* Numerical partial differential equations  for elliptic and parabolic problems",
+  "books": "• Numerical Mathematics and Computing, 7th edition, W. Cheney, D. Kincaid, Brooks/Cole, CEBGAGE Learning.\n• Numerical Computing with MATLAB, Moler, SIAM, 2004.\nIndividual chapters and Matlab codes can be downloaded at http://www.mathworks.com/moler/\n* Online book, Fundamentals of Numerical Computation, freely available online at https://fncbook.com",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "Midterm 20％; Final Exam 10％; Labs+final report and presentation: 50 ％; Homework + Quiz: 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系。年級:限二年級。班別:限B。指定課程:必須先修MA1018。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限理學院學士班。年級:限二年級。指定課程:必須先修MA1018。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限數學系。年級:限三年級。班別:限B。指定課程:必須先修MA1018。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限理學院學士班。年級:限三年級。指定課程:必須先修MA1018。"
+    },
+    {
+      "priority": 5,
+      "rule": "系所:限數學系。年級:限四年級。班別:限B。指定課程:必須先修MA1018。"
+    },
+    {
+      "priority": 6,
+      "rule": "系所:限理學院學士班。年級:限四年級。指定課程:必須先修MA1018。"
+    },
+    {
+      "priority": 7,
+      "rule": "系所:限領域專長-計算數學。指定課程:必須先修MA1018。"
+    }
+  ]
+}

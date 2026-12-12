@@ -1,0 +1,18 @@
+{
+  "serial_no": "99003",
+  "objectives": "1. Understand the basic concepts of satellite images and the future development trends 2. Aware and be familiar with satellite image-processing software interface 3. Understand satellite image data and interpretation",
+  "content": "In light of the needs In interdisciplinary knowledge, the Graduate Institute of Hakka Political Economy initiated two courses, Digital Image ＆ Social Change and Geospatial Digital Study, in 2012. The two courses are designed as a sequential learning program for the graduate students of the institute. The materials to be covered included remote sensing definition, development and evolution of technology, image resolution characteristics, satellites, image processing, image classification, image applications, geographic data, information system, coordinate systems, data format, storage and management, software package, data collection and interpretation, spatial analysis, and case studies. The papers from the journal “Weather, Climate and Society” (AMS Journals) will be of much relevance as they encompass economic, policy, institutional, social, behavioral, and international research, including mitigation and adaptation to weather and climate change that are very much related to the core concerns of the institute and thus that of the course.",
+  "books": "Journal papers, self-edited texts",
+  "teaching_method": "講授\n\n個別指導",
+  "grading_policy": "1. Attitude and daily reports: 40％ 2. Attendance: 10％\n3. Final report: 50％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限永續領導力碩士學位學程、永續領導力博士學位學程。"
+    },
+    {
+      "priority": 2,
+      "rule": "學院:限永續與綠能科技研究學院。"
+    }
+  ]
+}

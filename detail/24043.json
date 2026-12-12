@@ -1,0 +1,26 @@
+{
+  "serial_no": "24043",
+  "objectives": "這門課主要是介紹與生物相關的各種技術，讓學生能增進現在生物技術的知識。學生不但能學習到基礎生物技術也能了解最近的技術發展",
+  "content": "Week\tDate\t內容\t任課教師\n1\t2/25\tIntroduction of biotechnology \t黃佳瑜老師\n2\t3/4\tCloning /gene expression \t王健家老師\n3\t3/11\tWhole Genome Next Generation Sequencing\t葉淑丹老師\n4\t3/18\tNext Generation Sequencing \t葉淑丹老師\n5\t3/25\t單細胞基因表現研究技術與分析\nSingle-Cell Gene Expression: Technologies and Analysis\t均泰生技\n梅駿朗/陳應元 生資專員/黃佳瑜老師\n6\t4/1\t Hybridization\t粘仲毅老師\n7\t4/8\tMutagenesis\t粘仲毅老師\n8\t4/15\tField trip企業參訪\t黃佳瑜老師\n9\t4/22\tProcessing and production of exosomes or proteins\t進階生技 莊秉毅博士/黃佳瑜老師\n10\t4/29\tSingle Cell In Situ Spatial Transcriptomics :\nMERFISH 2.0 × MERSCOPE Ultra\t伯森生技 黃常宇博士/黃佳瑜老師\n11\t5/6\tHigh-Throughput Genomics sequencing\t中央研究院高通量基因體核心實驗室\n呂美曄博士/黃佳瑜老師\n12\t5/13\tJack of all trades. Career diversity of life science graduates.\t華安生技 陳陳均全經理/黃佳瑜老師\n13\t5/20\tMythbusters! Why Licensing matters in biopharm industry? Why this industry highlights patent so much?\"為何授權交易對生醫產業這麼重要? 又為何生醫產業特別地重視專利呢?\"\t永立榮BD 傅冬卿經理/黃佳瑜老師\n14\t5/27\tPrimary Pyrosequencing (Bring your own laptop)\t劉阜果老師\n15\t6/3\tDry Biotechnology (Bring your own laptop)\t劉阜果老師\n16\t6/10\tMonoclonal antibody  \t羅月霞老師\n17\tTBD\tSelf-learning 自主學習\t黃佳瑜老師\n18\tTBD\tSelf-learning 自主學習\t黃佳瑜老師",
+  "books": "依每位老師上課準備之教材",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "\tClass reflection sheet (20%)\n\tMidterm report (20%, the deadline is April 8th 2025)\n\tFinal report (20%, the deadline is June 11th 2025)\n\tDiscussion (40%, Q&A minimum 4 questions, each question is 10 points)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系碩士班、生命科學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限學士班。學院:限理學院、工學院、生醫理工學院。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限學分學程-生科職涯。"
+    }
+  ]
+}

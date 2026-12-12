@@ -1,0 +1,18 @@
+{
+  "serial_no": "33068",
+  "objectives": "電子散熱的需求在於維持電子產品的效能、穩定性與壽命，因為電子元件在運作時會產生大量熱能，若無法有效散去，將導致效能下降、系統不穩，甚至縮短零件壽命。隨著人工智慧和高效能運算的發展，伺服器等電子設備產生的熱量越來越高。電腦熱模擬可做為電子產品散熱的有效的分析與設計工具。本課程將介紹計算流體力學(Computational Fluid Dynamics, CFD)和熱設計(thermal design)基礎概念，逐步導入熱建模(thermal modeling)軟體Flotherm的各個基礎單元，進而能應用在電子散熱元件（散熱鰭片、氣冷、冷板、水冷等）與系統的建模。",
+  "content": "四、課程大綱\n課程分為四大部分\n1.\t電子散熱的需求\n2.\t計算流體力學(CFD)和熱設計(thermal design)基礎概念\n3.\t熱建模(thermal modeling)軟體Flotherm的基礎單元\n4.\tFlotherm實例電子散熱元件（氣冷、水冷）與系統的建模\n五、課程說明與進度\n週數\t日期\t內容\n1\t2/27 放假\n2\t3/6\t第一章: 電子設備散熱管理、第二章: 熱阻網路\n3\t3/13\t第三章: 電腦模擬與熱設計\n4\t3/20\t第四章: Flotherm基礎教學∕Flotherm基本架構、操作和檔案管理\n5\t3/27\t實例1, 2（氣冷）\n6\t4/3   放假\n7\t4/10\t第四章: Flotherm基礎教學∕EDA Bridge（建模)\n8\t4/17\t期中報告\n9\t4/24\t第四章: Flotherm基礎教學∕網格設定與求解器設定\n10\t5/1   放假\n11\t5/8\t第四章: Flotherm基礎教學∕Visual Editor（後處理）\n12\t5/15\t實例3（水冷）I、II\n13\t5/22\t第四章: Flotherm基礎教學∕Command Center（參數化及優化）\n14\t5/29\t實例4（水冷）I\n15\t6/5\t實例4（水冷）II\n16\t6/12\t期末報告",
+  "books": "Younes Shabany (2010), Heat Transfer: Thermal Management of Electronics, CRC Press, Boca Raton, FL",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "作業(30%)、出席(10%)、期中報告(30%)、期末報告(30%)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限機械工程學系碩士班、機械工程學系光機電工程碩士班、能源工程研究所碩士班。"
+    }
+  ]
+}

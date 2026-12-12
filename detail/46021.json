@@ -1,0 +1,14 @@
+{
+  "serial_no": "46021",
+  "objectives": "工業4.0的目標是創建智能工廠，通過物聯網，資通訊技術，雲計算，大數據分析等對製造技術進行升級和改造。該課程介紹了這些技術的基本概念、實際用途、案例研究以及製造系統的規劃與控制。本課程將重點放在討論智能製造中的管理和技術方面，包含三個主要的教學目標：\n1.學習有關管理智能製造系統的最新知識，特別是放在系統的決策和業務方面。通過廣泛的閱讀和課堂講授，學生將了解最佳實踐。\n2.培養學生解決智能製造問題時進行分析和戰略思考的能力，透過準備和介紹該領域中幾個特定主題來完成。\n3.通過閱讀著名期刊的精選評論和/或調查文章，將學生介紹到管理智能系統的研究議程中。工業4.0的目標是創建智能工廠，通過物聯網，資通訊技術，雲計算，大數據分析等對製造技術進行升級和改造。該課程介紹了這些技術的基本概念、實際用途、案例研究以及製造系統的規劃與控制。本課程將重點放在討論智能製造中的管理和技術方面，包含三個主要的教學目標：\n1.學習有關管理智能製造系統的最新知識，特別是放在系統的決策和業務方面。通過廣泛的閱讀和課堂講授，學生將了解最佳實踐。\n2.培養學生解決智能製造問題時進行分析和戰略思考的能力，透過準備和介紹該領域中幾個特定主題來完成。\n3.通過閱讀著名期刊的精選評論和/或調查文章，將學生介紹到管理智能系統的研究議程中。",
+  "content": "1 Introduction to digital transformation and smart manufacturing system\n2 Digital transformation #1: strategy ＆ vision ＆ challenges\n3 Digital transformation #2: roadmap ＆ why it fails\n4 Digital transformation #3: design thinking and DDP\n5 Digital transformation #4: digital technology\n6 Digital transformation: case study and experience sharing #1\n7 Digital transformation: case study and experience sharing #2\n8 Midterm exam / mid-term report\n9 Smart manufacturing intelligent systems #1: project management and implementation\n10 Smart manufacturing intelligent systems #2: digital factory\n11 Smart manufacturing intelligent systems #3: data driven and AI enabled decision making\n12 Smart manufacturing intelligent systems #4: lighthouse cases\n13 Smart manufacturing intelligent system: case study and experience sharing\n14 Practical class in FESTO smart manufacturing lab\n15 Conclusion and review session\n16 Final exam / Final report\n17-18 Individualized instruction (by appointment only)",
+  "books": "Selected articles from prestigious journals including HBR, McKinsey Reports, etc.",
+  "teaching_method": "講授\n研討\n實習/實驗\n個別指導\n其他",
+  "grading_policy": "1 Assignment (作業) 20％\n2 Class Engagement (參與) 20％\n3 Quiz (隨堂測試) 20％\n4 Presentation (專題發表) 40％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限工業管理研究所碩士在職專班。"
+    }
+  ]
+}

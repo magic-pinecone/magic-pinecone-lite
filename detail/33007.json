@@ -1,0 +1,22 @@
+{
+  "serial_no": "33007",
+  "objectives": "教授機械工程學系學生所需、與機械工程課程相關之數學。",
+  "content": "(1) Partial Differential Equations\n\n(2) Linear Algebra\n\n(3) Vector Calculus",
+  "books": "Textbook: Advanced Engineering Mathematics TENTH EDITION: ERWIN KREYSZIG\nDennis Zill and Michael Cullen, “Advanced Engineering Mathematics”\nPeter V. O’Neil, “Advanced Engineering Mathematics”",
+  "teaching_method": "講授",
+  "grading_policy": "Homework Assignments: 15％\nClass Participation ＆ etc.: 5％\nexams: 80％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系。年級:限二年級。學號:限雙號。指定課程:必須先修ME2001。且檢定指定課程平均成績達40分以上。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限機械工程學系。年級:限三年級、四年級。指定課程:必須先修ME2001。且檢定指定課程平均成績達40分以上。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。指定課程:必須先修ME2001。且檢定指定課程平均成績達40分以上。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "serial_no": "39008",
+  "objectives": "“讓同學進一步了解各種非晶質合金(金屬玻璃)之微結構、合成方法、加工製程、材料特性及可應用領域, 做為未來工業應用之基礎。“",
+  "content": "非晶質合金主要之講授內容涵蓋有非晶質合金之基本介紹、非晶質合金之合成原理及、玻璃形成能力要件、非晶質合金之檢驗方法、非晶質合金之結晶行為、非晶質合金之性質、非晶質合金之種類、合成方法、特硃殊加工特性及可能之應用範圍。",
+  "books": "“1. Bulk Metallic glasses, edited by Michael Miller and Peter Liaw, Springer Science + Business Media LLC (2008).\n2. Bulk Metallic Glasses, edited by C. Suryanarayana and A. Inoue, CRCPress, Taylor ＆ Francis Group (2011)\n3. Hand out and Journal papers“",
+  "teaching_method": "講授\n研討\n實習/實驗",
+  "grading_policy": "期中專題閱讀心得口頭報告30％、期末專題實驗書面報告30％及期末專題實驗口頭報告40％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限材料科學與工程研究所碩士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限非材料科學與工程研究所碩士班。"
+    }
+  ]
+}

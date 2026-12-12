@@ -1,0 +1,26 @@
+{
+  "serial_no": "41004",
+  "objectives": "Objective 1:\tTo acquaint you with mathematical modeling techniques and solution algorithms which often serve as an aid to managerial decision-making.\nObjective 2:\tTo develop your expertise in using and solving management science problems with the help of a personal computer.\nObjective 3:\tTo give you experience in analyzing results and making decisions through assigned homework exercises and performing case analyses in class.",
+  "content": "1. Linear Programming: Introduction and Graphical Methods\n\n2. Linear Programming:  Graphical Sensitivity Analysis, Computer Solution and Sensitivity\n\n3. Linear Programming:  Modeling and Applications\n\n4. Integer Programming Introduction ＆ Modeling\n\n5. Integer Programming: Computer Solution and Applications\n\n6. Network Models: Transportation and Assignment\n\n7. Project Management (CPM, PERT, Time-Cost Trade Offs)\n\n8. Decision Analysis, Newsvendor Problem\n\n9. Multicriteria Decision Problems\n\n10. Introduction to Dynamic Programming\n\n11. Introduction to Queueing Process/Model\n\n12. Introduction to Heuristic Algorithm",
+  "books": "--- Finite Mathematics, 14th Edition, R. A. Barnett, M. R. Ziegler, K. E. Byleen, and C. J. Stocker, Pearson, 2019\n--- Introduction to Management Science and Business Analytics: A Modeling and Case Studies Approach with Spreadsheets, 7th Edition, Frederick Hillier and Mark Hillier, McGraw Hill, 2023",
+  "teaching_method": "講授",
+  "grading_policy": "Class Participation            10％\nHomeworks and Quizzes  30％\nMidterm Examination        30％\nFinal Examination             30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系。年級:限二年級。班別:限A。身份:限非交換生。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限企業管理學系。年級:限三年級、四年級。班別:限A。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-企業管理學系、雙主修-企業管理學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限非企業管理學系。指定課程:必須先修BA2004。"
+    }
+  ]
+}

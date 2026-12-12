@@ -1,0 +1,18 @@
+{
+  "serial_no": "43038",
+  "objectives": "本課程由兩位老師授課.第一部分為介紹企業如何進行電子化.第二部分則介紹資訊服務業常使用的策略作為改進商業模式的建議.",
+  "content": "Part I.\n\n1. e-buasee Model\n\n2.  Strategy\n\n3.  Case Study\n\nPart II.\n\n1. Information Rules\n\n2. Simulation\n\n3. Case Study",
+  "books": "Information Rules: A Strategic Guide to the Network Economy",
+  "teaching_method": "講授\n研討\n\n其他",
+  "grading_policy": "Part I (50％)\nPart II (50％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊管理學系碩士在職專班。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊管理學系碩士在職專班。"
+    }
+  ]
+}

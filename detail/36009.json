@@ -1,0 +1,9 @@
+{
+  "serial_no": "36009",
+  "objectives": "統計學是環境工程師很重要的專業工具。本課程採用環工實務中面臨的情況為例子。首先，了解測試樣本的收集方式和測量方式，以便於數據收集和理解數據的特殊特徵及分析，例如資料量龐大、變異性高、非常態分佈性，大都具時間與空間相關性。除教授統計理論及環境工程應用外，線性迴歸及實驗設計亦為課程目標。",
+  "content": "(1) 統計學基礎\n(2) 統計參數與常態分佈\n(3) 信賴區間與假設檢定\n(4) 變異數分析\n(5) 環境取樣：設計與分析\n(6) 變數的影響\n(7) 線性回歸與模型擬合\n(8) 實驗設計與應用\n(9) 機械學習",
+  "books": "Paul Mac Berthouex and Linfield C Brown, Statistics for Environmental Engineers, Lewis Publishers, 2002",
+  "teaching_method": "講授\n\n實習/實驗\n\n其他",
+  "grading_policy": "平時作業(50％)，期中(25％)與期末考試(25％)",
+  "distribution_conditions": []
+}

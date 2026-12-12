@@ -1,0 +1,22 @@
+{
+  "serial_no": "53015",
+  "objectives": "了解Python語言、深度學習概念、大語言模型運作、程式撰寫及通訊系統應用案例。本課程適合具有程式設計基礎、基礎機率和矩陣知識的同學選修。",
+  "content": "1\tIntroduction to AI Python\n2\tIntroduction to AI Python\n3\tDeep and Convolutional Neural Networks\n4\tTemporal Neural Networks (RNN/GRU/LSTM)\n5\tAuto-Encoders (AE)\n6\tGenerative Adversarial Networks (GAN)\n7\tLLM: Seq-to-Seq, Attention\n8\tMidterm\n9\tLLM: Transformer Family\n10\tReinforcement Learning\n11\tReinforcement Learning\n12\tWireless Federated Learning\n13\tAI Applications and Edge AI\n14\tEdge Intelligence\n15\tEdge Intelligence\n16\tProject Presentation",
+  "books": "無",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "•\t課堂實作/報告  70 ％\n•\t期中考  10 ％\n•\t期末專題報告  20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限通訊工程學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限通訊工程學系、資訊電機學院學士班。年級:限四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限微學程-智慧通訊技術、領域專長-通訊工程-資通訊領域。"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "serial_no": "66007",
+  "objectives": "使同學了解雷諾轉置、尤拉系統、質量守恆、體積守恆、動量守恆、Navier-Stokes方程式等理論",
+  "content": "本課程由基礎牛頓第二運動定律講起，內容包括流體運動學、傳輸方程式、流體之動量、因次分析、紊流等不可壓縮之特性，並探討流體在自然環境，例如湖泊、海洋、大氣邊界層等之動力特性。",
+  "books": "Physical Fluid Dynamics (Oxford Science Publications)\nby D. J. Tritton (Author)",
+  "teaching_method": "講授",
+  "grading_policy": "期中考： 30％，期末考40％，小考、作業、課堂參與30％",
+  "distribution_conditions": []
+}

@@ -1,0 +1,26 @@
+{
+  "serial_no": "52013",
+  "objectives": "本課程主要介紹計算機架構的基本知識，包括效能評估、指令集設計、數位邏輯、資料流架構與相關硬體設計等議題。課程內容可培養學生邏輯與設計能力的養成，讓學生對計算機組織與架構具備基本的認知與了解，將來可進一步修習計算機結構等進階課程。",
+  "content": "Evaluating the performance of a system\nCapabilities of the main components of a CPU and a memory system\nHow the main components are inter-connected\nInformation flow between the components\nHow to control the information flow\nEmerging memory architecture\nDesign principles of an elegant system",
+  "books": "Computer Organization and Design: The Hardware/Software Interface",
+  "teaching_method": "講授",
+  "grading_policy": "Exams: 50％ (midterm: 25％, final: 25％) Exercise: 30％ Project: 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系。年級:限二年級。班別:限A、B。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊電機學院學士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-資訊工程學系、雙主修-資訊工程學系、第二專長-資訊工程程式設計。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "serial_no": "61007",
+  "objectives": "為大學部上、下各三學分(4小時)的必修課，旨在提供大氣運動的動力方程式及相關理論介紹，從中尺度到大尺度，熱帶至中緯度，區域及全球環流，由行星邊界層至對流層，由大氣數值方法到完整預報模式(含資料同化)，得到整體性的必要深入或概念性的了解。",
+  "content": "An Introduction to Dynamic Meteorology:\nJames R. Holton and Gregory J. Hakim, 2012\n\nCh7: 斜壓發展\nCh8: 行星邊界層\nCh9: 中尺度環流\nCh10: 大氣環流\nCh11: 熱帶動力\nCh13: 數值模擬與預報\nCh12: 中層大氣動力 (僅簡介)",
+  "books": "An Introduction to Dynamic Meteorology:\nJames R. Holton and Gregory J. Hakim, 2012 (Edition 5)",
+  "teaching_method": "講授",
+  "grading_policy": "1.\t上課狀況(12％)- 上課點名(6次）。\n2.\t課堂作業(18％)- 每章習題(共6章)。\n3.\t固定考試(70％)-\n第一次25％，\n第二次20％。\n第三次25％。",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限大氣科學學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限大氣科學學系。年級:限四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-大氣科學系、雙主修-大氣科學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限大氣科學學系。年級:限二年級。"
+    }
+  ]
+}

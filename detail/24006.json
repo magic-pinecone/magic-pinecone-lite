@@ -1,0 +1,22 @@
+{
+  "serial_no": "24006",
+  "objectives": "讓學生對於新陳代謝與脂質合成有更進一步的了解",
+  "content": "WeekDateTopicsInstructors\n1 IntroductionChapter 12 Chemical Logic of Metabolism PY Wu\n2 Chapter 13 Carbohydrate Metabolism: Glycolysis, Gluconeogenesis, Glycogen Metabolism, and the Pentose Phosphate PathwayPY Wu\n3 Chapter 13 Carbohydrate Metabolism: Glycolysis, Gluconeogenesis, Glycogen Metabolism, and the Pentose Phosphate PathwayPY Wu\n4 Chapter 13 Carbohydrate Metabolism: Glycolysis, Gluconeogenesis, Glycogen Metabolism, and the Pentose Phosphate PathwayPY Wu\n5 Mid-term exam 1 PY Wu\n6 Chapter 14 Citric Acid Cycle and Glyoxylate CyclePY Wu\n7 Holiday\n8 Chapter 14 Citric Acid Cycle and Glyoxylate CyclePY Wu\n9 Chapter 15 Electron Transport, Oxidative Phosphorylation, and Oxygen MetabolismPY Wu\n10 Chapter 15 Electron Transport, Oxidative Phosphorylation, and Oxygen Metabolism PY Wu\n11 Mid-term exam 2 PY Wu\n12 Chapter 17 Lipid Metabolism I: Fatty Acids, Triacylglycerols, and Lipoproteins CY Nien\n13 Chapter 17 Lipid Metabolism I: Fatty Acids, Triacylglycerols, and Lipoproteins CY Nien\n14 Chapter 19 Lipid Metabolism II: Membrane Lipids, Steroids, Isoprenoids, and Eicosanoids CY Nien\n15 Chapter 19 Lipid Metabolism II: Membrane Lipids, Steroids, Isoprenoids, and Eicosanoids CY Nien\n16 Final exam CY Nien\n17 Self-directed Learning (Scientific article reading)\n18 Self-directed Learning (Scientific article reading)",
+  "books": "Biochemistry (4 th Ed) by Mathews, Van Holde, Appling, and Anthony-Cahill",
+  "teaching_method": "講授",
+  "grading_policy": "期中考-1 30％, 期中考-2 30％, 期末考 30％, 出席與回饋 10％期末總成績結算時，授課教師得視學生整體學習情況，統一酌予調整分數",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限理學院學士班、輔系-生命科學系、雙主修-生命科學系、學分學程-生科職涯、第二專長-生物多樣性、第二專長-生物科技。"
+    }
+  ]
+}

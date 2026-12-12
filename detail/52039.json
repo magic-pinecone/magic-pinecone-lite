@@ -1,0 +1,18 @@
+{
+  "serial_no": "52039",
+  "objectives": "“Computer vision is the enterprise of automating and integrating a wide range of processes and representations for visual perception [Ballard and Brown 1982]. In this course, we plan to address the theoretic foundations and technical aspects of computer vision. It will cover branches of many different disciplines and has applications across the whole spectrum of science, art and humanities.\nThe following issues will be introduced in this course.\n?Applications of computer vision\n?History of computer vision\n?2D Shape description and representation\n?2D representation\n?Stereo vision\n?Feature extraction\n?Feature matching\n?Motion analysis\n?Range finder\n?Region analysis\n?Texture analysis\n?Color analysis\n?3D shape description and representation“",
+  "content": "“Computer vision is the enterprise of automating and integrating a wide range of processes and representations for visual perception [Ballard and Brown 1982]. In this course, we plan to address the theoretic foundations and technical aspects of computer vision. It will cover branches of many different disciplines and has applications across the whole spectrum of science, art and humanities.\nThe following issues will be introduced in this course.\n?Applications of computer vision\n?History of computer vision\n?2D Shape description and representation\n?2D representation\n?Stereo vision\n?Feature extraction\n?Feature matching\n?Motion analysis\n?Range finder\n?Region analysis\n?Texture analysis\n?Color analysis\n?3D shape description and representation“",
+  "books": "Non",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "Examination: 50％\nReport: 40％\nOthers : 10％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系碩士班、資訊工程學系軟體工程碩士班、資訊工程學系AI碩士班、資訊工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限第二專長-人工智慧。"
+    }
+  ]
+}

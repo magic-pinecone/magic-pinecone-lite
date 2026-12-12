@@ -1,0 +1,14 @@
+{
+  "serial_no": "46018",
+  "objectives": "“In this course, we plan to use about the one third classes to talk about data collection and preparation, which includes sample selection, cleaning and transformation, and the rest two third classes to discuss methodologies of data analysis, which includes multivariate models and data mining techniques. The data analysis lectures will focus on applications instead of theoretical introductions. Part of the learning will be carried out by the usage of the statistical software and data mining software, such as Minitab and SAS EG and SAS EM.\nThis course will be proceeded in a mixture of 50％ lectures, 30％ discussions, and 20％ students presentations. Each topic will be introduced and discussed for one or two weekly meetings. Students are required to form groups, and each group should select one interesting problem to be the team project. The purpose of doing project is to apply the models we have learned in class to address real-life issues.\nUpon completion of this course, students are expected to be well knowledgeable about some common multivariate models and data mining techniques, and should be able to perform basic data analysis with the aid of computer software.“",
+  "content": "“Week 1: Course Introduction/SAS Software Installation\n\nWeek 2: Software Demonstration (SAS EG and SAS EM)\n\nWeek 3: Data Collection, Sampling Methods, Data Preparation, Data Partition\n\nWeek 4: Linear Regression\n\nWeek 5: Logistic Regression\n\nWeek 6: Neural Networks\n\nWeek 7: Discriminant Analysis\n\nWeek 8: Decision Trees and Regression Trees\n\nWeek 9: Model Evaluation\n\nWeek 10: Problem Discussion\n\nWeek 11: Clustering\n\nWeek 12: Association Rules\n\nWeek 13: Principal Component Analysis\n\nWeek 14: Factor Analysis\n\nWeek 15: Bayesian Classification\n\nWeek 16: Project Presentations I\n\nWeek 17: Project Presentations II\n\nWeek 18: Final Exam“",
+  "books": "Handouts",
+  "teaching_method": "講授",
+  "grading_policy": "“Project   40％\n\nClass Participation     10％\n\nAssignment  20％\n\nFinal Exam  30％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限工業管理研究所碩士在職專班。"
+    }
+  ]
+}

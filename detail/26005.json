@@ -1,0 +1,22 @@
+{
+  "serial_no": "26005",
+  "objectives": "建立學生工程應用數學技能及數學工具使用能力",
+  "content": "線性代數，向量微積分",
+  "books": "Advanced Engineering Mathematics 10th Kreyszig",
+  "teaching_method": "講授",
+  "grading_policy": "Quiz: once a week (On Monday 16:00~16:15), 1pt each, up to 10 times. (>=10 pts)\nWeekly feedback: once a week (On Thursday 8:55~9:01), up to 10 times. (=10 pts)\nHomework: once per chapter. (=25 pts)\nMidterm: (=30 pts)\nFinal exam: (=40 pts)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限光電科學與工程學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限光電科學與工程學系、理學院學士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-光電科學與工程學系、雙主修-光電科學與工程學系。"
+    }
+  ]
+}

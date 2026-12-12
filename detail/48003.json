@@ -1,0 +1,22 @@
+{
+  "serial_no": "48003",
+  "objectives": "The primary objectives of this course are to:\nDevelop a comprehensive understanding of corporate financial decision-making across investment, financing, and payout policies.\nEquip students with valuation and analytical tools for evaluating corporate projects and strategic transactions.\nProvide a coherent framework linking firm value, risk, capital structure, and corporate strategy.\nExamine how mergers and acquisitions, governance mechanisms, and ESG considerations affect corporate value.\nStrengthen students’ ability to analyze financial decisions using both theoretical reasoning and real-world data.",
+  "content": "2026/2/23 Introduction to Corporate Finance\n2026/3/2 Financial Statements & Cash Flow\n2026/3/9 Time Value of Money\n2026/3/16 Net Present Value & Capital Budgeting\n2026/3/23 Valuation of Bonds\n2026/3/30 Valuation of Stocks\n2026/4/6 Bank Holiday\n2026/4/13 Risk and Return\n2026/4/20 CAPM & Cost of Capital\n2026/4/27 Midterm\n2026/5/4 Capital Structure\n2026/5/11 Capital Structure\n2026/5/18 Payout Policy\n2026/5/25 Corporate Valuation & M&A\n2026/6/1 Presentation\n2026/6/8 Final Exam",
+  "books": "Ross, S., Westerfield, R., Jaffe, J., & Jordan, B. (2022). EBook. Corporate Finance, 13e. McGraw Hill.\nBrealey, R., Myers, S., & Allen, F. (2020). Principles of corporate finance (pp. 863–885).\nBerk, J., & DeMarzo, P. (2021). Corporate Finance, Enhanced, Global Edition.\nNote: All the notes could be accessed online.",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "Midterm: 30%\nFinal: 35%\nGroup project: 20%\nHomework: 10%\nParticipation: 10%\nRequests for additional grade adjustments after final grades are released will not be considered.",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限輔系-財務金融學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限學分學程-財務金融、學分學程-會計、學分學程-創意與創業、學分學程-金融科技。"
+    }
+  ]
+}

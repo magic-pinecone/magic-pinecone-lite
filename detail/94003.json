@@ -1,0 +1,30 @@
+{
+  "serial_no": "94003",
+  "objectives": "這門經濟學是一學年的課程, 這個課程提供學生關於經濟學的經本概念. 這學期我們將關注在總體經濟的部分, 內容包括: 國民所得的衡量, 貨幣系統, 通貨膨漲與失業, 國際金融, 經濟波動. 這門課程將提供一些基本的分析工具, 用他們來解釋一些總體經濟現象.",
+  "content": "1.Measuring a Nation’s Income\n2.Measuring the Cost of Living\n3.Production and Growth\n4.Saving, Investment, and the Financial System\n5.The Basic Tools of Finance\n6.Unemployment\n7.The Monetary System\n8.Money Growth and Inflation\n9.Open-Economy Macroeconomics: Basic Concept\n10.A Macroeconomic Theory of the Open Economy\n11.Aggregate Demand and Aggregate Supply\n12.The Influence of Monetary and Fiscal Policy on Aggregate Demand\n13.Keynesian Cross\n“課程可能因教學需要而有所微調“",
+  "books": "Mankiw, N.G., (2027). Principles of Economics, 11th edition, Asia Edition, Cengage Learning.",
+  "teaching_method": "講授",
+  "grading_policy": "期中考 35％ , 期末考 35％ , 作業 20％ , 出席 10％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限財務金融學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限財務金融學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-財務金融學系、雙主修-財務金融學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "學制:限學士班。學院:限管理學院。"
+    },
+    {
+      "priority": 5,
+      "rule": "學院:限非管理學院。"
+    }
+  ]
+}

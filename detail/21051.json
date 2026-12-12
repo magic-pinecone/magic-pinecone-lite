@@ -1,0 +1,9 @@
+{
+  "serial_no": "21051",
+  "objectives": "解析函數是數學裡面非常豐富的一支。它在大學必修一學期的課程裡只能作一個簡介。在這個課程，我們將介紹一些經典的定理。解析函數在物理及數論上都有深刻的應用。我們將介紹黎曼函數，因而證明質數分佈定理。如果時間足夠，我們會介紹黎曼映射定理及橢圓函數。",
+  "content": "1. Cauchy integral theorem,\n2. calculus on residues,\n3. Liouville Theorem,\n4. Rouche Theorem,\n5. Poisson-Jensen Formula, and Maximum-Modulus Theorem,\n6. Weierstrass Factorization Theorem for entire functions\n7. Gamma function\n8. Riemann zeta function and  Prime Number Theorem\n9. Riemann Mapping Theorem and elliptic functions,",
+  "books": "無",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "學生需要作若干指定的作業及一些專題。然後將製作成PPT檔案，並在課堂上講解。必要時會考試。\n50％-100％課堂演習, 0％-50％紙筆測驗",
+  "distribution_conditions": []
+}

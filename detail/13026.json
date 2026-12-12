@@ -1,0 +1,22 @@
+{
+  "serial_no": "13026",
+  "objectives": "Ce cours s‘attache à développer les capacités d‘expression écrite des étudiants à travers la formulation de textes structurés de niveaux simple et intermédiaire et le renforcement de la maitrise des aspects lexicaux, syntaxiques, analytiques et formels.",
+  "content": "- Les étudiants doivent assimiler des méthodes rédactionnelles essentielles à la composition de divers types de textes structurés (textes narratifs, descriptifs, explicatifs, argumentatifs, etc.)\n\n- Une attention particulière est apportée aux points de grammaire qui n’ont pas encore été entièrement assimilés à ce stade des études. Ce cours vise par ailleurs à étendre le vocabulaire des étudiants.\n\n- Les étudiants sont en outre initiés à la rédaction de textes argumentés à travers des exercices les préparant au cours de 4ᵉ année.",
+  "books": "Pas de manuel.",
+  "teaching_method": "講授\n\n個別指導\n其他",
+  "grading_policy": "Participation en cours : 20 ％\nDevoirs hebdomadaires (obligatoires) : 20 ％\nDeux examens (mi-session et semestriel) : 60 ％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限法國語文學系。年級:限三年級。學號:限雙號。指定課程:必須先修FR2031、先修FR2032。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限法國語文學系。年級:限四年級。指定課程:必須先修FR2031、先修FR2032。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限雙主修-法國語文學系。指定課程:必須先修FR2031、先修FR2032。"
+    }
+  ]
+}

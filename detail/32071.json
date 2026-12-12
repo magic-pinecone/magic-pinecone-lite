@@ -1,0 +1,14 @@
+{
+  "serial_no": "32071",
+  "objectives": "報告、討論水資源工程最新的研究論文，使得修課的學生瞭解水資源工程最新的研究。",
+  "content": "Guest speakers and student reports of the latest research topics in the area of Water Resources Engineering.",
+  "books": "No textbook.",
+  "teaching_method": "研討",
+  "grading_policy": "“Reports written by students.\nStudent participation.“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系碩士班、土木工程學系博士班。"
+    }
+  ]
+}

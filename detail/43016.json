@@ -1,0 +1,22 @@
+{
+  "serial_no": "43016",
+  "objectives": "Electronic commerce (EC) describes the manner in which transactions take place over networks, mostly the Internet. It is the process of electronically buying and selling goods, services, and information. Certain EC applicationsare growing very rapidly, exceeding non-Internet trades. But EC is not just about buying and selling but also about electronically communicating, collaborating, and discovering information. It is about e-learning, e-government, e-health, social networks, and much more. EC has an impact on a significant portion of the world, including developing countries, affecting businesses, professions, and, most importantly, people.",
+  "content": "本課程透過電子商務知識理論的介紹、實務個案的認識與專案的實作，帶領同學從基本電子商務知識與產業應用實例的融會貫通，最終應用於專案的實踐。",
+  "books": "1. Introduction to Electronic Commerce and Social Commerce/ by Efraim Turban, Judy Whiteside, David King, Jon Outland. ISBN: 9783319500911\n2. 電子商務與社群商務 (2020). 譯者：熊又儒",
+  "teaching_method": "講授\n研討\n\n個別指導\n其他",
+  "grading_policy": "Midterm 25％\nFinal 25％\nHomework 15％\nProject 35％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊管理學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊管理學系。年級:限四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-資訊管理學系、雙主修-資訊管理學系、學分學程-企業資源規劃、學分學程-電子商務(EC)、領域專長-電子商務。"
+    }
+  ]
+}

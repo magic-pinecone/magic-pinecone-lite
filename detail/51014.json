@@ -1,0 +1,18 @@
+{
+  "serial_no": "51014",
+  "objectives": "電力系統的設計、運轉、及擴充，均需要大量的分析，本課程的目標為使同學具有以下主題之基本分析能力：求取輸電線之參數、輸電線之效能與補償、電力潮流分析、發電之經濟規劃、同步機之暫態分析、平衡故障對稱成份與不平衡故障、穩定度研究、電力系統控制等。",
+  "content": "◎發電機與變電器模式 1.同步發電機\n2.電力變壓器\n3.自耦變壓器\n4.變壓器之電壓控制\n◎輸電線模型與性能 1.長程輸電線模型\n2.電壓與電流波\n3.流經輸電線之複功率潮流\n4.輸電線之補償\n◎電力潮流分析 1.母線導納矩陣\n2.非線性代數方程式之解法\n3.高斯-賽德電力潮流解法\n4.牛頓-拉弗森電力潮流解\n◎發電之最佳調度\n1.非線性函式最佳化\n2.忽略耗損及無發電機極限之經濟調度\n3.包含耗損之經濟調度\n4.耗損公式之推導\n◎同步機之暫態分析\n1.暫態現象\n2.派克轉換(Park Transformation)\n3.平衡的三相短路\n4.同步機暫態分析之簡化模型\n◎對稱成分與不平衡故障\n1.對稱成分的基礎\n2.相序阻抗\n3.利用母線阻抗矩陣做不平衡故障分析\n4.不平衡故障程式\n◎穩定度\n1.搖擺方程式(Swing Equation)\n2.穩定度研究之同步機模型\n3.應用在三相故障\n4.非線性方程式的數值解\n◎電力系統控制\n1.基本發電機控制迴路\n2.負載頻率控制\n3.自動發電控制\n4.虛功率及電壓控制",
+  "books": "“教科書 Hadi Saadat, Power System Analysis 2nd edition\n參考書 Grainger and Stevenson, Power System Analysis“",
+  "teaching_method": "講授",
+  "grading_policy": "“First examination 25％\nMidterm examination 25％\nThird examination 25％\nFinal examination 25％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學院:限資訊電機學院。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限領域專長-智慧電子。"
+    }
+  ]
+}

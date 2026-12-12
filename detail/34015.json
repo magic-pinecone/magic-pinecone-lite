@@ -1,0 +1,22 @@
+{
+  "serial_no": "34015",
+  "objectives": "AI Chatbot Softwares\n˙畢業生應能活用現代工具以蒐集資料、分析數據。並能以書面及口頭方式報告結果。\n˙畢業生應具有國際觀並了解科技發展趨勢，及基本外語能力以接受新知。\n˙畢業生應具溝通協調能力，能參與團隊，合作規劃及執行工程專題。",
+  "content": "Part I.\tBrief review of Thermodynamics I: Pure substance\n1st and 2nd Laws (Ch. 2 & 5)\nThermodynamic functions: (U, H), S, (A, G)\nFundamental property relations (Ch. 6.1)\nEquilibrium and stability (Ch. 6.5)\nClapeyron eq. and Clausius-Clapeyron eq (VLE) & van der Waals EOS\nPart II. Dilute Mixture/Solution (Colligative properties)\nPhase equilibrium: Chemical potential (Ch. 10.2); Phase rule (Ch. 12.1);\nBoiling point elevation/ freezing point depression (Phys. Chem.)\nOsmotic equilibrium and osmotic pressure (van’t Hoff relation) (Ch. 15.6)\nPart III.\tMixture: homogeneous solution/phase separation\nUniform mixing (homogenous mixture) (Ch. 10)\nIdeal solution model (ideal-gas-state mixture) ΔHmix=0 &ΔVmix=0 (ΔSmix)\nVLE: Raoult’s law (for ideal liquid mixtures);\nRegular solution theory (statistical thermodynamics) ΔHmix = ΩxAxB\nPhase separation and phase diagram (heterogeneous mixture)\nLiquid-Liquid Equilibrium (Ch. 15.1)",
+  "books": "Introduction to Chemical Engineering Thermodynamics\nSmith/Van Ness/Abbott/Swihart (2016)",
+  "teaching_method": "講授",
+  "grading_policy": "2 Exams (8 Apr., 10 Jun.)                               2 × 25% =  50%\n1 Midterm report (10%) and presentation (20%)  (13 May)    1 × 30% =  30%\n2 Recitations (27 Feb., 5 Jun.)                            2 × 4%  = 8%\n9 Quizzes (Wed.) closed book                            9 × 2% = 18%\nExtra Points: Notes                                     (max.)   10%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學工程與材料工程學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。"
+    }
+  ]
+}

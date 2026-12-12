@@ -1,0 +1,22 @@
+{
+  "serial_no": "62009",
+  "objectives": "教授Fortran基本相關程式語言使用方法。",
+  "content": "Linux作業系統使用\n\nFortran程式語言\n\nShell script使用",
+  "books": "Fortran 95",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "作業 100％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限學分學程-地球科學資訊。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限地球科學學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "學院:限地球科學學院。"
+    }
+  ]
+}

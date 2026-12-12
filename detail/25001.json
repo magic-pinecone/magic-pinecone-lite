@@ -1,0 +1,18 @@
+{
+  "serial_no": "25001",
+  "objectives": "The primary objective of this course is to provide a rigorous and comprehensive understanding of simulation and Monte Carlo methods for statistical computing and modern data analysis. The course emphasizes both theoretical foundations and practical implementation.\n\nBy the end of the course, students will be able to:\n\n(1) Understand the theoretical principles underlying random number generation and simulation techniques, including pseudo-random number generators and methods for generating non-uniform distributions.\n\n(2) Implement classical Monte Carlo methods such as inverse transform sampling, rejection sampling, importance sampling, and bootstrap procedures.\n\n(3) Analyze Monte Carlo estimators in terms of bias, variance, consistency, and convergence properties, including the Law of Large Numbers and the Central Limit Theorem.\n\n(4) Apply variance reduction techniques, such as antithetic variables, control variates, and stratified sampling, to improve simulation efficiency.\n\n(5) Understand the theory and practice of Markov Chain Monte Carlo (MCMC) methods, including the Metropolis–Hastings algorithm and Gibbs sampling.\n\n(6) Evaluate convergence diagnostics and mixing behavior of Markov chains in practical statistical applications.\n\n(7) Use simulation-based approaches for statistical inference, including Bayesian computation and complex likelihood-based problems.\n\n(8) Develop efficient and reproducible simulation algorithms using R, and assess computational accuracy, stability, and performance.\n\n(9) Critically assess the strengths and limitations of simulation-based methods in modern statistical research.",
+  "content": "Random Numbers (Chapter 3).\nPseudo-Random Number Generations (Chapters 4–6).\nStatistical Analysis of Simulated Data (Chapter 8).\nVariance Reduction Techniques (Chapters 9).\nStatistical Validation Techniques (Chapter 11).\nMarkov Chain Monte Carlo Methods (Chapter 12)\nVariance Inference (VI)",
+  "books": "1. Ross, S. M. (2013), Simulation (5th Edition) (Wiley).\nReferences:\n2. Rizzo, M. (2019), Statistical Computing with R (2nd Ed.) (Chapman & Hall).\n3. Robert, C. and Casella, G. (2004), Monte Carlo Statistical Methods (Springer).",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "Grades: Homework 30%\nMidterm 30%\nFinal 40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "指定課程:必須先修ST6038。且檢定指定課程平均成績達70分以上。"
+    }
+  ]
+}

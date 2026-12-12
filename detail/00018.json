@@ -1,0 +1,14 @@
+{
+  "serial_no": "00018",
+  "objectives": "透過小說 學習道地日文",
+  "content": "Learn authentic Japanese through novels",
+  "books": "容疑者ｘ的献身",
+  "teaching_method": "講授\n\n個別指導",
+  "grading_policy": "所有平時成績之總平均 = 學期成績",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限學士班。指定課程:必須擋修LN0027。"
+    }
+  ]
+}

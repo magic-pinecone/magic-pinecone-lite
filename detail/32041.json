@@ -1,0 +1,18 @@
+{
+  "serial_no": "32041",
+  "objectives": "Upon successful completion of the course, the students will be able to comprehend the following topics:\n- Deep learning and knowledge discovery in data sets\n- TensorFlow and PyTorch\n- Disaster mitigation and management data\n-- Data types\n-- Data pre-processing\n-- Data exploration\n-- Visualization\n- Classification and prediction\n- Clustering\n- Big data analytics tasks\n-- CNN\n-- LSTM\n-- LLMs/RSI\n- Future trends in DL/KDD",
+  "content": "This course introduces deep learning (DL) and knowledge discovery from data (KDD), with a special focus on emerging artificial intelligence (AI) technologies and their applications in disaster mitigation and management. Students will gain hands-on experience in developing AI-driven solutions using modern deep learning frameworks, such as TensorFlow and PyTorch.\n\nThe course will involve lectures, hands-on laboratory sessions, class discussions, homework assignments, group projects, and student presentations.\n\nUpon successful completion of this course, students will be able to:\n\n(1) Understand the fundamental principles, architectures, and recent advances in DL and AI.\n(2) Apply DL techniques and modern AI frameworks to support data-driven decision-making in disaster risk assessment, mitigation, preparedness, response, and recovery.\n(3) Learn and apply DL techniques for data classification, prediction, clustering, anomaly detection, time-series forecasting, and multimodal data analysis, including Convolutional Neural Networks (CNNs), Long Short-Term Memory (LSTM) networks, Transformers, foundation models, Large Language Models (LLMs), and generative AI. Explore emerging AI paradigms, including agentic AI and Recursive Self-Improvement (RSI).\n(4) Recognize and address key issues in the analysis, design, implementation, verification, and validation of AI systems, including model interpretability, uncertainty quantification, robustness, AI safety, and responsible AI.\n(5) Analyze, evaluate, and recommend appropriate DL and AI systems for various stakeholders in disaster mitigation and management, considering model performance, reliability, computational efficiency, and practical applicability.\n\nThe course content and learning objectives may be refined throughout the semester to reflect emerging AI technologies, evolving research trends, and students' interests. Each student will be encouraged to actively participate in shaping the direction of the course.",
+  "books": "Recommended: Google. (2026) TensorFlow Tutorials and Learning Resources, https://www.tensorflow.org/tutorials/\nTan, P.N., Steinbach, M., Karpatne, A., and Kumar, V. (2018) Introduction to Data Mining, 2nd edition, Pearson, ISBN: 978-0133128901.\nSelected case studies.",
+  "teaching_method": "講授",
+  "grading_policy": "Attendance/Participation 9\nAssignments 16\n2/3 Term Exam 25\nGroup Project 50\nTOTAL 100",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。系所:限土木工程學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。系所:限土木工程學系。年級:限三年級、四年級。"
+    }
+  ]
+}

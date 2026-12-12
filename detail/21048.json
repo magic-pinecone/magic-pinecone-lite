@@ -1,0 +1,14 @@
+{
+  "serial_no": "21048",
+  "objectives": "修課後，學生應能以距離、內積與 Gram 矩陣描述有限點集，說明球堆積、接吻數與球面碼等極值問題，並運用線性代數與線性規劃方法，推導簡單情形的上界並比較已知構造。",
+  "content": "從低維點集與球堆積的例子出發，探討球面碼、少距離集合、等角直線與球面設計。課程將以矩陣秩與正半定性推導極值上界，再介紹 Delsarte 線性規劃方法及其在球面碼上的應用。期末專題可選擇重現一項證明、分析一個構造，或比較同一問題的不同上界。\n\n講授、證明習題、課堂討論與專題報告。建議修過線性代數，並具備基本組合數學與證明閱讀能力。\n\n每週授課進度\n第 1 週　課程介紹與典型問題\n第 2 週　歐氏距離、內積與 Gram 矩陣\n第 3 週　球堆積、堆積密度與低維例子\n第 4 週　接吻數與低維構造\n第 5 週　球面碼與角距離限制\n第 6 週　少距離集合與基本構造\n第 7 週　球面二距離集合與秩上界\n第 8 週　等角直線與矩陣秩\n第 9 週　期中評量與習題講評\n第 10 週　球面設計與多項式平均\n第 11 週　Gegenbauer 多項式與正定核\n第 12 週　Delsarte 線性規劃上界\n第 13 週　上界的應用與漢明空間的對照\n第 14 週　半正定規劃概念與論文選讀\n第 15 週　期末專題口頭報告\n第 16 週　繳交書面報告與課程總結",
+  "books": "J. H. Conway and N. J. A. Sloane, Sphere Packings, Lattices and Groups, 3rd ed., Springer, 1999.\nP. Delsarte, J. M. Goethals, and J. J. Seidel, “Spherical Codes and Designs,” Geometriae Dedicata 6, 363–388, 1977.\nW.-H. Yu, “New Bounds for Equiangular Lines and Spherical Two-Distance Sets,” SIAM Journal on Discrete Mathematics 31(2), 908–917, 2017.",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "證明與習題作業 40%、期中評量 25%、期末專題口頭報告 15%、期末專題書面報告 20%。",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系碩士班、數學系博士班。"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "serial_no": "51050",
+  "objectives": "培養學生工程問題的解題及分析能力。",
+  "content": "\"1. 模糊理論的歷史\n2. 模糊集合及其基本性質\n3. 模糊集合運算\n4. 模糊關係\n5. 模糊推理\n6. 模糊邏輯\n7. 模糊推論工場\n8. 模糊化與解模糊化\n9. 模糊控制\n10. 模糊數目運算\n11. 模糊理論應用\"",
+  "books": "\"教科書：認識FUZZY第四版-理論與應用\n作者: 王文俊\n書局: 全華書局 Tel:(02)25071300; E-mail:book@ms1.chwa.com.tw\n參考書：Fuzzy sets and fuzzy logic theory and applications\n作者: George J. Klir and Bo Yuan\n書局: Prentice Hall 全華代理\"",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "期中考40%，期末考或專題30%，報告 15%，\n上課或ee-class 互動15%。",
+  "distribution_conditions": []
+}

@@ -1,0 +1,22 @@
+{
+  "serial_no": "52052",
+  "objectives": "本課程旨在培養學生對無人機系統、自主導航與環境探索技術的理論知識及實作能力。課程內容涵蓋無人機運動模型、飛行控制、路徑規劃、強化學習、狀態估測、同步定位與地圖建置（SLAM）及三維環境感知等核心技術，並結合無人機模擬平台進行實務操作。透過程式設計、實驗實作、學術論文研讀及期末專題，強化學生在自主導航演算法、系統整合與問題解決方面的能力，培養具備無人機智慧控制與自主探索技術的專業人才。",
+  "content": "無人機導航概論\n運動模型與路徑追蹤控制\n運動規劃\n強化學習（MDP、Q-Learning、DQN、Policy Gradient）\nPX4 模擬專題環境建置\n機率式狀態估測與 SLAM 後端\nGraph Optimization\n3D SLAM、ORB-SLAM、場景理解\n3D Embodied Agent",
+  "books": "\tSutton, R. S. 與 Barto, A. G.，《強化學習導論》（第二版），MIT Press，2018。\n\tThrun, S.、Burgard, W. 與 Fox, D.，《機率機器人學》，2005。\n\tMurphy, K. P.，《機器學習：機率觀點》。\n\tKoller, D. 與 Friedman, N.，《機率圖形模型：原理與技術》，2009。\n\tGoodfellow, I.、Bengio, Y. 與 Courville, A.，《深度學習》。",
+  "teaching_method": "講授",
+  "grading_policy": "作業:60%(15% for each HW)\n論文閱讀報告:10%\n期末專題(含實作、書面報告、口頭報告):30%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系碩士班、資訊工程學系軟體工程碩士班、資訊工程學系AI碩士班。"
+    },
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊工程學系。年級:限三年級、四年級。"
+    }
+  ]
+}

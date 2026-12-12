@@ -1,0 +1,22 @@
+{
+  "serial_no": "85011",
+  "objectives": "醫用物理學結合物理學、基礎醫學、分子結構、影像醫學等原理將物理學的理論應用於醫療診斷與治療，為生醫工程領域學生應具備的專業領域之一。課程將從基礎醫學物理理論與發展，再探討醫學物理於臨床診斷與治療應用原理，包含影像醫學、分子作用原理、放射治療、核子醫學、保健物理、輻射劑量測等基礎，培養學生具備臨床醫學物理的專業能力。",
+  "content": "1.\tStructure of matter\n2.\tTypes of ionizing radiation\n3.\tNuclear transformations\n4.\tRadioactive decay\n5.\tRadiation dosimetry\n6.\tInteractions of ionizing radiation with matter\n7.\tClinical radiation generators (I): x-ray tube, linear accelerator (Linac)\n8.\tMidterm\n9.\tClinical radiation generators (II): Cyclotron, Boron Neutron Capture Treatment (BNCT), and others\n10.\tRadiation biology\n11.\tBasic treatment planning\n12.\tRadiation protection and shielding (I)\n13.\tRadiation protection and shielding (II)\n14.\tPhysics in nuclear medicine\n15.\tUltrasonography\n16.\tFinal exam",
+  "books": "1. The Physics Of Radiation Therapy by F. M Khan\n2.Introduction to Radiological Physics and Radiation Dosimetry by Frank Herbert Attix.",
+  "teaching_method": "講授",
+  "grading_policy": "出席: 15％\n期中考: 30％\n期末考:40％\n小考::15％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生醫科學與工程學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限理學院學士班、輔系-生醫科學與工程學系、雙主修-生醫科學與工程學系。"
+    }
+  ]
+}

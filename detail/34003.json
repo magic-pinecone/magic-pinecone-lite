@@ -1,0 +1,18 @@
+{
+  "serial_no": "34003",
+  "objectives": "本課程目標在於傳授基本的有機化學，第一章結構與鍵結開始，引領大二的同學認識基本的有機化合物相關知識，以期在配合的有機實驗當中能靈活運用，並期望本基礎課程能使同學對實驗中常用的化學藥品與有機溶劑的性質、反應性有更深一層了解。",
+  "content": "“1. 晶體結構\n2. 結晶缺陷與固態中擴散\n3. 材料機械性質\n4. 材料破壞機制\n5. 相變化與相圖\n6. 金屬材料簡介\n7. 陶瓷材料簡介\n8. 高分子材料簡介\n9. 材料腐蝕\n10. 材料電特性\n11. 材料熱特性\n12. 材料磁性與光學性質\n13. 材料選擇“",
+  "books": "“Materials Science and Engineering An Introduction Author: William D. Callister, Jr.“",
+  "teaching_method": "講授",
+  "grading_policy": "依課程訂定",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學工程與材料工程學系。"
+    }
+  ]
+}

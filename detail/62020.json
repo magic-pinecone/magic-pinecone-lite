@@ -1,0 +1,22 @@
+{
+  "serial_no": "62020",
+  "objectives": "本課程主要以課本的順序與編排內容為主，重點為以全球地球物理中的板塊理論為核心，透過相關的地物證據與知識的培養來奠訂學生的基本認知",
+  "content": "“(1)Tectonics on a sphere: the geometry of plate tectonics(2)Past plate motions(3)Gravity(4)Heat(5)The deep interior of the Earth(6)The oceanic lithosphere: ridges, transforms, trenches and oceanic islands(7)The continental lithosphere“",
+  "books": "“The Solid Earth- An introduction to Global Geophysics, 2nd edition, Author: C. M. R. Fowler, Cambridge University Press“",
+  "teaching_method": "講授",
+  "grading_policy": "依老師課堂上公佈為主",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限地球科學學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限地球科學學系。年級:限非三年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限地球科學學院學士班。"
+    }
+  ]
+}

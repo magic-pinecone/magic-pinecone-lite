@@ -1,0 +1,26 @@
+{
+  "serial_no": "51004",
+  "objectives": "培養學生學習常微分方程、拉普拉斯轉換、以及傅立葉分析等理論及瞭解如何建立數學模式與求解方法。",
+  "content": "工程數學-I 所涵蓋的微分方程、拉普拉斯轉換、以及傅立葉分析可說是電機系電路分析、訊號與系統、與控制系統等專業基礎課程的基礎。微分方程可以說是大一微積分課程的延伸，拉普拉斯轉換則是提供解答微分方程另一種簡單方法。\n課程主題：\nI. 一階微分方程式 （First Order Differential Equations)\nII. 二階與高階線性微分方程式 (Second ＆ Higher Order Linear Differential Equations)\nIII. 拉氏轉換 (Laplace Transform)\nIV. 傅立葉轉換 (Fourier Transform)",
+  "books": "“Erwin Kreyszig, Advanced Engineering Mathematics, 10/e, John Wiley ＆ Sons, NY, 2011.“",
+  "teaching_method": "講授",
+  "grading_policy": "小考 (Quiz): 40%\n期中考(Midterm Exam): 30%\n期末考(Final Exam): 30%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系。年級:限一年級。班別:限B。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限電機工程學系。年級:限二年級、三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限資訊電機學院學士班、輔系-電機工程學系、雙主修-電機工程學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限領域專長-半導體。"
+    }
+  ]
+}

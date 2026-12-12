@@ -1,0 +1,18 @@
+{
+  "serial_no": "43011",
+  "objectives": "本課程目標是藉由專題製作來讓同學將要製作的專題置入企業組織與運作中去了解其問題與需求，並學習思考如何透過資訊科技來加以改善或解決，過程中將整合過去所學的企管知識，系統分析與設計、程式語言、資料庫等知識，並學習以團隊合作的方式來完成。",
+  "content": "本課程主要是讓學生將過去所學的課程能夠綜合應用在一個完整的應用程式開發機會，並以敏捷專案的形式完成專題的實作。授課內容以當周的開發進度與主題進行教學與機會教育；學生同時接受團隊合作與實務開發的實際訓練。專題過程中並會提供適當的補充教材例如軟體開發方法、軟體專案管理以及團隊合作模式等等，以加強學生軟體開發實務的知識。",
+  "books": "“1. Chen, C.Y. and Chong, P. (2011) Software Engineering Education: A Study on Conducting Collaborative Senior Project Development, Journal of Systems and Software, 84(3), pp.479-491\n2. Schwalbe, K. (2010) Managing Information Technology Projects. Cengage Learning Publishing Co.“",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "“課堂參與: 30％\n報告： 40％\n學習評量: 30％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊管理學系。指定課程:必須先修IM3069。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限輔系-資訊管理學系、雙主修-資訊管理學系、學分學程-創意與創業、學分學程-社會企業與社會創新。指定課程:必須先修IM3069。"
+    }
+  ]
+}

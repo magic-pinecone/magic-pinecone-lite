@@ -1,0 +1,22 @@
+{
+  "serial_no": "23027",
+  "objectives": "俾使學生學習如何利用光譜技術鑑定有機化合物結構之基本原理與如何解析各類相關光譜圖。",
+  "content": "This course introduces: (a) the fundamentals of various spectroscopic techniques; (b) analysis skill of various spectra.\n\nThe scope of this course includes:\n[1] Introduction/Basic Principles\n[2] Infrared Spectroscopy\n[3] NMR Spectroscopy\n[4] Ultraviolet Spectroscopy\n[5] Mass Spectrometry",
+  "books": "“““Introduction to Spectroscopy““, 5/e, D. L. pavia, G. M. Lampman, G. S. Kriz, and J. R. Vyvyan 2015/ Annotated by Tzu-Chau Lin\nBrooks/Cole, Cengage Learning“",
+  "teaching_method": "講授",
+  "grading_policy": "Midterm (50％)\nFinal Exam (50％)\n\nThe date of the exams follows the school schedule.",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學學系碩士班、化學學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限理學院學士班。年級:限三年級、四年級。"
+    }
+  ]
+}

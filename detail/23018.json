@@ -1,0 +1,18 @@
+{
+  "serial_no": "23018",
+  "objectives": "此課程期望能幫助同學建立利用群論及分子對稱的知識去解析並解決複雜的震動光譜、分子軌域與化學反應問題，並幫助同學建立了解更複雜光譜學及結晶學的基本知識。",
+  "content": "●\tBasic knowledge of group theory (week 1)\n●\tMolecular symmetry (week 2-3)\n●\tCharacter tables and representations of groups (week 4-6)\n●\tQuantum mechanics and symmetry-adapted linear combinations (week 7-8)\n●\tMid-term Exam (week 9)\n●\tMolecular orbital theory (week 10-11)\n●\tLigand field theory (week 12-13)\n●\tMolecular vibrations (week 14-15)\n●\tCrystallographic symmetry (week 16-17)\n●\tFinal Exam (week 18)",
+  "books": "Chemical Applications of Group Theory, 3rd edition, F. Albert Cotton",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "Homework and attendance 40％, mid-term exam 30％, final exam 30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限理學院學士班。"
+    }
+  ]
+}

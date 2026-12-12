@@ -1,0 +1,14 @@
+{
+  "serial_no": "48036",
+  "objectives": "邀請學術界講座",
+  "content": "邀請學術界講座",
+  "books": "講義",
+  "teaching_method": "研討",
+  "grading_policy": "依老師上課規定 announced in the class.",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限財務金融學系博士班。年級:限三年級。"
+    }
+  ]
+}

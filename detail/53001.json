@@ -1,0 +1,22 @@
+{
+  "serial_no": "53001",
+  "objectives": "使用實務數位邏輯系統設計發展環境進行數位邏輯電路實驗，以體驗落實數位邏輯系統之學習。",
+  "content": "週次\t內容\t備註\n1\t課程簡介與實驗分組\n2\tXilinx ISE/Vivado/HDL-Verilog/Schematic\n3\tBasic Logic Gates ＆ Boolean Algebra\n4\tAlgebra Simplification ＆ Karnaugh Maps-I\n5\tAlgebra Simplification ＆ Karnaugh Maps-II\n6\tDecoder/Encoder\n7\tSeven Segment Display ＆ LEDs\n8\tRead-Only-Memory (ROM)/Programmable Logic Arrays (PLA)\n9\tMid-Term Exam\n10\tFilp-Flops\n11\tCounters\n12\tSequential Logic Circuits\n13\tFinite State Machine and Applications\n14\tArithmetic Circuits-Adder/ Subtractor, Multiplier/Divider\n15\tArithmetic Circuits-CORDIC\n16\tRegister Files ＆ Random-Access-Memory (RAM)\n17\tPush-Down /Pop-Up Stacks/First-In-First-Out Queue (Buffer)\n18\tFinal Exam",
+  "books": "輔助教材：軟體：Isim, Xilinx ISE/Vivado；硬體：EGO-XA7 FPGA EVM\n習題講解：助教每次做實驗內容與原理說明",
+  "teaching_method": "講授\n\n實習/實驗\n\n其他",
+  "grading_policy": "實驗報告 70％\n期中考   15％\n期末考   15％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限通訊工程學系、資訊電機學院學士班。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限通訊工程學系、雙主修-通訊工程學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊電機學院學士班。"
+    }
+  ]
+}

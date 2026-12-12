@@ -1,0 +1,22 @@
+{
+  "serial_no": "23014",
+  "objectives": "培養同學對科學文獻閱讀、解析之能力，以及訓練同學進行學術演講及報告。",
+  "content": "科學文獻閱讀、解析學術演講演練",
+  "books": "科學期刊",
+  "teaching_method": "研討",
+  "grading_policy": "演講 50％ 問題回答 20％ 出席 15％ 提問 15％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學學系。年級:限四年級。"
+    },
+    {
+      "priority": 1,
+      "rule": "系所:限理學院學士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限雙主修-化學學系。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "serial_no": "43022",
+  "objectives": "介紹電子商務重要技術“資料探勘”，並透過軟體Weka的練習，以體會該技術的價值。",
+  "content": "“ What’s It All About?\n\n Input: Concepts, Instances, and Attributes\n\n Output: Knowledge Representation\n\n Algorithms: The Basic Methods\n\n Credibility: Evaluating What’s Been Learned\n\n Implementations: Real Machine Learning Schemes\n\n Data Transformations\n\n Ensemble Learning\n\n Moving on: Applications and Beyond“",
+  "books": "“1. Witten, Ian H., Eibe Frank and Mark A. Hall: Data Mining: Practical Machine Learning Tools and Techniques. 3rd Edition, Morgan Kaufmann, 2011. 新月東華教科書\n2. Han, Jiawei, Micheline Kamber and Jian Pei: Data Mining: Concepts and Techniques. 3rd Edition, Morgan Kaufmann, 2012. 新月東華. 參考書\n3. Roiger, Richard and Michael Geatz: Data Mining—A Tutorial-Based Primer. Addison Wesley, 2003. 新月東華 參考書“",
+  "teaching_method": "講授",
+  "grading_policy": "“Weka 25％\n期中考 25％\n期末考(6/19) 25％\n作業 25％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊管理學系碩士班、資訊管理學系博士班。"
+    }
+  ]
+}

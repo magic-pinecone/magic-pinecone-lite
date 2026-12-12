@@ -1,0 +1,9 @@
+{
+  "serial_no": "51058",
+  "objectives": "Assure students familiar the technologies of power converters, motor drives and their important applications.",
+  "content": "課程概述：Electric machines have been the workhorses of industry for many years. Combined with the advanced power electronics, microprocessor technologies and control theories, the electric motor drives have become sophisticated, and make many high-performance industrial applications possible. Therefore, for the graduated students major in electric power and control, the knowledge of the modern technologies of the electric motor drives is necessary.\n課程目標：Assure students familiar the technologies of power converters, motor drives and their important applications.\n\nPower Converters\n1. Introduction to power semiconductor devices\n2. Switch-mode DC-DC converters\n3. Switch-mode DC-AC inverters\nFundamental Motor Drives\n4. DC motor drives\n5. Induction motor drives\n6. Synchronous motor drives\nAdvanced Motor Drives\n7. D-Q model of AC machines\n8. Vector control of AC machines\n9. Ultrasonic motor drives\nPaper Study\n10. Final Presentation",
+  "books": "教科書 B. K. Bose, Power Electronics and AC drives. Prentice-Hall, 1986\nMohan, Undeland and Robbins, Power Electronics. John Wiley & Sons, 1995\n參考書 Related papers in motor drives and control technologies, 2001-2008",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "Midterm examination 35%\nComputer simulation home works 20%\nFinal report and presentation 40%\nLearning attitude 5%",
+  "distribution_conditions": []
+}

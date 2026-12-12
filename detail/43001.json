@@ -1,0 +1,22 @@
+{
+  "serial_no": "43001",
+  "objectives": "Designed to equip undergraduate business students with the fundamental knowledge of information technology (IT) required for advanced coursework, this course examines the historical evolution of IT, software and hardware architectures, network system design, and business applications.\n\nUpon successful completion of this course, students will be able to:\n1. Comprehend the Interplay of IT and Society: Analyze the relationship between information technology and personal contexts.\n2. Apply IT Solutions: Utilize information technology methodologies to address and resolve practical problems.\n3. Analyze Computer Architecture: Delineate the primary components and operational functions of computer systems.\n4. Evaluate Management Systems: Assess various categories of information management and their associated software applications.\n5. Design Network Systems: Leverage a foundational understanding of network architecture to plan, design, or model systems using appropriate technologies, tools, and industry standards.",
+  "content": "Information technology infrastructure\n\nOrganizations, management, and the networked enterprise\n\nKey system applications for the digital age",
+  "books": "Laudon, K. C., & Laudon, J. P. (2018). Management information systems: Managing the digital firm. Pearson.\nO'Leary, T. (2023). Computing essentials (29th ed.). McGraw Hill.",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "Midterm exam 25% Final exam 30%  Two quizzes 20%\nTeamwork Presentation 15%  In-class Exercise 10%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊管理學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊管理學系。年級:限二年級、三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-資訊管理學系、雙主修-資訊管理學系、學分學程-企業管理、學分學程-創意與創業。"
+    }
+  ]
+}

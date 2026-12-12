@@ -1,0 +1,22 @@
+{
+  "serial_no": "86009",
+  "objectives": "材料的相變化理論在能源材料、金屬材料與薄膜材料的研發，扮演關鍵的角色。本課程內容包含：熱力學與相圖、擴散、結晶界面微結構、凝固、固態材料的擴散型相變化等主題，以全方位的角度，探討各種相變化的種類及其原理，為社會培養高階材料研發專業人才。",
+  "content": "第1週 02/26 Ch1熱力學與相圖\n第2週 03/05 Ch2熱力學與相圖\n第3週 03/12 Ch2擴散\n第4週 03/19 Ch3擴散\n第5週 03/26 Ch3結晶界面與微結構\n第6週 04/02 停課\n第7週 04/09 Ch3結晶界面與微結構\n第8週 04/16 期中考週\n--------------------------------------------------------------\n第9週 04/23 Ch3結晶界面與微結構\n第10週04/30 Ch4凝固\n第11週05/07 Ch4凝固\n第12週05/14 Ch4凝固\n第13週05/21 Ch5固態擴散型相變化\n第14週05/28 Ch5固態擴散型相變化\n第15週06/04 Ch5固態擴散型相變化\n第16週06/11 期末考週－期末報告繳交",
+  "books": "1. David A. Porter, Kenneth E. Easterling, Mohamed Y. Sherif, Phase transformations in metals and alloys, CRC, 3rd edition, 2009.",
+  "teaching_method": "講授",
+  "grading_policy": "出席率Attendance：10% 作業Homework：20% 期末報告Mid-term exam：20% 期中考Mid-term report：25% 期末考Final report：25%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限永續去碳科技碩士學位學程、永續去碳科技博士學位學程。"
+    },
+    {
+      "priority": 2,
+      "rule": "學院:限永續與綠能科技研究學院。"
+    },
+    {
+      "priority": 3,
+      "rule": "學院:限工學院。"
+    }
+  ]
+}

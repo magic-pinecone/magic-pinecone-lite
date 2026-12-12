@@ -1,0 +1,9 @@
+{
+  "serial_no": "51016",
+  "objectives": "\"Providing a thorough physical understanding of the behaviors of circuit components and interconnections operated at microwave frequencies, and serving as a solid background for further studies on microwave and/or high-speed digital circuit designs.\"",
+  "content": "\"This course is designed as an intermediate course between the undergraduate course “Electromagnetics” and the graduate course “Microwave Circuits”. It is aimed at providing a thorough physical understanding of the behaviors of circuit components and interconnections operated at microwave frequencies, and serving as a solid background for further studies on microwave or high-speed circuit designs. Topics are covered in a mostly \"\"bottom-up\"\" approach, starting from a review of the basic concept of electromagnetic theory in a more straightforward way, with emphasis on the physics behind the operation of high-frequency circuits. Followed by an introduction to microwave network theory and the design of microwave passive components. The outline of this course is as follows:\n1. Introduction to microwave engineering\n2. Impedance and electrical models\n3. The physical basis of resistance, capacitance, and inductance\n4. The physical basis of transmission line\n5. Microwave network analysis\n6. Impedance matching networks\n7. Introduction to microwave circuit designs\"",
+  "books": "\"教科書：\n1. Lecture notes\n2. Eric Bogatin, Signal and Power Integrity – Simplified, Prentice-Hall, 2009\n3. David M. Pozar, Microwave Engineering, 4th ed., John Wiley & Sons, Inc., 2011.\n成績計算：期中考35%，期末考35%，作業30%。\"",
+  "teaching_method": "講授",
+  "grading_policy": "成績計算：期中考35%，期末考35%，作業30%。",
+  "distribution_conditions": []
+}

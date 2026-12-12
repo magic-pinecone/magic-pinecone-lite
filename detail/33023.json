@@ -1,0 +1,14 @@
+{
+  "serial_no": "33023",
+  "objectives": "由於電腦價格的普及與運算速度的大幅提昇，電腦輔助設計與分析(computer-aided design and analysis)商用軟體的應用，已相當廣泛地被應用來解決各式的工程問題。因此本課程希望能夠承接大一與大二的『工程圖學』與『機械製圖』等課程，讓修課的同學能夠學習到電腦輔助設計軟體技巧，同時未來也可進一步修習類似『電腦輔助工程』或『有限元素分析』等課程。本課程教授具有參變數式、特徵為基與3D實體建模(parametric and feature based solid modeling)能力的Solidworks電腦輔助設計軟體。學生修習課程後，將能展現以下的能力：\n1.熟悉電腦輔助設計軟體Solidworks之操作方法\n2.瞭解3D實體零件繪圖觀念與技巧\n3.熟悉3D零件組合圖與工程圖輸出技巧\n4.籌組團隊以電腦輔助設計軟體進行設計與繪製產品的能力",
+  "content": "1. Course introduction\n2. basic concepts, environment\n3. Sketch and constraints\n4. Elongation feature\n5. Revolution feature\n6. Reference Geometry\n7. Curved sweep out features\n8. Assembly\n10. Part drawing",
+  "books": "教科書\n深入淺出零件設計SolidWorks 2010，郭宏賓、江俊顯、柴在屏、郭彥君著，全華圖書，2011\n參考書\n深入淺出零件設計SolidWorks 2012，郭宏賓、江俊顯、康有評、向韋愷著，全華圖書，2013\nSolidWorks 2020入門到進階，2020",
+  "teaching_method": "講授\n\n個別指導",
+  "grading_policy": "期中考：1/3、期末考：1/3、期末報告：1/3",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系。年級:限三年級、四年級。"
+    }
+  ]
+}

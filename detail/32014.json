@@ -1,0 +1,18 @@
+{
+  "serial_no": "32014",
+  "objectives": "環境工程是環工領域的基本科學和工程原理入門課程。以環境化學、工程和生態學的基本原理為基礎，綜合介紹環境管理方法，著眼於長期可持續發展。來自空氣、水和土壤工程領域的案例描述污染預防和修復問題的現實解決方案，作為專業技能的實踐。",
+  "content": "簡介，工程計算，質量平衡，水質分析，水及廢水處理，空氣品質，空氣污染防制，土壤地下水污染，土壤復育，廢棄物管理與處理。",
+  "books": "Vesilind, P. A., Morgan, S. M., and Heine, L.G. (2009) , “ Introduction to   Environmental Engineering”, 3rd edition, CL Engineering.",
+  "teaching_method": "講授",
+  "grading_policy": "期中考40％、期末考40％、小考15％、平時成績5％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系。年級:限非一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。"
+    }
+  ]
+}

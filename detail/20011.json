@@ -1,0 +1,9 @@
+{
+  "serial_no": "20011",
+  "objectives": "generative AI and biomedical applications",
+  "content": "Week 1\t\t History of AI development\nWeek 2\t\t Artificial neural networks (MLP, RNN, CNN) and deep learning\nWeek 3\t\t Transformers and scaling law\nWeek 4\t\t Supervised learning and unsupervised learning\nWeek 5\t\t Large language models (LLMs)\nWeek 6\t\t Reinforcement learning, transfer learning, distillation\nWeek 7\t\t LLM hallucination, prompt engineering\nWeek 8\t\t Context engineering\nWeek 9\t\t Retrieval augmented generation (RAG)\nWeek 10\t\t Evaluation and application of RAGs\nWeek 11\t\t AI agents\nWeek 12\t\t AI models for image understanding\nWeek 13\t\t AI models of image generation and editing\nWeek 14\t\t Multi-modal LLMs\nWeek 15\t\t Humanoid robotics\nWeek 16\t\t Multi-agent AI systems",
+  "books": "M Pagano & K Gauvreau, Principles of Biostatistics, 2nd Ed. Brook/Cole, Belmont, CA, USA, 2000\n\nT Glover & K Mitchell, An Introduction to Biostatistics, 2nd Ed. Waveland Press Inc. Long Grove, IL, USA, 2008",
+  "teaching_method": "講授",
+  "grading_policy": "midterm 50%\nfinal 50%",
+  "distribution_conditions": []
+}

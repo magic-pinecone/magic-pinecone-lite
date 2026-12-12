@@ -1,0 +1,18 @@
+{
+  "serial_no": "81005",
+  "objectives": "This course introduces students to the application of game theory in two settings, which are (i) the management of common pool resources, and (ii) the optimal design of auctions.",
+  "content": "Students are expected to understand the game-theoretic approach to the management of common pool resources and appreciate the various formats of contemporary auctions, being acquainted with the necessary tools to strategize bidding behavior and solve policy problems.",
+  "books": "Required\n1.\tEspínola-Arredondo, A. ＆ Muñoz-García, F. (2021). Common Pool Resources: Strategic Behavior, Inefficiencies, and Incomplete Information. Cambridge University Press.\nRecommended\n2.\tMilgrom, P. (2004). Putting Auction Theory to Work. Cambridge University Press.\n3.\tKrishna, V. (2009). Auction Theory, 2nd Edition. Academic Press.\n4.\tMenezes, F.M. ＆ Monteiro, P.K. (2008). An Introduction to Auction Theory. Oxford University Press.\n5.\tChoi, P. ＆ Muñoz-García, F. (2021). Auction Theory: Introductory Exercises with Answer Keys. Springer Nature.\n6.\tKlemperer, P. (2004). Auctions: Theory and Practice. Princeton University Press.\n7.\tCampbell, D. (2006). Incentives, Motivation and Economics of Information, 2nd Edition. Cambridge University Press.\n8.\tRoth, A. (2016). Who Gets What – and Why: The New Economics of Matchmaking and Market Design. Cambridge University Press.\n9.\t坂井豐貴 (2014). 試閱如何設計市場機制？——從學生選校、相親配對、拍賣競標，了解最新的實用經濟學。經濟新潮社",
+  "teaching_method": "講授",
+  "grading_policy": "Problem Sets (5％ each)\t  30％\nExams (30％ each)\t          60％\nClass participation\t          10％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。年級:限四年級。"
+    }
+  ]
+}

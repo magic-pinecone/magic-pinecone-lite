@@ -1,0 +1,18 @@
+{
+  "serial_no": "86006",
+  "objectives": "“The objective of this course is to introduce the fundamentals and comprehensive knowledge in the field of nanotechnology, with the emphasis on the fabrication, characterization, properties and applications of nanomaterials including zero (quantum dots and nanoparticles), one (nanowires), two-dimensional, and some special nanomaterials. More specifically, this course will cover (1) physical chemistry of solid surface, (2) basic principles related to fabrication of nanomaterials, and (3) a comprehensive review of the established techniques and methods for the synthesis and characterization of nanomaterials and nanostructures.“",
+  "content": "1. 材料表面的物化性質\n2. 零維奈米材料性質與應用\n3. 一維奈米材料性質與應用\n4. 二維奈米材料性質與應用\n5. 其它種奈米材料製程\n6. 奈米材料的檢測技術\n7. 奈米材料的應用",
+  "books": "“Nanostructures and Nanomaterials: Synthesis, Properties and Applications, by Guozhong Cao, ISBN: 1-86094-415-9, Imperial College Press, UK, 2004.“",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "Attendance/Performance 10％ Midterm examination: 30％ Final examination: 30％ Oral presentation: 30％( each student will choose a specific type or application of nanomaterials and present to the class as a short lecture.)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限永續去碳科技碩士學位學程、永續去碳科技博士學位學程。"
+    },
+    {
+      "priority": 2,
+      "rule": "學院:限永續與綠能科技研究學院。"
+    }
+  ]
+}

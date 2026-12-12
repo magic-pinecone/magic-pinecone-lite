@@ -1,0 +1,26 @@
+{
+  "serial_no": "24016",
+  "objectives": "1. 以生物大分子結構與功能探來討生命現象之本質。2. 培養學生從不同角度及合理邏輯探討生命現象。",
+  "content": "Week\tTopic\n1\tMajor Shifts in Bacterial Transcription Ch 8\n2\tMajor Shifts in Bacterial Transcription (Ch 8)\n3\tEukaryotic RNA Polymerases and Their Promoters (Ch 10)\n4\tEukaryotic RNA Polymerases and Their Promoters (Ch 10)\n5\tGeneral Transcription Factors in Eukaryotes (Ch 11)\n6\tGeneral Transcription Factors in Eukaryotes (Ch 11)\n7\tTranscription Activators in Eukaryotes (Ch 12)\n8\tTranscription Activators in Eukaryotes (Ch 12)\n9\tChromatin Structure and Its Effects (Ch 13)\n10\tChromatin Structure and Its Effects (Ch 13)\n11\tRNA Processing I: Splicing (Ch 14)\n12\tRNA Processing I: Splicing (Ch 14)\n13\tRNA Processing II: Capping and Polyadenylation (Ch 15)\n14\tRNA Processing II: Capping and Polyadenylation (Ch 15)\n15\tOther RNA Processing Events and Post-Transcriptional\nControl of Gene Expression(Ch 16)\n16\tOther RNA Processing Events and Post-Transcriptional\nControl of Gene Expression (Ch 16)",
+  "books": "Molecular Biology, Fifth Edition; Robert F. Weaver;University of Kansas; McGraw-Hill",
+  "teaching_method": "講授",
+  "grading_policy": "Midterm 30％  (each)\nfinal exam 40％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-生命科學系、雙主修-生命科學系、學分學程-生科職涯、第二專長-生物多樣性、第二專長-生物科技。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限理學院學士班。年級:限二年級、三年級、四年級。"
+    }
+  ]
+}

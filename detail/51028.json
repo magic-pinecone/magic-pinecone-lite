@@ -1,0 +1,18 @@
+{
+  "serial_no": "51028",
+  "objectives": "建立機率必備知識，包括離散與連續隨機變數的機率分布、離散與連續隨機向量的機率分布、與隨機變數總和之機率分布。",
+  "content": "1\tIntroduction\nDiscrete Random Variables (Part I)\n2\tDiscrete Random Variables (Part II)\n3\tContinuous Random Variables (Part I)\n4\tContinuous Random Variables (Part I)\nQuiz\n5\tDiscussions - Quiz\nContinuous Random Variables (Part II)\n6\tContinuous Random Variables (Part II)\nContinuous Random Variables (Part III)\n7      Continuous Random Variables (Part III)\n8      Pairs of Random Variables (Part I)\n9      Pairs of Random Variables (Part I)\nMidterm Exam\n10\tPairs of Random Variables (Part II)\nDiscussions - Midterm Exam\n11    Pairs of Random Variables (Part II)\n12    Random Vectors\n13\tRandom Vectors\n14\tSums of Random Variables\n15\tFinal Exam\n16\tDiscussions - Final Exam",
+  "books": "1. Probability and Stochastic Processes: A Friendly Introduction for Electrical and Computer Engineers (Paperback)\nAuthors:  Roy D. Yates and David J. Goodman\nPublisher: Wiley; 4th edition, 2024.\n2. Probability and Stochastic Processes: A Friendly Introduction for Electrical and Computer Engineers (Paperback)\nAuthors:  Roy D. Yates and David J. Goodman\nPublisher: Wiley; 3rd edition, 2014.\n3. Probability and Stochastic Processes: A Friendly Introduction for Electrical and Computer Engineers (Hardcover)\nAuthors:  Roy D. Yates and David J. Goodman\nPublisher: Wiley; 2nd edition, 2005.",
+  "teaching_method": "講授\n\n其他",
+  "grading_policy": "1. 小考: 30％.\n2. 期中考: 35％.\n3. 期末考: 35％.",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限雙主修-電機工程學系。"
+    }
+  ]
+}

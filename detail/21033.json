@@ -1,0 +1,26 @@
+{
+  "serial_no": "21033",
+  "objectives": "本課程配合 EMI「機率論」正課，協助學生掌握英文機率題目的敘述與常用術語。透過例題講解與討論，學生練習辨識題目的已知條件、選用適當的機率概念，並說明解題步驟及結果的意義。",
+  "content": "本課程配合「機率論」正課進度，以英文術語、題意釐清及例題討論複習下列主題：\n一、樣本空間、事件與機率。\n二、離散型隨機變數。\n三、連續型隨機變數。\n四、隨機變數的轉換、條件期望與隨機變數的和。\n五、大數法則與中央極限定理。\n六、隨機過程入門（視正課進度選授）。\n\n選課與學分認列：\n1. 112 學年度（含）以前入學的數學系 A 班學生，本課程為必修。\n2. 113 學年度（含）以後入學的其他學生，可自由選修。\n3. 凡修習本課程者，均須於 115 學年度第 2 學期同時修習「機率論」，本課程的 1 學分方予認列。",
+  "books": "教科書\n\"Introduction to Probability (2nd Edition, 2008),\" by Dimitri P. Bertsekas and John N. Tsitsiklis, Athena Scientific, 2008.\n\n參考書\n1. \"Fundamentals of Probability with Stochastic Processes (4th Edition, 2018),\" by Saeed Ghahramani\n2. \"Mathematical Statistics with Applications (7th Edition, 2008),\" by Dennis D. Wackerly, William Mendenhall III, and Richard L. Scheaffer",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "本課程採「通過／不通過」評定，評定依據為學生於同學期「機率論」正課的成績。",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系。年級:限二年級。班別:限A。指定課程:必須同修(含先修)MA2021。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限理學院學士班。年級:限二年級。指定課程:必須同修(含先修)MA2021。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限數學系。年級:限三年級、四年級。班別:限A。指定課程:必須同修(含先修)MA2021。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限理學院學士班。年級:限三年級、四年級。指定課程:必須同修(含先修)MA2021。"
+    }
+  ]
+}

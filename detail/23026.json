@@ -1,0 +1,26 @@
+{
+  "serial_no": "23026",
+  "objectives": "“1. 基礎大氣化學\n2. 空氣汙染概論\n3. 溫室氣體“",
+  "content": "“1. 平流層化學反應\n\n2. 對流層光化學與汙染\n\n3. 溫室效應“",
+  "books": "環境化學 (作者: Colin Baird and Michael Cann) 4th Ed.",
+  "teaching_method": "講授",
+  "grading_policy": "“1. 期中考 50％\n2. 期末考 50％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學學系碩士班、化學學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學學系。年級:限二年級、三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限領域專長-永續環境化學。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限學分學程-生科職涯。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "serial_no": "20005",
+  "objectives": "分子診斷與藥物開發",
+  "content": "“1. Molecular diagnosis and therapeutic drug prediction by high throughput screening data analysis.\n2. Validation of prediction results by cell biology, biochemistry and array tools.“",
+  "books": "none",
+  "teaching_method": "講授\n研討\n實習/實驗\n個別指導",
+  "grading_policy": "Progress Report",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系系統生物與生物資訊碩士班、生醫科學與工程學系系統生物與生物資訊博士班。"
+    }
+  ]
+}

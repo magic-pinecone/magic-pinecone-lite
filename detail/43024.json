@@ -1,0 +1,22 @@
+{
+  "serial_no": "43024",
+  "objectives": "培養學生撰寫SAP ABAP程式語言的能力，此包含:\n對SAP ABAP發展環境的基本認識\nABAP基本語法的認識\nABAP report programming\nABAP dialog reporting\nSAPＡＢＡＰ進階教材的消化能力",
+  "content": "本課程主要介紹SAP的程式語言ABAP。詳見以下課程大綱表列。\n\n主題                                    課程內容/週數\n1. SAP與ABAP概論                                 2週\n2. ABAP基本觀念                                 3週\n3. ABAP Dictionary/Object Browser 1週\n4. Programming Database Updates 1週\n5. Report Programming                 3週\n6. Dialog Programming                 3週\n7 各組主題報告\n8 作業討論與練習\n\n授課 方式\n1. 講授 60％\n2. 研討 40％",
+  "books": "“1.Software Development for SAP R/3, U. Mende, Springer, 2000\n2.SPA官網for ABAP help.sap.com(SAP R/3 Enterprise)“",
+  "teaching_method": "講授\n研討\n\n個別指導",
+  "grading_policy": "上課認真寫程式 15％\n期中程式考試 25％\n期中報告（兩人一組） 30％\n期末程式考試 30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學院:限管理學院。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-資訊管理學系、雙主修-資訊管理學系、學分學程-企業資源規劃。"
+    }
+  ]
+}

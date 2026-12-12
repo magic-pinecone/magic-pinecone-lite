@@ -1,0 +1,14 @@
+{
+  "serial_no": "63015",
+  "objectives": "瞭解太陽系的基本構造和普查各行星、衛星及小物體的來源、演化和物理性質。",
+  "content": "1. 太陽系動力學\n\n2. 火星\n\n3. 金星\n\n4. 水星\n\n5. 小行星\n\n6. 彗星\n\n7. 木星和土星\n\n8. 天王星和海王星\n\n9. 冥王星和柯伊柏帶\n\n10. 系外行星\n\n11. 行星探測",
+  "books": "李春輝：行星科學導論",
+  "teaching_method": "講授",
+  "grading_policy": "“Exams: There will be one mid-term exam and one final exam. About half of the questions will be conceptual essay questions, and the other half computational problems. Exams will constitute 40％ of the final grade.“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "年級:限非一年級、非二年級。"
+    }
+  ]
+}

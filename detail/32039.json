@@ -1,0 +1,22 @@
+{
+  "serial_no": "32039",
+  "objectives": "本課程主要透過對於目前工程與環境監測需求，從基礎監測元件致動原理，至資料擷取與訊號分析、硬體整合、IT應用，以及案例分析等，企圖使各位同學能理解現場工程與環境監測作為，並可嘗試進行監測規劃與實作，契合實務應用。",
+  "content": "“1. Introduction (Week 1)\n\n2. Principle of monitoring sensor and transducer (Week 2~4)\n\n(1). Sensor and transducer type\n\n(2). Structural, Geotechnical, Geo-environmental, Hydrological target\n\n3. Data acquisition and signal processing (Week 5~7)\n\n(1). A/D conversion principle\n\n(2). Discrete signal processing\n\n4. Monitoring system Integrate ＆ setup (Week 9~12)\n\n(1). Hardware integration (including Arduino)\n\n(2). Visual Basic type programming\n\n(3). Labview Basics and Intermediate\n\n5. Applications of Information technology (IT) (Week 13~14)\n\n(1). Web development\n\n(2). Middleware\n\n(3). Networks\n\n(4). Wireless Sensor Network (WSN)\n\n(5). Internet of Things (IOT)\n\n6. Case study (Week 15~16)\n\nIncluding Structural, Geotechnical, Geo-environmental, Hydrological applications.“",
+  "books": "“ 吳瑞賢等人(2008)，天然災害防制導論，全華圖書股份有限公司\n 廖瑞堂(2001)，山坡地護坡工程設計，科技圖書\n 林榮渠 (2010)，三聯薪傳.關於大地工程與安全監測，三聯科技教育基金會“",
+  "teaching_method": "講授",
+  "grading_policy": "“˙紙筆測驗（50％)\n˙出席率( 20％)\n˙作業成績(30％)“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限碩士在職專班。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "serial_no": "43019",
+  "objectives": "本課程將介紹人工智慧與機械學習的發展與演進，並完整的介紹目前人工智慧與機械學習的相關技術，內容完整地介紹了訓練模型與演算法，包含了在實際問題的應用，並且深入探討機器學習的深層化和結構化。",
+  "content": "“人工智慧與機器學習相關技術，包含有：\n\nIntroduction to artificial intelligence\n\nWhat is intelligent agent\n\nKnowledge-based intelligent system\n\nRule-based expert system\n\nClassification (1)\n\nClassification (2)\n\nFuzzy system\n\nGenetic algorithm\n\nIntroduction to deep learning\n\nGradient decent and Backpropagation\n\nConvolution neural network\n\nRecurrent neural network\n\nMatrix factorization and Autoencoder\n\nIntroduction to reinforcement learning\n\nActor-, critic-, actor-critic-based learning\n\nIntroduction to generative adversarial network“",
+  "books": "““Artificial Intelligence: Structures and Strategies for Complex Problem Solving,” G. Luger, Addison-Wesley, 2015“",
+  "teaching_method": "講授",
+  "grading_policy": "“出席10％\n期中考30％\n期末考30％\n作業30％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊管理學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊管理學系。年級:限四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限雙主修-資訊管理學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限學分學程-商業智慧與分析、學分學程-人工智慧跨域應用(理)、學分學程-人工智慧跨域應用(文)、學分學程-金融科技、學分學程-前瞻半導體。"
+    }
+  ]
+}

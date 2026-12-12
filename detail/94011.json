@@ -1,0 +1,14 @@
+{
+  "serial_no": "94011",
+  "objectives": "Introduce statistics in the context of contemporary business. Emphasizing statistical literacy in thinking and how to apply its concepts with real data and examples to develop a deeper conceptual understanding.",
+  "content": "Chapter 7. Inferences Based on a Single Sample: Tests of Hypotheses\nChapter 8. Inferences Based on Two Samples: Confidence Intervals and Tests of Hypotheses\nChapter 9. Design of Experiments and Analysis of Variance\nChapter 10. Categorical Data Analysis\nChapter 11. Simple Linear Regression",
+  "books": "Title: Statistics for Business and Economics (2022, 14th Edition)\nAuthor: James T. McClave , P. George Benson, Terry Sincich\nPublisher: Pearson",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "Homework, Exercise, Participation, and Attendance: 35％;\nMidterm Exam: 30％;\nFinal Exam: 35％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系。年級:限二年級。班別:限B。身份:限非交換生。指定課程:必須擋修MT2041。"
+    }
+  ]
+}

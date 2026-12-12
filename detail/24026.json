@@ -1,0 +1,18 @@
+{
+  "serial_no": "24026",
+  "objectives": "介紹學生認識模式生物的發育過程",
+  "content": "“Developmental Biology\n\nThis subject is designed for undergraduate and postgraduate students who have no previous training in embryology and developmental biology related fields.   This subject is a one year course with two credits for each semester.  Interested students should have basic knowledge in Cell Biology, Biochemistry, and Molecular Biology, before they take this subject.   Students taking this subject will be introduced with the early development of four model animals, including fruit fly, zebra fish, nematode, and mouse/human.  The creation of organisms by the fertilization of sperms and eggs will also be discussed.\n\nText book: Developmental Biology, 8th edition 2006, by Scott F. Gilbert\n\nThe application of these knowledge in biomedical research and clinical therapy will be discussed at the end of each chapter.\n\nThe following is the syllabus for each semester:\n\nScheduals of Developmental Biology(I)\nIntroduction\nExperimental Embryology\nFertilization\nSex-determination\nThe saga of the germ line\nEarly development in invertebrates-Sea Urchin\nEarly development in invertebrates-C. elegans\nThe genetics of axis specification in Drosophila\n\nScheduals of Developmental Biology(II)\nEarly development in amphibians\nThe early development of  vertebrates: Fish\nThe early development of  vertebrates: Birds\nThe early development of  vertebrates: Mammals\nThe emergence of the ectoderm-CNS, EYE. and neural crest cells\nParaxial mesoderm: the derivatives of somites\nIntermediate mesoderm: the urogenital system\nLateral plate mesoderm: the vascular system/blood\nThe development of endoderm derivatives\nMetamorphosis\nRegeneration and aging“",
+  "books": "“Developmental Biology, 8th edition 2006, by Scott F. Gilbert\n\nAnd\n\nPrinciples of Development:  Lewis Wolpert\n\nPrinciples of  Developmental Biology: F. H. Wilt ＆ S. C.Hake“",
+  "teaching_method": "講授",
+  "grading_policy": "Written tests including mid-term (50％)  and final(50％) tests.",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系碩士班、生命科學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "serial_no": "53022",
+  "objectives": "資料科學是一門跨領域的專業學科，利用數學統計與電腦計算等方法來從資料萃取知識，本課程將講授資料科學的觀念與技術，並搭配個人作業與分組期末報告，培養學生掌握人工智慧時代下的重要資訊技術能力。",
+  "content": "週次\t內容\t備註\n1\tFundamentals of Big Data and Data Science\n2\tFundamentals of Big Data and Data Science\n3\tApplications of Data Science in Wireless Networks\n4\tNeural Networks\n5\tk-Nearest Neighbors\n6\tSupport Vector Machines\n7\tLinear Regression\n8\tModel Selection and Regularization\n9\tMid-term Examination\n10\tk-means\n11\tDimensionality Reduction\n12\tMarkov Decision Process and Policy Function\n13\tReinforcement Learning\n14\tMulti-agent Q Learning\n15\tPitfalls and Security Issues\n16\tPitfalls and Security Issues\n17\tPitfalls and Security Issues\n18\tFinal Project Presentation",
+  "books": "參考書(英文)：C.M. Bishop, Pattern Recognition and Machine Learning, Springer, ISBN: 978-0387310732, 2003.",
+  "teaching_method": "講授\n研討\n\n其他",
+  "grading_policy": "期中報告：20％\n期末報告：30％\n作業：50％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。學院:限資訊電機學院。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。學院:限資訊電機學院。年級:限四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限人工智慧國際碩士學位學程。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限微學程-智慧通訊技術。"
+    }
+  ]
+}

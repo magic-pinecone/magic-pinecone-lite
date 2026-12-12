@@ -1,0 +1,38 @@
+{
+  "serial_no": "21031",
+  "objectives": "修完本課程後，學生應能：\n一、區分函數列的逐點收斂與均勻收斂，並說明均勻收斂在保持連續性與逐項積分上的作用。\n二、運用上述概念分析富氏級數的收斂行為，並解釋 Gibbs 現象。\n三、若課程進度允許，能以簡單例子說明富氏分析如何用於描述訊號的頻率成分或求解偏微分方程。",
+  "content": "一、積分理論：介紹定義富氏係數與富氏轉換所需的積分概念。\n二、函數列的收斂：比較逐點收斂與均勻收斂，討論極限函數的連續性及極限與積分的交換。\n三、富氏級數與富氏轉換：討論富氏級數的收斂、Gibbs 現象、富氏轉換及其逆轉換。\n四、富氏分析的應用（視進度選授）：以簡單例子說明訊號的頻率分解，或介紹以富氏方法求解偏微分方程。",
+  "books": "本課程使用授課教師自編講義，內容涵蓋數學理論、例題及應用。\n\n參考書目：\n1. Jerrold E. Marsden 與 Michael J. Hoffman，《Elementary Classical Analysis》，第 2 版。\n2. Walter Rudin，《Principles of Mathematical Analysis》，第 3 版。\n3. Sheldon Axler，《Measure, Integration & Real Analysis》。\n4. Elias M. Stein 與 Rami Shakarchi，《Fourier Analysis: An Introduction》。",
+  "teaching_method": "講授",
+  "grading_policy": "開學後決定",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系。年級:限二年級。班別:限B。指定課程:必須擋修MA1001、擋修MA1002。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限理學院學士班。年級:限二年級。指定課程:必須擋修MA1001、擋修MA1002。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限數學系。年級:限四年級。班別:限B。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限理學院學士班。年級:限四年級。"
+    },
+    {
+      "priority": 5,
+      "rule": "系所:限數學系。年級:限三年級。班別:限B。指定課程:必須擋修MA1001、擋修MA1002。"
+    },
+    {
+      "priority": 6,
+      "rule": "系所:限理學院學士班。年級:限三年級。指定課程:必須擋修MA1001、擋修MA1002。"
+    },
+    {
+      "priority": 7,
+      "rule": "系所:限領域專長-數學分析。指定課程:必須擋修MA1001、擋修MA1002。"
+    }
+  ]
+}

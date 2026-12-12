@@ -1,0 +1,14 @@
+{
+  "serial_no": "20010",
+  "objectives": "使學生了解電腦運算對藥物設計開發的應用",
+  "content": "\"週次 授課主題 備註\n\n1 Introduction of drug design\n\n2 Basic concepts of drug development I\n\n3 Basic concepts of drug development II\n\n4 Genetic concepts and drug development I\n\n5 Genetic concepts and drug development II\n\n6 Application of biomarkers in drug development\n\n7 Introduction drug database\n\n8 Drug design analysis\n\n9 期中考\n\n10 Presentation\n\n11 Presentation\n\n12 Presentation\n\n13 Presentation\n\n14 Presentation\n\n15 Presentation\n\n16 Presentation\n\n17 Presentation\n\n18 期末考\"",
+  "books": "\"(a) “The Organic Chemistry of Drug Design and Drug Action” by Richard B.\nSilverman (Elsevier)\n(b) “Drug Discovery: A History” by Water Sneader (John Wiley)\n(c) “Wilson and Gisvold’s Textbook of Organic Medicinal and\nPharmaceutical Chemistry” 11th Edition, by John H. Block and John M. Beale,\nJr. (Lippincott Williams & Wilkin)\n(d) Nature Reviews Drug Discovery (Nature Publishing Group (Nature))\n(e) Computational Drug Design: A Guide for Computational and Medicinal Chemists 2009 DAVID C. YOUNG Computer Sciences Corporation\"",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "出席20% 口頭報告 80%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系系統生物與生物資訊碩士班、生醫科學與工程學系系統生物與生物資訊博士班。"
+    }
+  ]
+}

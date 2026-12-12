@@ -1,0 +1,22 @@
+{
+  "serial_no": "24011",
+  "objectives": "This subject is a required course designed for undergraduate students with Life Sciences as their major. This subject is a one year course with two credits for each semester. Interested students should have basic knowledge in General Biology, and general Chemistry before they take this subject. The scope of this subject includes the basic nature of biological molecules, the construction of a cell, DNA replication and cell division, cell-cell communication, and the expression of genes and its regulation.",
+  "content": "2/18\tChapter 11 Microtubules\n2/25\tChapter 11 Microtubules\n3/4\tChapter 12 Actin\n3/11\tChapter 12 Actin\n3/18\tChapter 13 Intermediate filaments\n3/25\tChapter 13 Intermediate filaments\n4/1\tChapter 19 The extracellular matrix and cell adhesion\n4/8\tChapter 19 The extracellular matrix and cell adhesion\n4/15\tMid-term exam\n4/22\tChapter 14 mitosis\n4/29\tChapter 14 mitosis\n5/6\tChapter 15 Cell cycle regulation\n5/13\tChapter 15 Cell cycle regulation\n5/20\tChapter 16 Apoptosis\n5/27\tChapter 16 Apoptosis\n6/3\tDragon boat holiday\n6/10\tChapter 17 Cancer-principles and over-view\n6/17\tFinal examination",
+  "books": "Textbook: Lewin‘s Cells, 4/5th edition.",
+  "teaching_method": "講授",
+  "grading_policy": "Midterm exam (50％)+Final exam (50％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限非三年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限理學院學士班、輔系-生命科學系、雙主修-生命科學系。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "serial_no": "34008",
+  "objectives": "學習流體力學的基本專業知識，並培養獨立思考與解決問題的能力。",
+  "content": "本課程主要介紹流體力學的基本原理及其在化學工程上的應用，內容涵蓋流體基本性質、流體靜力學、流體動力學、流體流動型態、流體阻力及管路壓降等，並介紹流體輸送設備（如泵浦、壓縮機）及流量量測方法。透過基本理論與工程案例，使學生了解流體流動與能量傳遞的關係，並具備分析及解決化工製程中流體輸送與操作問題的能力。",
+  "books": "R. Byron Bird, Warren E. Stewart, Edwin N. Lightfoot, “Transport Phenomena“, Revised 2nd ed., Wiley, 2007.",
+  "teaching_method": "講授",
+  "grading_policy": "期中考 40%\n期末考 50%\n作業 10%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學工程與材料工程學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。"
+    }
+  ]
+}

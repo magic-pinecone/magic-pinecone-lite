@@ -1,0 +1,9 @@
+{
+  "serial_no": "63027",
+  "objectives": "\"A presentation of the fundamentals of plasma measurement with a wide variety of applications in science, engineering, and other fields.\"",
+  "content": "\"Topics include:\n\nIon probes: IPEI onboard ROCSAT-1 satellite, ion flux equation, retarding potential analyzer, ion traps and ion drift meters, coordinate transformation, data calibration, ion probes onboard Sounding Rocket V, plasma probe onboard Sounding Rocket VII, space plasma sensor package onboard Sounding Rocket IX, advanced ionospheric probe onboard FORMOSAT-5 satellite, etc.\n\nFor more information, please visit http://athena.ss.ncu.edu.tw/\"",
+  "books": "\"Lecture slides will be provided in my course web site.\n\nReferences:\n\nForrester, A. T., Large Ion Beams: Fundamentals of Generation and Propagation, John Wiley & Sons, Inc., New York, 1988.\n\nHuddlestone, R. H. and S. L. Leonard, Plasma Diagnostic Techniques, 1968.\n\nHutchinson I. H., Principles of Plasma Diagnostics, Cambridge University Press, New York, 1987.\n\nKasha, M., The Ionosphere and its Interaction with Satellites, Gordon and Breach, Science Publishers Inc., New York, 1969.\n\nKruer, W., The Physics of Laser Plasma Interactions, Addison-Wesley Publishing Co., 1988.\n\nLochte-Holtgreven, W., Plasma Diagnostics, North-Holland Publishing Company, Amsterdam, 1968.\n\nMoore, J. H., C. C. Davis, M. A. Coplan, and Building Scientific Apparatus, A Practical Guild to Design and Construction, 3rd ed., Westview Press, Cambridge, 2003.\n\nRoth, J. R., Industrial Plasma Engineering, Volume 1: Principles, IOP Publishing Ltd, Bristol, 1995.\"",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "This course has no mid-term or final exams.  Two hands-on practices are requested for your grading.\n\n1. Deriving Ti and Vr from I-V curves measured by ROCSAT-1/IPEI.\n2. Deriving Te and Ti from ion probe of Sounding Rocket VII.",
+  "distribution_conditions": []
+}

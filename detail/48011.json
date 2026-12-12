@@ -1,0 +1,30 @@
+{
+  "serial_no": "48011",
+  "objectives": "本課程介紹程式語言在處理財務議題中的多種應用。我們將從回顧 Python 的基礎知識開始，聚焦於核心概念與技術。第一部分將介紹如何使用 Python 處理 Excel 和 CSV 檔案，重點放在 DataFrame 的操作，包括統計計算、資料合併、視覺化圖表及迴歸分析。此外，我們也將探討如何利用 Python 進行股票技術分析策略的回測與視覺化呈現。\n第二部分將以 Panel Data 為主題，示範 Python 如何整合會計與股票資料，建構投資組合，並進行基礎資產定價。\n第三部分將介紹 選擇權與債券定價，包括蒙地卡羅模擬及 path-dependent 金融商品的建模。\n最後，我們將實作一個基於 LLM API 的財務報表分析應用，並開發簡易的前端對話功能。\n課程目標\n課程結束後，學生將能夠：\n1. 使用 Python 分析股票、債券及衍生性商品等金融工具。\n2. 熟練處理大規模財務數據，並能進行模型構建與分析。\n3. 理解如何應用最新的 AI 技術（如 LLM）於財務報表分析與決策支援。\n本課程旨在為學生提供解決真實財務問題的實務程式能力，進一步銜接資訊科技與財務管理的橋樑。",
+  "content": "1. 開發環境及python程式語言回顧\n2. DataFrame, yfinance, 及讀取excel, csv檔案.\n3. DataFrame的Univariate及Multivariate統計分析.\n4. 股票技術分析指標及策略回測.\n5. matplotlib, plotly製圖工具.\n6. Panel Data與DataFrame的合併, groupby, rolling, apply.\n7. 投資組合的建構及多因子資產定價.\n8. Option pricing, Bond pricing.\n9. Monte Carlo及結構型商品.\n10. LLM API與Chat Session分析財務報表.",
+  "books": "自編教材",
+  "teaching_method": "講授\n\n實習/實驗\n個別指導",
+  "grading_policy": "期中小組報告/作業: 35％\n期末小組報告/作業: 35％\n平時出席成績: 10％\n平時作業: 20％\n評分方式可能視學習狀況調整",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限財務金融學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限財務金融學系。年級:限四年級。身份:限重修生。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限雙主修-財務金融學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限輔系-財務金融學系。"
+    },
+    {
+      "priority": 5,
+      "rule": "系所:限學分學程-財務金融、學分學程-商業智慧與分析、學分學程-金融科技。"
+    }
+  ]
+}

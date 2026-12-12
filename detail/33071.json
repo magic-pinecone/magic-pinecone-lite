@@ -1,0 +1,18 @@
+{
+  "serial_no": "33071",
+  "objectives": "The objective of this course is to provide the students with the general culture in medical robotics. They will explore the basic knowledges of several topics allowing the application of robots to medical tasks.",
+  "content": "Introduction\nLiterature review\nSpecification analysis\nMechanism design\nDesign methodology\nInter-operative sensors and registration\nVision-base control\nInteraction modeling and force control\nTele-manipulation\nCo-manipulation",
+  "books": "Medical Robotics, 1st Edition by Jocelyne Troccaz.\nLiterature review.",
+  "teaching_method": "講授",
+  "grading_policy": "3-4 exams of equal weigth",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系碩士班、機械工程學系光機電工程碩士班、能源工程研究所碩士班、機械工程學系博士班、機械工程學系光機電工程博士班、機械工程學系工學博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限機械工程學系。年級:限四年級。"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "serial_no": "63024",
+  "objectives": "一. 機率，統計，及隨機過程知識的建立．\n二. 隨機過程於雷達觀測上的應用．\n三. 傅立葉轉換與波譜知識的建立．\n四. 傅立葉轉換與波譜於資料分析上的應用．",
+  "content": "本課程主要分為兩大部份，第一部份為隨機過程，第二部份則介紹波譜的形成及分析．第一部份當中介紹各種機率及統計獨立，隨機變數，隨機變數的獨立，及隨機過程的定義及要件．接著介紹統計平均，特徵函數，相關，相關函數及時間平均．第二個部份先介紹連續性傅立葉轉換及其相關特性，及相關函數和轉置函數的特性．接著衍生出不連續性的傅立葉轉換及相關函數和轉置函數的表示法，用法及特性．其中將論及波譜的形成，錯位，溢出，及如何解決．最後將討論能量密度波譜的形成及資料視窗的使用時機。",
+  "books": "An Introduction to the Theroy of Random signals and noise.\nThe fast fourier transform.",
+  "teaching_method": "講授",
+  "grading_policy": "Class discussion 40％ and Homework 60％",
+  "distribution_conditions": []
+}

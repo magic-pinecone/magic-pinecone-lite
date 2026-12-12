@@ -1,0 +1,18 @@
+{
+  "serial_no": "61035",
+  "objectives": "Enhance understanding of the boundary layer physical processes.",
+  "content": "“1.Mean boundary layer characteristics\n\na) boundary layer definition\n\nb) turbulent transport\n\nc) boundary layer structure\n\nd) Taylor’s Hypothesis\n\n2. Mathematics\n\na) eddy flux and turbulent kinetic energy\n\nb) statistical methods\n\n3. Governing Equations\n\na) equation of mean variable in a turbulent flow\n\nb) Simplifications, approximations\n\n4. Prognostic equations for turbulent flux\n\n5. Turbulence kinetic energy\n\n6. Turbulence Closure Techniques\n\na) closure problem\n\nb) local closure and nonlocal closure\n\n7.Boundary conditions and external forcing\n\na) surface turbulent flux\n\nb) surface energy budget equations\n\nc) radiation budget\n\nd) partitioning of flux into sensible and latent heat flux\n\ne) land surface model\n\n8. Similarity theory\n\na) Buckingham Pi dimensional analysis methods\n\nb) stable, neutral and convective BL similarity relationship\n\nc) inertial subrange\n\n9. PBL and air quality\n\n10. Measurement and simulation methods, analysis method, large eddy simulations“",
+  "books": "“An introduction to boundary layer meteorology\nBy Roland B. Stull“",
+  "teaching_method": "講授",
+  "grading_policy": "“term paper (25％)\nHomework Assignment (20％)\nClass Participate (5％)\nMidterm (25％)\nFinal Exam (25％)“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。學院:限非文學院、非管理學院、非客家學院。年級:限四年級。"
+    }
+  ]
+}

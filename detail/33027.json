@@ -1,0 +1,26 @@
+{
+  "serial_no": "33027",
+  "objectives": "使學生理解基礎的材料冶金現象、成分與性質的分析、材料缺陷結構、金屬製造技術與原理、近代先進材料的基礎原理與材料特性。",
+  "content": "\"Chapter 1: The Structure of Metals\n?Chapter 2: Characterization Techniques\n?Chapter 3: Crystal Binding\n?Chapter 4: Introduction to Dislocations\n?Chapter 5: Dislocations and Plastic Deformation\n?Chapter 6: Elements of Grain Boundaries\n?Chapter 7: Vacancies\n?Chapter 8: Annealing\n?Chapter 9: Solid Solutions\nChapter 10-13: Phase Diagrams & Diffusion\nCh1~Ch9為本課程主要核心內容。\n補充教材: 近代晶體材料之合成與應用、奈米材料、光電材料、複合材料、缺陷與機械強度等\n實作觀摩: 奈米材料合成與分析\"",
+  "books": "\"Physical Metallurgy Principles, Fourth Edition,Reza Abbaschian, Lara Abbaschian, Robert E. Reed-Hill\"",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "期中考: 30 %\n期末考: 40 %\n出席率(或小考)+作業(含習題或報告): 30 %",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系。年級:限三年級。班別:限B。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限機械工程學系。年級:限一年級、二年級、四年級。班別:限B。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限機械工程學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限非機械工程學系。"
+    }
+  ]
+}

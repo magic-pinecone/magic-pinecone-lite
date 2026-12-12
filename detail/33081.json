@@ -1,0 +1,14 @@
+{
+  "serial_no": "33081",
+  "objectives": "精密機械製造為許多工程領域的基礎學科與組成架構之一，更為機械系及許多工程學系訂為大學部必修基礎科目，本課程乃授與學生必要的精密機械製造知識，包含了解生產機械零件、零組件可採用之加工法，所需之設備；加工後成品之特性，生產成本等，作為日後學習相關進階課程及各式工程應用之用。本課程主要教學目標乃在培養學生在從事相關製造程序設計與分析時，能夠具有基本的能力與素養。",
+  "content": "精密機械製造為許多工程領域的基礎學科與組成架構之一，更為機械系及許多工程學系訂為大學部必修基礎科目，本進階課程延續大學部機械製造基本課程，進一步授與研究所學生必要的精密機械製造實務知識與相關塑性力學原理，並包含生產機械零件、零組件可採用之加工法，所需之設備；加工後成品之特性，生產成本等，由基礎課程逐步進入至進階的專業實務領域中，作為日後實務及各式工程應用之需要。課程內容亦將介紹實際之金屬成型(鍛造、鈑金成型)與金屬切削製程之有限元素分析等，並將各應用領域的製程模擬知識加以整合及運用，藉由基礎理論、製程模擬與實際應用結合，培養理論與工程技術兼具的精密機械製造實務與模擬相關人才。",
+  "books": "\"Textbook:\n1. Principles of Modern Manufacturing, SI version and 4th Edition, Mikell P. Groover, John Wiley & Sons, Inc., Hoboken, New Jersey\n2. 自編講義及教材\n\nReferences:\n1. Fundamentals of Modern Manufacturing, Materials, Processes, and Systems, Third Edition\nMikell P. Groover, John Wiley & Sons, Inc., Hoboken, New Jersey\n2. Kalpakjian and Schmid, “Manufacturing Processes for Engineering Materials, 5th edition.\n3. J. Schey, “Introduction to Manufacturing Processes, 3rd edition.\"",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "\"– 20% participation and in-class 10-min quiz\n– Midterm proposal & exam, each 20%.\n– Final project, 40%\"",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士在職專班。學院:限工學院。系所:限機械工程學系碩士在職專班。"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "serial_no": "64025",
+  "objectives": "復習基礎統計學及研習地球科學統計學專業知識，並加強學生之數理基礎、邏輯能力及程式設計能力。",
+  "content": "(1) 基礎統計回顧，\n(2) 地球科學時間系列資料分析，\n(3) 半變異圖，\n(4) 空間資料分析及Kriging，\n(5) 地球科學趨勢分析，\n(6) 多變量分析。",
+  "books": "Davis, John C. (2002) Statistics and Data Analysis in Geology, 3rd. edition, John Wiley & Son, 638p.",
+  "teaching_method": "講授\n研討\n\n其他",
+  "grading_policy": "(1) 隨堂作業, 70%\n(2) 期末專題報告, 25%\n(3) 上課提問及回答情形, 5%",
+  "distribution_conditions": []
+}

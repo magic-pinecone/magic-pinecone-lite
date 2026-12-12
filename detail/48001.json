@@ -1,0 +1,26 @@
+{
+  "serial_no": "48001",
+  "objectives": "This introductory course provides a broad overview of the fundamental concepts and contemporary practices in finance. Given the wide range of topics in the field, the course focuses on introducing the major themes and core ideas in areas such as corporate finance, investment strategies, ESG principles, international finance, derivatives, econometrics, and insurance. The purpose is offering students a clear and accessible understanding of each domain without going into excessive technical depth. Through this course, students will gain a solid foundation in the key areas of finance and develop an appreciation for the discipline’s breadth and real-world applications.",
+  "content": "1. Foundations of Finance\nIntroduction to what finance is, why it matters, and how it operates, providing the conceptual framework for the rest of the course.\n2. Corporate Finance (Module I, II, & III)\nA multi-part module covering the core principles of corporate financial decision-making, including capital structure, investment planning, firm valuation, and risk management.\n3. ESG in Finance\nA conceptual overview of how Environmental, Social, and Governance factors shape corporate policies and investment strategies.\n4. Investment Analysis (Module I & II)\nA two-part module introducing asset valuation, portfolio theory, and investment strategies in contemporary financial markets.\n5. International Finance\nUnderstanding global financial systems, exchange rate dynamics, and cross-border financial decision-making.\n6. Derivatives Markets\nAn introduction to derivatives such as options and futures, focusing on their roles in hedging, risk transfer, and speculation.\n7. Econometrics & Insurance\nA concise overview of quantitative tools used in financial analysis (econometrics) followed by an introduction to insurance markets and basic risk-pooling mechanisms.",
+  "books": "Self-made.",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "Attitude and Participation               10%\nQuizzes     \t\t\t\t\t\t\t50%\nFinal Exam \t\t\t\t\t\t\t40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限財務金融學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限財務金融學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限雙主修-財務金融學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "學院:限管理學院。"
+    }
+  ]
+}

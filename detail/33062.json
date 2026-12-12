@@ -1,0 +1,22 @@
+{
+  "serial_no": "33062",
+  "objectives": "This course will introduce the current challenge in the thermal management of electronic devices, and some commonly used methods to dissipate heat from electronic system (From simple air cooling to heat pipe). Following by advanced heat dissipation methods and the pros and cons in each method.",
+  "content": "This is a lecture-based classes including homework and a presentation is required at the end of the semester.\nSchedule for each week\n1: Course introduction\n2/3: Air cooling\n4/5/6: Single phase liquid cooling\n7/8: Pool boiling\n9: Midterm\n10/11: Flow Boiling\n12: Thin film evaporation\n13/14: Condensation\n15: Heat pipe\n16: Final exam/final presentation",
+  "books": "References:\n1. Springer, S. Kakaç, H. Yüncü, K. Hijikata, Cooling of electronic systems.\n2. ASME Press, Lian-Tuu Yeh and Richard C. Chu, Thermal management of microelectronic equipment.\n3. Incropera, Bergman and Lavine‘s Fundamentals of heat and mass transfer, 8th edition.",
+  "teaching_method": "講授",
+  "grading_policy": "Course will be determined by one midterm exam (15％), one final exam (15％), one research report (10％), one fianl presentation (30%) and class activity (30％).",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限機械工程學系碩士班、機械工程學系光機電工程碩士班、能源工程研究所碩士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限機械工程學系博士班、機械工程學系光機電工程博士班、能源工程研究所博士班、機械工程學系工學博士班。"
+    }
+  ]
+}

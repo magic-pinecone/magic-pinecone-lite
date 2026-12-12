@@ -1,0 +1,14 @@
+{
+  "serial_no": "60007",
+  "objectives": "本課程著重於大氣物理、動力學與化學的量化與分析面向，融合基礎與應用研究。課程中的學生將深入了解大氣科學，同時培養跨領域研究技能，涉及環境科學、水文學與永續科學等相關領域，特別是在氣候變遷背景下的應用。",
+  "content": "氣候與氣候變遷、中尺度氣象、極端天氣、行星邊界層與空氣污染、遙測、平流層",
+  "books": "Meteorology Today，An Introduction to Dynamic Meteorology, Middle Atmosphere Dynamics",
+  "teaching_method": "講授",
+  "grading_policy": "Midterm examination 40％; Final examination 40％; Attendance rate/Class performance 20％.",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學院:限地球科學學院。系所:限地球系統科學國際研究生博士學位學程。"
+    }
+  ]
+}

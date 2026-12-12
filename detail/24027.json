@@ -1,0 +1,22 @@
+{
+  "serial_no": "24027",
+  "objectives": "使學生了解免疫學的基本及進階知識及相關研究領域。課程主要包含先天及後天免疫的學理知識，免疫系統中各種細胞/分子的結構、特性及功能，以及臨床上免疫系統與過敏、自體免疫疾病及免疫功能失調的關係等，均為本課程的重點。",
+  "content": "1 Introduction; Chap. 1 Elements of the immune system and their roles in defense\n2 Chap. 2 Innate immunity: the immediate response to infection\n3 Chap. 3 Innate immunity: the induced response to infection\n4 Chap. 3 Innate immunity: the induced response to infection\n5 Chap. 4 Antibody structure and generation of B-cell diversity\n6 Chap. 5 Antigen recognition by T lymphocytes\n7 Chap. 5; Chap. 6. The development of B lymphocytes\n8 Chap. 6. The development of B lymphocytes\n9 Midterm exam\n10 Chap. 7 The development of T lymphocytes\n11 Chap. 7; Chap. 8 T cell-mediated immunity\n12 Chap. 8 T cell-mediated immunity\n13 Chap. 9 Immunity mediated by B cells and antibodies\n14 Chap. 9 Immunity mediated by B cells and antibodies\n15 Chap. 10 Preventing infection at mucosal surfaces\n16 Final exam",
+  "books": "1. Janeway's Immunobiology 9th by Kenneth Murphy 2017\n2. Publisher References: Articles published online or in journals",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "Midterm exam 40%,\nFinal exam 40%,\nOral and/or written report & participation 20%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系碩士班、生命科學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "學院:限生醫理工學院。"
+    }
+  ]
+}

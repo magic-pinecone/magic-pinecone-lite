@@ -1,0 +1,22 @@
+{
+  "serial_no": "51033",
+  "objectives": "使大學部學生對電磁學具有實際應用概念",
+  "content": "“◎Power meter and attenuator\n\n-Discussions on Ethics for Engineers\n\n-Power meter\n\n-Attenuator\n\n-S-parameters\n\n-Transmission line\n\n◎Network analyzer\n\n-S-parameters\n\n-Smith chart\n\n-Passive components\n\n-Active components\n\n◎Rectangular waveguide\n\n-Waveguide\n\n-Directional coupler\n\n-Magic-T\n\n-Cavity\n\n◎Impedance match\n\n-Measurement\n\n-EDA tool simulation\n\n-PCB fabrication\n\n-Single-section match\n\n◎Wireless communication\n\n-Satellite communication\n\n-Broadcast\n\n-Wireless LNA\n\n-Mobile communication“",
+  "books": "“教科書：自編講義\n參考書：David M. Pozar, Microwave Engineering, John Wiley ＆ Sons, Inc.“",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "“Lab 80％\nProject 20％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系、通訊工程學系、資訊電機學院學士班。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限雙主修-電機工程學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限領域專長-電波工程。"
+    }
+  ]
+}

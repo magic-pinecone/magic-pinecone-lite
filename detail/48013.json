@@ -1,0 +1,22 @@
+{
+  "serial_no": "48013",
+  "objectives": "This course aims to give a broad understanding of what International Finance is, what the factors that can affect the financial returns of a multinational firm are, and what the firm can do to diminish its exposure to these factors. We will cover the topics below.",
+  "content": "Chapter 1: Multinational Corporations and Multinational Financial Management\nChapter 2: Exchange Rate System\nChapter 4: Exchange Rate and Foreign Exchange Market\nChapter 5: International Parity Conditions and Exchange Rate Forecasting (I)\nChapter 6: International Parity Conditions and Exchange Rate Forecasting (II)\nChapter 10: International Cost of Capital and Capital Structure\nChapter 11: International Financing and International Financial Markets\nChapter 12: Foreign Direct Investment\nChapter 14: International Capital Budgeting",
+  "books": "Hwang, Jyh-Dean, 2025, Essential of Multinational Financial Management",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "will be announced in the first week",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限財務金融學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限財務金融學系。年級:限四年級。指定課程:必須先修FM2031、先修FM2032。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限雙主修-財務金融學系。指定課程:必須先修FM2031、先修FM2032。"
+    }
+  ]
+}

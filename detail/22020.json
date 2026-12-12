@@ -1,0 +1,22 @@
+{
+  "serial_no": "22020",
+  "objectives": "提供學生在電磁學，光學，及近代物理的基礎理解。",
+  "content": "電荷、電場及庫倫定律，高斯定律，電位、電位能與電容，電流及電路，磁力與磁場，電磁感應及交流電，馬克斯威爾方程式與電磁波，光學，狹義相對論及量子力學",
+  "books": "教科書:\nRichard Wolfson, Essential University Physics Vol. 2 (4th Ed., 2012 Pearson Education, Inc.)",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "小考: 10%\n期中測驗: 45％\n期末測驗: 45％.",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系。年級:限一年級。班別:限A。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限電機工程學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限理學院學士班。年級:限一年級。"
+    }
+  ]
+}

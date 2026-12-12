@@ -1,0 +1,30 @@
+{
+  "serial_no": "52015",
+  "objectives": "This course provides an introduction to mathematical modeling of computational problems. It covers the common algorithms, algorithmic paradigms, and data structures used to solve these problems. The course emphasizes the relationship between algorithms and programming, and introduces basic performance measures and analysis techniques for these problems.",
+  "content": "Topics:\nChapter 1: The Role of Algorithms\nChapter 3: Characterizing Running Time\nChapter 4: Divide-and-Conquer\nChapter 7: Quicksort\nChapter 8: Linear Time Sorting\nChapter 9: Order Statistics\nChapter 11: Hash Tables\nChapter 12: Binary Search Trees\nChapter 17: Augmenting Data Structures\nMidterm Exam\nChapter 16: Amortizing Analysis\nChapter 14: Dynamic Programming\nChapter 15: Greedy Algorithms\nChapter 20: Elementary Graph Algorithms\nChapter 22: Single-Source Shortest Paths\nChapter 23: All-Pairs Shortest Paths\nChapter 24: Maximum Flow\nChapter 34: NP-Completeness\nFinal Exam",
+  "books": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, and Clifford Stein, Introduction to Algorithms, 4th Ed. The MIT Press\nISBN-13: ‎ 978-0262046305",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "Homework Assignments\t20％ (4 assignments, 5％ for each)\nProgramming Assignments\t20％ (2 projects, 10％ for each)\nProgramming Exams\t20％ (2 programming exams, 10％ each)\nMidterm Exam\t20％\nFinal Exam\t20％\nTotal\t100％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系。年級:限二年級。班別:限A。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊電機學院學士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-資訊工程學系、雙主修-資訊工程學系、第二專長-資訊工程程式設計。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限領域專長-軟體系統開發。"
+    }
+  ]
+}

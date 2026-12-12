@@ -1,0 +1,9 @@
+{
+  "serial_no": "51030",
+  "objectives": "Build a solid foundation for quantum mechanics",
+  "content": "\"課程概述：Depict the concepts of quantum theory\n課程目標：Build a solid foundation for quantum mechanics\nKets, Bras, operators and eigenvalue problem\n-Absolute size and the superposition principle\n-Kets and Bras\n-Linear operators\n-Eigenvalues and iegenvectors\nMomentum of a free particle And wave packets\n-Momentum states of a free particle\n-Normalization of momentum eigenfunctions\n-Wave packets\n-Wave packet motion and group velocities\nCommuntators,And uncertainty principle\n-Commutators and simultaneous eigenfunctions\n-Expectation values and averages\n-The uncertainty principle\nSchrodinger equation\n-Schrondinger equation\n-Equation of motion of the expectation value\n-The free particle energy eigenvalue problem\n-Particle in a box energy eigenvalue problem\nHarmonic oscillator\n-Quantum harmonic oscillator in schrodinger representation\n-Quantum harmonic oscillator in Dirac representation\n-Time-dependent harmonic oscillator wave packet\"",
+  "books": "\"教科書 Elements of quantum mechanics author: M D Fayer\n參考書 Modern Quantum mechanics, J. J. Sakurai\"",
+  "teaching_method": "講授",
+  "grading_policy": "Mid-term and final examination 70%\nAttendances and quizzes  30%",
+  "distribution_conditions": []
+}

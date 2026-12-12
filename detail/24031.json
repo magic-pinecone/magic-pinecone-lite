@@ -1,0 +1,26 @@
+{
+  "serial_no": "24031",
+  "objectives": "“Translational medicine is a rapid emerging field to apply science discoveries to benefit human health. The advanced of NGS technology and big data analysis further promotes the bidirectional links between bench and bedside. Therefore, the objective of this course is as follows:\n1. To introduce the background and knowledge to embark translational medicine researches, including drug development, novel treatments and diagnostic tools.\n2. To become familiar with various topics of translational researches, as well as cutting-edge approaches though literature discussions\n3. To increase the motivation in broadening research domains and exploring potential medical-related medicine.“",
+  "content": "“1. Introduction and background\n2. General concepts of translational medicine\n3. Genomics and cancer medicine I: CNV and SNP\n4. Genomics and cancer medicine II: GWAS\n5. Drug development and animal models\n6. Clinical drug trials\n7. Precision and personal medicine\n8. Advances in Omics Science\n9. Mid-term Exam\n10. To be or not to be? Gene–editing\n11. A new hope for detection? Liquid biopsy\n12. The more the merrier? Antioxidants and cancer\n13. Modeling cancer in Fly (I)\n14. Modeling diabetics in Fly (II)\n15. Gut microbes and metagenomics in Health and diseases\n16. Bioengineering (Invited speaker)\n17. Student presentation\n18. Final Exam“",
+  "books": "“Translational medicine: Tools and Techniques, 1st Edition, Aamir Shahzad\nScientific papers“",
+  "teaching_method": "講授",
+  "grading_policy": "Mid-term: 25％     Final: 25％     Presentation: 30％   Participation: 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系碩士班、生命科學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限學士班。學院:限理學院、生醫理工學院。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限碩士班、博士班。學院:限理學院、生醫理工學院。"
+    }
+  ]
+}

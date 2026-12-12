@@ -1,0 +1,26 @@
+{
+  "serial_no": "94002",
+  "objectives": "本課程為經濟學的入門課程，旨在引發同學對經濟學這門學問的學習興趣，並讓同學體認到經濟學是一門非常實用的學問。本課程分為「個體經濟學」與「總體經濟學」兩個部份。「個體經濟學」主要在探討家計部門與廠商如何決策以及其決策合起來如何影響各式各樣的市場價格。「總體經濟學」主要在探討所得水準、一般物價水準、利率以及匯率等總體經濟變數如何決定，以及政府的財政與貨幣政策如何影響這些經濟變數。\n本課程上學期的課程內容主要以個體經濟學為主，涵蓋需求、供給、市場、國際貿易、廠商行為和產業組織、環境與租稅等問題。 下學期的課程內容主要以總體經濟學為主，涵蓋國民所得、物價、失業率、經濟成長、貨幣體系、國際金融、政府財政和貨幣政策效果、與景氣循環等問題。",
+  "content": "“Part 1: INTRODUCTION\n- Economists’ Ways of Thinking\nPart 2: HOW MARKETS WORK\n- Supply and Demand\n- Elasticity and Its Applications\nPart 3: EFFICIENCY\n- Government Policies\n- Externalities\nPart 4: GLOBAL MARKETS\n- Gains from Trade\n- International Economics\nPart 5: FIRM BEHAVIOR AND THE ORGANIZATION OF INDUSTRY\n- The Costs of Production\n- Competitive Markets\n- Monopoly\n- Monopolistic Competition\n- Oligopoly\nPart 6: INTRODUCTION TO MACRONOMICS\n- Macroeconomic Trends\nPart 7:MONITORING MACRO- ECONOMIC PERFORMANCE\n- Measuring a Nation’s Income\n- Measuring the Cost of Living\n- Unemployment\n- Inflation\n- Production and Growth\nPart 8: ECONOMIC FLUCTUATIONS\n- Aggregate Demand and Aggregate Supply\n- Business Cycle\nPart 9: MACROECONOMIC POLICY\n- Financial System\n- Fiscal Policy\n- Monetary System\n- Monetary Policy\nPart 10: TOPICS FOR FURTHER STUDY\n-　Information Economics\n-　Consumer Choice\n-　Transaction Costs and Property Rights\nExamination“",
+  "books": "“N.G. Mankiw (2023), Principles of Economics, 10/e, Cengage Learning.“",
+  "teaching_method": "講授",
+  "grading_policy": "期中考(35點)\n期末考(35點)\n小考或作業代替(30點)\n開學第一周於上課教室發放選課密碼卡",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊管理學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊管理學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-資訊管理學系、雙主修-資訊管理學系、學分學程-創意與創業。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限理學院學士班。"
+    }
+  ]
+}

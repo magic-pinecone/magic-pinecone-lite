@@ -1,0 +1,22 @@
+{
+  "serial_no": "33016",
+  "objectives": "本課程為電路與電子元件的基礎專業科目，專為機械系設計的單一學期的內容，著重在培養學生分析電子電路問題的能力。",
+  "content": "1. 電路變數與電路元件\n2. 電阻電路\n3. 電路分析技巧\n4. 電容、電感與互感\n5. 半導體材料與二極體\n6. 二極體電路\n7. RL、RC與RLC電路\n8. 雙極接面電晶體\n9. 運算放大器",
+  "books": "1. (電路學部分教科書) Electric Circuits 11/e, Global Edition. (by James W. Nilsson , Susan Riedel) 2019.\n2. (電子學部分參考書) Microelectronics: Circuit Analysis and Design 4/e (by Donald A. Neamen) 2010.",
+  "teaching_method": "講授\n\n其他",
+  "grading_policy": "平常成績 20％ (作業、出席率、課堂參與表現)\n期中考 40％\n期末考 40％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系。年級:限二年級。班別:限C。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限機械工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限工學院學士班。年級:限二年級。"
+    }
+  ]
+}

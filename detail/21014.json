@@ -1,0 +1,22 @@
+{
+  "serial_no": "21014",
+  "objectives": "學習微分與積分的基本知識, 培養列式, 求解及解釋問題的應用能力",
+  "content": "In this course, we will study the following topics:\n9. Infinite Sequences and Series.\n10. Parametric Equations and Polar Coordinates.\n11. Vectors and the Geometry of Space.\n12. Vector-Valued Functions and Motion in Space.\n13. Partial Derivatives.\n14. Multiple Integrals.",
+  "books": "\"Thomas' Calculus 14/e in SI Units, Thomas.\"",
+  "teaching_method": "講授",
+  "grading_policy": "小考 10％\n作業 10％\n會考四25％\n會考五25％\n會考六30％\nPython作業5％\n其他5％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系。年級:限一年級。學號:限雙號。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊工程學系、通訊工程學系、資訊電機學院學士班。年級:限一年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限資訊工程學系、通訊工程學系、資訊電機學院學士班。年級:限非一年級。"
+    }
+  ]
+}

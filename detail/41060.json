@@ -1,0 +1,18 @@
+{
+  "serial_no": "41060",
+  "objectives": "“第一單元    【資訊管理觀念介紹】\n第二單元    【資料處理與資料庫】\n第三單元    【資訊系統】\n3.1 資訊系統 (Information Systems)\n3.2 企業內一般資訊資源的管理\n第四單元    【企業應用的各種資訊系統介紹】\n4.1 MIS, 4.2 MRP/MRP II, 4.3 MES/SFC,  4.4 CIM, 4.5 DSS, 4.6 ERP\n第五單元    【企業與資訊應用】\n5.1  IT/IS 組織行為\n5.2  IT/IS 策略規劃\n5.3  IT/IS 的規劃與建置\n5.3  IT/IS 經濟效益\n5.4  資訊部門的組織與任務設計\n5.5  資訊業務的委外\n5.6  IT/IS 資訊安全\n5.7  IT/IS 法律問題\n第六單元    【資訊管理發展中領域簡介】“",
+  "content": "“第一單元    【資訊管理觀念介紹】\n第二單元    【資料處理與資料庫】\n第三單元    【資訊系統】\n3.1 資訊系統 (Information Systems)\n3.2 企業內一般資訊資源的管理\n第四單元    【企業應用的各種資訊系統介紹】\n4.1 MIS, 4.2 MRP/MRP II, 4.3 MES/SFC,  4.4 CIM, 4.5 DSS, 4.6 ERP\n第五單元    【企業與資訊應用】\n5.1  IT/IS 組織行為\n5.2  IT/IS 策略規劃\n5.3  IT/IS 的規劃與建置\n5.3  IT/IS 經濟效益\n5.4  資訊部門的組織與任務設計\n5.5  資訊業務的委外\n5.6  IT/IS 資訊安全\n5.7  IT/IS 法律問題\n第六單元    【資訊管理發展中領域簡介】“",
+  "books": "“Management Information Systems, J. O’Brien and G. M. Marakas, 11 ed. McGraw-Hill Inc., 2012.\nManagement Information Systems, K. E. Lauden and J. P. Lauden, 16 ed. Pearson Education Inc., 2011\nManaging ＆ Using Information Systems: A Strategic Approach, K. E. Pearlson and C. S. Saunders, John Wiley ＆ Sons, Inc., 2006\nCorporate Information Strategy and Management: Text and Cases, L.M. Applegate, R.D. Austin and D.L. Soule, 8ed. McGraw-Hill, 2009\nInformationsmanagement, S. Voss, K. Gutenschwager, Springer-Verlag, 2007\nWirtschaftsinformatik, P. Mertens, Springer-Verlag, 2004“",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "期中考 20％\n期末考 20％\n個案應用討論與報告(書面報告+現場報告及答詢) 60％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系碩士在職專班。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限企業管理學系碩士在職專班。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "serial_no": "34022",
+  "objectives": "本課程旨在培養學生對程序控制之核心概念與實務應用的完整理解。內容將從程序控制的基本原理出發，使學生建立對常見控制方式的初步認知，並進一步熟悉動態模式建模、低階線性系統行為與相關鑑別技術。在此基礎上，課程將介紹比例、積分、微分控制器的運作原理，並訓練學生分析閉環系統之動態特性與穩定性。學生亦將學習 PID 控制器的調諧方法，以及串級控制、凌駕控制、前饋控制等多種實用控制架構之設計原則與應用情境。最後，課程將引導學生運用 Aspen Dynamics 進行動態模擬，以提升其將理論整合至化工程序控制實務的能力。",
+  "content": "1. Basic Elements of Process Control\n2. Process Dynamics\n3. Sensor\n4. Valve\n5. PID Controllers\n6. Controller Tunning\n7. Feedback Control\n8. Feedforward Control\n9. Cascade Control\n10. Override\n11. Control of Individual Units\n12. Aspen Dynamics Workshop",
+  "books": "Process Dynamics and Control (or Process Dynamics and Control Techniques) by Seborg et al. 4th Edition",
+  "teaching_method": "講授",
+  "grading_policy": "課堂出席 20%\n期中考: 40%\n期末考: 40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系。年級:限四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學工程與材料工程學系、工學院學士班。"
+    }
+  ]
+}

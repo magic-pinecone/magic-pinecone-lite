@@ -1,0 +1,22 @@
+{
+  "serial_no": "94004",
+  "objectives": "這是一門總體經濟學的基礎課程。總體經濟學涵蓋許多有趣的議題，例如油價、就業、景氣衰退、經濟成長、通貨膨脹、貨幣政策、財政政策、預算赤字以及國際金融。本課程旨在向你介紹總體經濟學家所研究的基本問題。課程的目標是讓你能夠參與關於總體經濟學的討論。",
+  "content": "Part VIII: THE DATA OF MACROECONOMICS.\n24. Measuring a Nation’s Income.\n25. Measuring the Cost of Living.\n\nPart IX: THE REAL ECONOMY IN THE LONG RUN.\n26. Production and Growth.\n27. Saving, Investment, and the Financial System.\n29. Unemployment.\n\nPart X: MONEY AND PRICES IN THE LONG RUN.\n30. The Monetary System.\n31. Money Growth and Inflation.\n\nPart XI: THE MACROECONOMICS OF OPEN ECONOMICS.\n32. Open-Economy Macroeconomics: Basic Concepts.\n\nPart XII: SHORT-RUN ECONOMIC FLUCTUATIONS.\n34. Aggregate Demand and Aggregate Supply.\n35. The Influence of Monetary and Fiscal Policy on Aggregate Demand.\n36. The Short-Run Trade-off between Inflation and Unemployment.\n\nPart XIII: FINAL THOUGHTS.\n37. Six Debates over Macroeconomic Policy.",
+  "books": "Mankiw, N. Gregory (2024), Principles of Economics, 10th Edition, Cengage Learning (東華書局)",
+  "teaching_method": "講授\n研討\n\n個別指導\n其他",
+  "grading_policy": "Midterm Exams and Final Exams (期中考及期末考) 66%\nLearning activities and assignments (課堂活動和作業) 18%\nQuiz (小考) 16%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限經濟學系。年級:限一年級。指定課程:必須先修MT1011。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限經濟學系。指定課程:必須先修MT1011。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-經濟學系、雙主修-經濟學系。指定課程:必須先修MT1011。"
+    }
+  ]
+}

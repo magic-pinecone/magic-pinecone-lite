@@ -1,0 +1,34 @@
+{
+  "serial_no": "41017",
+  "objectives": "“Learn the principals of data analysis\nLearn the roles of data analysis in business problems and business strategies.\nLearn SAS hands-on practices“",
+  "content": "“Predicting Model - Decision Tree, Logistic Regression\n\nClustering – K-Mean, Na?ve Bayes Classification\n\nAssociation – Basket Analysis\n\nText miming -- TFIDF\n\nOverfitting and its avoidance\n\nModel Evaluation\n\nBusiness Problems and Data Science Solutions\n\nData Science and Business Strategy“",
+  "books": "“Data Science for Business\n- What do you need to know about data-mining and data analytic thinking\nby Foster Provost ＆ Tom Farcett“",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "“Homework: 60％\nSAS hands-on practice: 20％\nSelf-evaluation: 20％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限企業管理學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限企業管理學系碩士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限會計研究所碩士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-企業管理學系、雙主修-企業管理學系、學分學程-企業資源規劃、學分學程-電子商務(EC)、學分學程-商業智慧與分析。"
+    },
+    {
+      "priority": 4,
+      "rule": "學制:限碩士班。學院:限管理學院。"
+    }
+  ]
+}

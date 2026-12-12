@@ -1,0 +1,22 @@
+{
+  "serial_no": "52008",
+  "objectives": "1.認識基本邏輯概念。\n2.熟悉各種邏輯閘的原理。\n3.熟悉組合邏輯和循序邏輯的設計與應用。\n4.培養學生數位邏輯基礎設計能力。",
+  "content": "第1週：Introduction to Digital Systems\n第2週：Binary Logic and Gates\n第3週：Circuit Optimization\n第4週：Combinational Logic Design\n第5週：Decoders/Multiplexers Design\n第6週：Arithmetic Circuit\n第7週：VHDL\n第8週：VHDL Combinational Circuit Design\n第9週：期中考\n第10週：Sequential Circuits\n第11週：Sequential Circuit Design\n第12週：State Machine Design\n第13週：VHDL Sequential Circuit Design\n第14週：GRAFCET離散事件建模\n第15週：GRAFCET硬體合成\n第16週：期末考",
+  "books": "“Mano and Kime : Logic and Computer Design Fundamentals, Fourth edition. 高立圖書代理“",
+  "teaching_method": "講授",
+  "grading_policy": "average(期中考+期末考)*60％ + average(三次小考)*40％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。系所:限資訊工程學系。年級:限二年級、三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-資訊工程學系、雙主修-資訊工程學系。"
+    }
+  ]
+}

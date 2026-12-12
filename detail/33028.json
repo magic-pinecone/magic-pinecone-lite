@@ -1,0 +1,22 @@
+{
+  "serial_no": "33028",
+  "objectives": "本課程介紹材料科學與工程材料的概要與基礎，內容涵蓋原子鍵結、晶體結構、晶體缺陷、擴散、相圖、機械性質、差排與強化機制、材料失效、相轉變與金屬製程、陶瓷材料、高分子及複合材料，以及化學與物理性質等。",
+  "content": "1. Introduction\n\n2. Structure\n(1) Atomic Structure and Interatomic Bonding\n(2) The Structure of Crystalline Solids\n(3) Imperfection in Solids\n(4) Diffusion\n(5) Phase Diagrams\n\n3. Mechanical Properties\n(1) Mechanical properties of Metals\n(2) Dislocations and Strengthening Mechanisms\n(3) Failure\n\n4. Processing\n(1) Phase Transformations\n(2) Applications and Processing of Metal Alloys\n\n5. Introduction to Engineering Materials\n(1) Metals\n(2) Ceramics\n(3) Polymers\n(4) Composites\n(5) Chemical and Physical Properties",
+  "books": "W. D. Callister and D. G. Rethwisch, Materials Science and Engineering: An Introduction, 8th-10th ed., John Wiley & Sons.",
+  "teaching_method": "講授\n研討\n實習/實驗",
+  "grading_policy": "期中考 (30%)\n期末考 (30%)\n期末報告 (20%)\n作業 (20%)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系。年級:限二年級。班別:限B、D。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限機械工程學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。"
+    }
+  ]
+}

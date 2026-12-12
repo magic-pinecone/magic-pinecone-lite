@@ -1,0 +1,18 @@
+{
+  "serial_no": "13042",
+  "objectives": "Ce cours a pour objectif de presenter le regard des sciences sociales francaises sur les questions d‘identite (individuelles et collectives).",
+  "content": "Ce cours est une introduction aux differentes theories de l’identite qui ont ete developpees au sein du champ academique francais, plus particulierement au cours des trois dernieres decennies. Il adopte une approche interdisciplinaire, faisant dialoguer des travaux d’historiens, de sociologues, d’anthropologues, de politologues et de philosophes afin de degager toute la complexite de ce qui est couramment appele ? identite ?. Apres avoir introduit quelques notions fondamentales (culture, societe, individu, etc.), ce cours abordera les differentes conceptions de l’identite dans ses formes individuelles (affirmation du sujet, reflexivite, recherche d’authenticite) et collectives (ethnique, nationale, de classe, de genre, tribale, etc.).",
+  "books": "Bourdieu, Pierre, La Distinction, Les Editions de Minuit, 1979.\nDelannoi, Gil, La nation, Le cavalier Bleu, 2010.\nDetienne, Marc, L’identite nationale, une enigme, Gallimard, 2010.\nGodelier, Maurice, Au fondement des societes humaines : ce que nous apprend l’anthropologie, Albin Michel, 2007.\nGodelier, Maurice, Communaute, Societe, Culture, Editions du CNRS, 2009.\nKauffman, Jean-Claude, L’invention de soi : Une theorie de l’identite, Hachette, 2010.\nLacoste, Yves, Vive la nation. Destin d’une idee geopolitique, Fayard, 1998.\nLevi-Strauss, Claude (dir.), L’identite, PUF, 2010 (1987).\nNoiriel, Gerard, A quoi sert l’identite nationale ?, Agone, 2007.\nSchnapper, Dominique, La communaute des citoyens. Sur l’idee moderne de nation, Gallimard, 1991.\nThiesse, Anne-Marie, La creation des identites nationales, Seuil, 2001.\nThiesse, Anne-Marie, Faire les Francais : quelle identite nationale ?, Stock, 2010.\nWieviorka, Michel et Ohana, Jocelyne, La difference culturelle, Balland, 2001.",
+  "teaching_method": "講授",
+  "grading_policy": "Expose : 30%\nExamen partiel et final : 50%\nParticipation en cours : 20%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限法國語文學系碩士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限法國語文學系。年級:限四年級。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "serial_no": "80012",
+  "objectives": "本課程聚焦離岸風電場址的地質調查與評估。學生將學習海洋地質基礎、調查技術、風險評估與資料分析，並使用GIS等工具進行分析工作。課程結合講授、書報討論、設備介紹與實作，培養學生獨立設計調查計劃與評估地質風險的能力。",
+  "content": "1. 離岸風電基礎型式與地質需求。\n2. 海域地球物理探測技術介紹。\n3. 海床鑽探技術、取樣及分析方法介紹。\n4. 地質調查資料分析實做。\n5. 地質模型介紹及建立。\n6. 地質風險評估。\n7. 相關標準規範。",
+  "books": "1. Design of Foundations for Offshore Wind Turbines by Subhamoy Bhattacharya (ISBN:9781119128120)\n2. Offshore Geotechnical Engineering, 1st Edition by Mark Randolph & Susan Gourvenec (ISBN:9781315272474)\n3. Journal Papers",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "出席與課堂參與：20%\n作業：30%\n期末報告：50%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學院:限永續與綠能科技研究學院。"
+    },
+    {
+      "priority": 2,
+      "rule": "學院:限地球科學學院。"
+    }
+  ]
+}

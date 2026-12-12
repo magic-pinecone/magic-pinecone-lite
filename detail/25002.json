@@ -1,0 +1,18 @@
+{
+  "serial_no": "25002",
+  "objectives": "“使學生具備處理存活資料分析相關理論方法的技巧與能力,並對於生物醫學相關研究有所瞭解 .“",
+  "content": "“1. Introduction to basic survival analysis, Chapter1＆ 2.\n2. Discussion of censoring and truncation, likelihood construction and development of maximum likelihood method for making inferences. Chapter 3.\n3. Regression analysis of survival data based on accelerated failure time model. Discussion of parametric and nonparametric versions of the model. Chapter 12.\n4. Nonparametric inference for survival and and hazard function based on single sample data. Chapter 4, 6 and 7\n5. Proportional hazard model including discussion of partial likelihood. Chapter 8 and 9.\n6. Methods for determining parametric and nonparametric model adequacy. Chapter 11.“",
+  "books": "“Textbook : Survival analysis., by Klein and Moeschberger,\nISBN : 0387948295\n\nReference book:\n1. Applied survival analysis, by Hosmer and Lemeshow ,\nISBN : 0471154105\n2. Modeling survival data, by Therneau and Grambsch\nISBN : 0387987843\n3. The statistical analysis of failure time data 2nd Ed., by Kalbfleisch and Prentice.\nISBN: 047136357x“",
+  "teaching_method": "講授\n研討\n實習/實驗\n個別指導",
+  "grading_policy": "“Homework or attendance 20％\nMidterm or project 35％\nFinal Project exam 45％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。指定課程:必須先修ST6038。且檢定指定課程平均成績達70分以上。"
+    }
+  ]
+}

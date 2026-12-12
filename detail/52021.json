@@ -1,0 +1,14 @@
+{
+  "serial_no": "52021",
+  "objectives": "課程目標(中文)\nCourse Objective(in Chinese)\t學生完成後具備：\n•\t理解 B5G/6G 基礎架構、頻譜、MEC、Cloud RAN、Network Slicing\n•\t理解 LEO / NTN / 衛星 5G Release-17/18 架構\n•\t能分析衛星攻擊面（jamming, spoofing, uplink/downlink attack, gateway intrusion）\n•\t熟悉 3GPP, NIST, ITU, ETSI, CCSDS 安全標準\n•\t熟悉衛星與 B5G 的威脅模型與 MITRE ATT&CK Mapping\n•\t分析Starlink/Kuipe/Oneweb案例研究",
+  "content": "授課內容(中文)\nCourse Description(in Chinese)\t1.\tB5G/6G 發展與衛星通訊融合\n•\tB5G/6G 全球趨勢、日本/韓國/歐盟願景\n•\tNTN（Non-Terrestrial Network）定義：LEO/MEO/GEO、HAPS\n•\t3GPP Release-17 NTN 功能\n2 . B5G 架構：SBA、Cloud RAN、Slicing\n•\tSBA Service Mesh\n•\tUPF 分散化、MEC\n•\tSDN + SRv6 Transport Pipeline\n•\tSlice Isolation\n3.衛星通訊基礎：頻譜、軌道、鏈路計算、地面站\n•\tLEO/GEO 差異\n•\tKa/Ku 頻段、雨衰、Rx/Tx chain\n•\t網路拓樸：Ground Station、Gateway、User Terminal\n4. NTN（5G 衛星）架構與 3GPP 規範\n•\tNR-NTN PHY/MAC 特性\n•\tTiming advance 與 Doppler 補償\n•\tTracking, cell reselection\n•\t3GPP TS 38.821 / 38.811\n5.衛星通訊安全 I：攻擊模型\n•\tRF Jamming / Spoofing\n•\tGNSS Spoofing 對衛星網路的影響\n•\tUplink/Downlink 攻擊\n•\tMITRE ATT&CK for Space Mapping\n6. 衛星通訊安全 II：Starlink / Kuiper / OneWeb 案例分析\n•\tStarlink Architecture\n•\tKuiper Gateway + Laser Links\n•\tOneWeb Regulatory Model\n7.國際標準：3GPP / ITU / NIST / ETSI / CCSDS\n•\t3GPP Security (33.xxx, 35.xxx)\n•\tITU IMT-2030\n•\tETSI Cybersecurity for Space\nNISTIR 8401",
+  "books": "教科書/參考書(中文)\nTextbook/References(in Chinese)\t教科書\n•\t3GPP TS 38.811 / 38.821 / 33.xxx 系列\n•\tITU IMT-2030\n•\tNISTIR 8401: Satellite Ground Segment Cybersecurity\n參考書\n•\tSatellite Communications Systems Engineering, Wiley\n•\tLEO Satellite Security, Elsevier\n•\tStarlink / OneWeb / Kuiper whitepapers",
+  "teaching_method": "講授",
+  "grading_policy": "評量配分比重(中文)\nGrading(in Chinese)\t1.期中測驗（Midterm Exam）著重於模組1～3的理論與標準知識 25%\n2.課後作業（Assignments）30%\n每模組的小型作業（如威脅清單、協定分析、案例分析）\n3. 期末考試（Final Exam）與書面報告內容包含威脅建模、安全架構設計與事件應變計畫；需繳交書面報告40 %\n4.上課參加者加分5%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系。年級:限三年級、四年級。"
+    }
+  ]
+}

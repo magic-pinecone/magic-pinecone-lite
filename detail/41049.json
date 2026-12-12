@@ -1,0 +1,14 @@
+{
+  "serial_no": "41049",
+  "objectives": "培養博士班研究生對學術研究的基本觀念",
+  "content": "邀請各領域專家學者演講",
+  "books": "各演講貴賓提供演講資料",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "期末報告(50％+50％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系博士班。年級:限一年級。"
+    }
+  ]
+}

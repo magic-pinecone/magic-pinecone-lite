@@ -1,0 +1,18 @@
+{
+  "serial_no": "51039",
+  "objectives": "課程目標：認識各種光電元件的基本原理",
+  "content": "0. 介紹\n1. 光\n2. 基礎固態物理\n3. 光電材料\n4. 光電元件:\n1) 發光二極體\n2) 電射\n3) 偵測器\n4) 光伏元件\n5. 光通訊\n1) 光纖和波導\n2) 光通訊系統",
+  "books": "“教科書 ““Optoelectronics and Photonics –Principles and Practices”--S. O. Kasap.\n\n參考書 “Semiconductor Optoelectronic Devices” P. Bhattacharya ，“Optoelectronics: An Introduction ” J. Wilson, J. Hawkes“",
+  "teaching_method": "講授",
+  "grading_policy": "期中考 2*30％\n期末考 40％\n\n其他: 視情況而定，最多5％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學院:限資訊電機學院。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限學分學程-半導體。"
+    }
+  ]
+}

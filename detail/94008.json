@@ -1,0 +1,22 @@
+{
+  "serial_no": "94008",
+  "objectives": "依教師發放的授課大綱之說明為主",
+  "content": "依教師發放的授課大綱之說明為主",
+  "books": "Weygandt, J. J., Kimmel, P. D., and Kieso, D. E., 2021. Financial Accounting with\nIFRS, 4th Edition, Wiley.",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "依教師發放的授課大綱之說明為主",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限財務金融學系。年級:限一年級。指定課程:必須先修MT1031。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限財務金融學系。身份:限重修生。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限財務金融學系。指定課程:必須先修MT1031。"
+    }
+  ]
+}

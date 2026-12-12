@@ -1,0 +1,9 @@
+{
+  "serial_no": "21065",
+  "objectives": "\"(1) To employ the computational techniques to solve mathematical problems including nonlinear systems, interpolation, and differentiation and integration, ordinary differential equations and partial differential equations\n(b) To understand the subject of errors, including their sources and the control of the errors.\n(c) To train students their programming skills or to be familiar with the usage of computer scientific packages, e.g., Matlab.\"",
+  "content": "\"Topics to be covered:\n\n? Approximating functions (§6.1-6.4 and §6.7-6.8)\n? Numerical differentiation and integration (§7.1-7.5)\n? Numerical ordinary differential equations (§8.1-8.9, and §8.12)\n? Numerical partial differential equations (§9.1 - §9.3, and §9.7)\"",
+  "books": "\"Textbook:\nNumerical Analysis: Mathematics of Scientific Computing, 3rd edition, Cheney and Kincaid, Brooks/Cole, 2002\n\nReference\nNumerical Computing with MATLAB, Moler, SIAM, 2004. Individual chapters and matlab codes can be downloaded at http://www.mathworks.com/moler/\"",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "\"Midterm exam: 20%\nFinal exam: 30%\nHomework: 30%\nComputer projects: 20%\"",
+  "distribution_conditions": []
+}

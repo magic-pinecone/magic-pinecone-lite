@@ -1,0 +1,14 @@
+{
+  "serial_no": "57002",
+  "objectives": "研究進度完成論文",
+  "content": "碩士生論文指導",
+  "books": "無",
+  "teaching_method": "個別指導",
+  "grading_policy": "研究進度",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限人工智慧國際碩士學位學程。年級:限一年級。"
+    }
+  ]
+}

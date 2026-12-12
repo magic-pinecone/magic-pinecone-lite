@@ -1,0 +1,9 @@
+{
+  "serial_no": "36006",
+  "objectives": "對大氣化學的全面性理解——從基礎層面（化學動力學、輻射與光化學）到更具應用與實際意義的主題（氣膠、雲、輸送過程與氣候）",
+  "content": "1.\t大氣及其組成成分\n2.\t大氣化學（對流層、平流層與水相化學）\n3.\t氣膠：性質、動力學、熱力學、成核機制、有機氣膠\n4.\t物理與動力氣象學、雲物理學及大氣擴散\n5.\t沉降過程（乾沉降與濕沉降）\n6.\t全球大氣、地球化學循環與氣候：一般環流、全球循環（硫循環與碳循環）、氣候強迫、氣膠—氣候交互作用\n7.\t化學傳輸模式與統計模式",
+  "books": "1. Atmospheric Chemistry and Physics of Air Pollution (by John H. Seinfeld)\n2. Chemistry of Atmospheres (by Richard P. Wayne)",
+  "teaching_method": "講授",
+  "grading_policy": "期中考（40％）＋期末報告（40％）＋作業（20％）",
+  "distribution_conditions": []
+}

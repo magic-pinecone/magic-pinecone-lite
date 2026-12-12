@@ -1,0 +1,26 @@
+{
+  "serial_no": "43018",
+  "objectives": "本課程介紹現今網路通訊的核心元件、技術與知識。學生將深入了解TCP/IP模型、各層主要元件、有線與無線通訊（4G/5G）、以及網路安全等議題。此外，課程亦涵蓋適用於企業網路架構之技術與協定，如軟體定義廣域網路（SD-WAN）、虛擬私人網路（VPN）及多重通訊協定標籤交換（MPLS）等。",
+  "content": "1. An overview of computer Networks and the Internet\n2. Application layer\n3. Transport layer\n4. Network layer: Data plane and control plane\n5. Link layer and LANs\n6. Wireless and mobile networks\n7. Security in computer networks\n8. Topics for enterprise networks.\n9. Latest network technologies and protocols",
+  "books": "Kurose, J. F., ＆ Ross, K. W. (2020). Computer networking: A top-down approach (8th ed.). Pearson.",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "期中考 30％\n書面作業 30％ (10％ * 3)\n期末考 30％\n出席 10%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊管理學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊管理學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-資訊管理學系、雙主修-資訊管理學系、學分學程-商業智慧與分析、領域專長-物聯網應用。"
+    },
+    {
+      "priority": 4,
+      "rule": "身份:限申請校學士。"
+    }
+  ]
+}

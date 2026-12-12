@@ -1,0 +1,18 @@
+{
+  "serial_no": "23031",
+  "objectives": "學習較深較博的無機化學知識.",
+  "content": "本課程旨在深化學生對無機化學核心概念的理解，內容涵蓋分子對稱性、鍵結理論、以及過渡金屬與配位化學的重要原理。課程將從點群與群論的基礎出發，進一步回顧價鍵理論、分子軌域理論、以及配位場理論在解釋錯合物結構、光譜與磁性中的應用。同時也將討論金屬配位數、幾何結構、異構現象與電子效應等主題。若時間許可，課程亦將延伸至矽化學，包括矽氧化物、矽氫化物、矽氧烷與矽基半導體材料的性質與應用，以連結無機化學與現代材料科技。",
+  "books": "“Textbook books:\n1. F. A. Cotton: “Chemical Applications of Group Theory“\n歐亞書局 TEL: (02) 2363-6141.\n2. N. N. Greenwood; A. Earnshaw “Chemistry of the Elements“ Pergamon Press.\n\nReference book:\n1. F. A. Cotton; G. Wilkinson; C. A. Murillo; M. Bochmann “Advanced Inorganic Chemistry” 歐亞書局 TEL: (02) 2363-6141.\n2. A. R. West “Solid State Chemistry and Its Applications”\n歐亞書局 TEL: (02) 2363-6141.“",
+  "teaching_method": "講授",
+  "grading_policy": "期中考(40％)\n期末考(45％)\n出席率(15％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學學系碩士班、化學學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限學分學程-前瞻半導體。"
+    }
+  ]
+}

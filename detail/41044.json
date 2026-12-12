@@ -1,0 +1,18 @@
+{
+  "serial_no": "41044",
+  "objectives": "訓練商管同學使用機器學習方法分析資料能力",
+  "content": "請參考英文版",
+  "books": "無",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "Team project\t20％\nHomework\t25％\nCoding exam\t10％\nMidterm exam\t20％\nFinal exam\t25％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學院:限管理學院。"
+    }
+  ]
+}

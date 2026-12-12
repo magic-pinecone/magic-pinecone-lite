@@ -1,0 +1,22 @@
+{
+  "serial_no": "41037",
+  "objectives": "本課程講授營利與非營利事業均可應用的當代管理績效評估方法-資料包絡分析，並以產業實際個案說明如何應用與各種應用領域。上課學員將可獲教授指導下利用此課程所學方法實際動手完成一件績效評估專案或專題研究成果。",
+  "content": "\"本課程講授營利與非營利事業均可應用的當代管理績效評估方法-資料包絡分析，並以產業實際個案說明如何應用與各種應用領域。上課學員將可獲教授指導下利用此課程所學方法實際動手完成一件績效評估專案或專題研究成果。\n1. Introduction\n2. CCR model\n3. Review linear programming\n4. CCR model and production correspondence\n5. Alternative DEA models\n6. Return to scale\n7. Models with restriced multipliers\n8. Discretionary, Non-discretionary and categorical\nvariables\n9. Allocation models\n10 Efficiency change\n11. Undesirable input and output variables\n12 Context-dependent models\n13. Benchmarking with DEA\n14. Case study I\n15. Case study II\n16. case study II\n17. Term paper presentation\"",
+  "books": "\"Data Envelopment Analysis, W.W. Cooper, L.M.\nSeiford, K. Tone, 2/e, Kluwer, 2008\n管理績效評估高強黃旭男Sueyoshi 華泰書局 2000\n組織積效與生產力評沽吳濟華何柏正前程j文化公司 2009\nDEA Solver User‘s Guide\"",
+  "teaching_method": "講授\n研討\n實習/實驗",
+  "grading_policy": "\"分組專題研究報告 50%\n分組隋堂練習30%\n課堂出席與表現 20%\"",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系碩士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限企業管理學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限學士班、碩士班、博士班。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "serial_no": "24051",
+  "objectives": "讓學生了解生物地理學的基礎知識，包括其歷史、理論和研究方法。\n分析生物在時間與空間上的分布現象及其形成原因。\n理解地球環境變動與生物分布之間的關聯。\n為保育生物多樣性提供科學基礎。",
+  "content": "生物地理學歷史與理論：涵蓋生物地理學的發展史、主要理論和研究方法。\n地球環境與生物分布：探討板塊移動、洋流、氣候變遷等地球環境因素如何影響生物的地理分布。\n生物多樣性：研究生物多樣性的分布現況、歷史演變及其背後的機制。\n物種演化：從演化歷史的角度理解生物地理分布的形成。\n島嶼生物地理學：探討島嶼上生物的生態學和演化現象，這是一個專門的子領域。\n保育生物地理學：將生物地理學知識應用於生物多樣性的保育工作。\n研究方法與實例：介紹生物地理學的研究方法，並透過實際案例來說明。",
+  "books": "1. Cox et al., 2020. Biogeography: An Ecological and Evolutionary Approach. 10th edition. Blackwell Science Ltd, Oxford.\n2. Lomolino et al., 2016. Biogeography. 5th edition. Sinauer, Sunderland, MA.",
+  "teaching_method": "講授\n研討\n\n個別指導",
+  "grading_policy": "口頭報告60%\n課堂討論40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系碩士班、生命科學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    }
+  ]
+}

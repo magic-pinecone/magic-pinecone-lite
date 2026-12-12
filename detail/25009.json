@@ -1,0 +1,18 @@
+{
+  "serial_no": "25009",
+  "objectives": "介紹財務時間數列的資料特性及其相關的統計分析模型，學生將運用所學技術進行實務資料分析。",
+  "content": "1. Financial Time Series and Their Characteristics",
+  "books": "Tsay, R. S. （2010）. Analysis of Finacial Time Series (3rd edition). John Wiley ＆ Sons, Inc, New Jersey.",
+  "teaching_method": "講授",
+  "grading_policy": "Homework (30％)\n\nMidterm (30％)\n\nFinal report (40％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。指定課程:必須先修ST6021。且檢定指定課程平均成績達70分以上。"
+    }
+  ]
+}

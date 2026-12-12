@@ -1,0 +1,22 @@
+{
+  "serial_no": "62017",
+  "objectives": "反射與折射震測野外操作與室內資料分析實務",
+  "content": "“反射震測野外操作與資料分析折射震測野外操作與資料分析“",
+  "books": "“2013, Near-Surface Applied Geophysics, Mark E. Everett, Cambridge,“",
+  "teaching_method": "實習/實驗",
+  "grading_policy": "依教師上課公告為主",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限地球科學學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限地球科學學系。年級:限非三年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限地球科學學院學士班。"
+    }
+  ]
+}

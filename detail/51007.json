@@ -1,0 +1,30 @@
+{
+  "serial_no": "51007",
+  "objectives": "訓練學生具備積體電路設計之基礎。",
+  "content": "課程概述：訓練學生具備分析電晶體大信號(偏壓)、小信號等效電路、頻率響應與回授電路等積體電路設計基本觀念與技巧。第八章之頻率響應與第九章之回授電路為類比電路設計與控制工程必備之基本訓練。\n課程目標：訓練學生具備積體電路設計之基礎。\n第七章  積體電路放大器之基本電路\n第八章  差動放大器與多級放大器\n第九章  頻率響應\n第十章  回授電路",
+  "books": "\"Adel S. Sedra and Kenneth C. Smith \"\"Microelectric Circuits\"\" 6th ed.\"",
+  "teaching_method": "講授",
+  "grading_policy": "1. Operational Amplifiers (10 %)\n2. Single-stage integrated-circuit amplifiers (30%)\n3. Differential and multi-stage amplifiers  (30%)\n4. Feedback  (30%)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系。年級:限二年級。班別:限B。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限電機工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限資訊電機學院學士班、輔系-電機工程學系、雙主修-電機工程學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "身份:限申請校學士。"
+    },
+    {
+      "priority": 5,
+      "rule": "系所:限領域專長-半導體。"
+    }
+  ]
+}

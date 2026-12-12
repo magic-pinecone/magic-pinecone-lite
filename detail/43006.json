@@ -1,0 +1,30 @@
+{
+  "serial_no": "43006",
+  "objectives": "課程目標包含以下：\n作業管理簡介：服務與製造系統簡介、生產力與成本、作業策略、預測與需求管理；\n製造系統簡介(影音教材)：即時製造系統(JIT) 、豐田式製造系統、汽車及各產業之製造與再製造系統；\n服務與製造系統設計：產品設計（服務性商品設計）、產能規劃、流程設計、設施規劃與區位選擇、工作設計與人力資源規劃；\n供應鏈與物料管理：供應鍊管理、存貨控制與管理、中長期整合規劃（服務業產出與營收管理）、材料資源規劃（MRP）、企業資源規劃（ERP）、短期排程規劃等。",
+  "content": "“課程介紹（課程大綱）：\n本課程介紹生產規劃、控制與分析的基本概念與技術，以及服務系統的作業管理與策略。授課內容主要以生命週期短暫的資訊、半導體以及時尚性商品為例證，配合個案研討，說明在全球產銷結構快速變動之下，作業管理的未來發展與核心技術。課程內容包含以下三大主題：\nA.作業管理簡介：服務與製造系統簡介、生產力與成本、作業策略、預測與需求管理。\nB.服務與製造系統設計：產品設計（服務性商品設計）、產能規劃、流程設計、設施規劃與區位選擇、工作設計與人力資源規劃。\nC.供應鏈與物料管理：供應鍊管理、存貨控制與管理、中長期整合規劃（服務業產出與營收管理）、材料資源規劃（MRP）、企業資源規劃（ERP）即時採購與作業系統（JIT）、短期排程規劃等。\n先修課程：微積分、統計、機率、線性規劃（或數學規劃）之基本概念。\n課程內容  (暫  定)\n第一週：課程簡介\n第二週：Introduction to manufacturing/service systems\n第三週：Introduction to Just In Time (JIT) production system\n第四週：Strategy and productivity\n第五週：Forecasting, demand management\n第六週：Case study個案研究報告與討論\n第七週：Product and service design\n第八週：Capacity planning\n第九週：期中考週\n第十週：Process design and facility layout\n第十一週：Work Design\n第十二週：Location planning\n第十三週：Case study個案研究報告與討論\n第十四週：Supply chain management\n第十五週：Inventory management\n第十六週：Term project 期末報告/期末考週“",
+  "books": "Operations Management Stevenson 華泰書局",
+  "teaching_method": "講授\n研討\n\n個別指導\n其他",
+  "grading_policy": "課程參與 20％\n作業、小考 30％\n期中、期末報告 30％\n專題/個案研究報告 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊管理學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊管理學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限數學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限學分學程-電子商務(EC)、學分學程-創意與創業。"
+    },
+    {
+      "priority": 4,
+      "rule": "學制:限學士班。系所:限非資訊管理學系。年級:限三年級、四年級。"
+    }
+  ]
+}

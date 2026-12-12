@@ -1,0 +1,18 @@
+{
+  "serial_no": "53028",
+  "objectives": "學習數位通訊中數位基頻訊號處理之原理與其即時實現所需之數位邏輯電路設計與實現。",
+  "content": "週次\t內容\t備註\n1\tIntroduction of Digital Communications\n2\tFPGA Design with Vivado and Verilog-I\n3\tFPGA Design with Vivado and Verilog-II\n4\tPrinciples & Algorithm of Single-Carrier Modulation\n5\tHardware Design of Single-Carrier Modulator\n6\tPrinciples & Algorithm of Single-Carrier Demodulation\n7\tHardware Design of Single-Carrier Demodulator\n8\tMid-Term Exam.\n9\tPrinciples & Algorithm of OFDM Modulation\n10\tHardware Design of OFDM Modulator-I\n11\tHardware Design of OFDM Modulator-II\n12\tPrinciples & Algorithm of OFDM Demodulation\n13\tHardware Design of OFDM Demodulator-I\n14\tHardware Design of OFDM Demodulator-II\n15\tHardware Design of OFDM Demodulator-III\n16\tTerm Exam.",
+  "books": "教科書： 自編教材",
+  "teaching_method": "講授\n\n實習/實驗\n\n其他",
+  "grading_policy": "作業與實驗   35%\n期中考       25%\n期末考       30%\n期末報告     10%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限通訊工程學系碩士在職專班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊工程學系碩士在職專班。"
+    }
+  ]
+}

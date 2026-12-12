@@ -1,0 +1,18 @@
+{
+  "serial_no": "61017",
+  "objectives": "本課程前半部介紹氣候動力和氣候變遷研究所需之診斷工具；後半部由老師個別指導同學進行小論文研究。",
+  "content": "1. NCL Basics\n2. NCL Graphics\n3. NCL Functions\n4. Small Project",
+  "books": "自編講義",
+  "teaching_method": "講授\n研討\n實習/實驗\n個別指導",
+  "grading_policy": "出席率: 50％\n研究成果: 50％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限大氣科學學系。年級:限二年級、三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限地球科學學院學士班。年級:限二年級、三年級、四年級。"
+    }
+  ]
+}

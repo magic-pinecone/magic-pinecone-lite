@@ -1,0 +1,18 @@
+{
+  "serial_no": "17001",
+  "objectives": "本課程主要目的在奠定碩士班同學在量化研究的基礎，並能實際解決量化方面的研究問題。課程主題包括描述統計及推論統計的基本概念，包含機率分佈、區間估計及假設檢定。同時，主題也包含進階的統計概念，包含變異數分析、類別資料分析。課程進行包含講述及軟體實作，以期奠定學生在統計學理論及實務的能力。",
+  "content": "心理與教育統計學基本介紹\n\n次數分配、集中量數及分散量數\n\n實作：描述統計\n\n常態分配與連續機率分配\n\n抽樣分配與區間估計\n\n假設檢定\n\n兩平均數差異檢定\n\n停課一日\n\n實作：兩平均數差異\n\n單因子變異數分析與事後比較\n\n雙因子變異數分析與交互作用\n\n變異數分析組內效果\n\n實作：變異數分析\n\n相關分析、迴歸分析\n\n多元迴歸分析\n\n實作：相關與迴歸分析\n\n類別資料分析\n\n實作：類別資料分析、期末作業發放\n\n期末作業繳交",
+  "books": "Navarro, D.J., Foxcroft, D.R., ＆ Faulkenberry, T.J. (2019). Learning Statistics with JASP: A Tutorial\nfor Psychology Students and Other Beginners.\n\n王文中、錢才瑋 (2012)。統計學與Excel資料分析之實習應用(第六版)。台北：博碩。“",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "1). 課堂參與 20％    2).  平時作業 50％    3). 期末考試 30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限學習與教學研究所碩士班。"
+    },
+    {
+      "priority": 1,
+      "rule": "系所:限學習與教學研究所博士班。"
+    }
+  ]
+}

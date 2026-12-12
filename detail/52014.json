@@ -1,0 +1,26 @@
+{
+  "serial_no": "52014",
+  "objectives": "本課程旨在建立學生對作業系統基本原理與設計方法的理解，以虛擬化、並行處理與持久化三大主題為核心，探討作業系統如何管理處理器、記憶體與儲存資源。透過理論講授、作業與期末專題，培養學生分析系統行為、比較資源管理策略，以及運用系統程式設計解決實際問題的能力。",
+  "content": "作業系統概論：作業系統的角色、系統呼叫與核心基本概念。\n處理器虛擬化：行程、行程操作、環境切換與處理器排程。\n記憶體虛擬化：位址空間、位址轉換、分頁、頁表、轉譯後備緩衝器（TLB）、交換與頁面置換。\n並行處理：執行緒、鎖定、條件變數、號誌、競爭條件與死結。\n資料持久化：輸入／輸出裝置、硬碟、固態硬碟、磁碟陣列、檔案系統與當機一致性。\n系統實作與分析：透過程式作業及期末專題，整合作業系統概念並分析系統效能。",
+  "books": "Remzi H. Arpaci-Dusseau 與 Andrea C. Arpaci-Dusseau，Operating Systems: Three Easy Pieces（OSTEP），Version 1.10，Arpaci-Dusseau Books，2023。",
+  "teaching_method": "講授",
+  "grading_policy": "作業\tAssignments\t15%\n期中考\tMidterm Examination\t35%\n期末考\tFinal Examination\t40%\n期末專題\tFinal Project\t10%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊電機學院學士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-資訊工程學系、雙主修-資訊工程學系、第二專長-資訊工程程式設計。"
+    }
+  ]
+}

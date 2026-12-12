@@ -1,0 +1,14 @@
+{
+  "serial_no": "53031",
+  "objectives": "使學生對通訊系統中人工智慧具有理論及應用概念",
+  "content": "1 Introduction to AI Python\n2 Introduction to AI Python\n3 Deep and Convolutional Neural Networks\n4 Temporal Neural Networks (RNN/GRU/LSTM)\n5 Auto-Encoders (AE)\n6 Generative Adversarial Networks (GAN)\n7 LLM: Seq-to-Seq, Attention\n8 Midterm\n9 LLM: Transformer Family\n10 Reinforcement Learning\n11 Reinforcement Learning\n12 Wireless Federated Learning\n13 Edge Intelligence\n14 AI Wireless\n15 AI Wireless\n16 Project Presentation",
+  "books": "無",
+  "teaching_method": "講授",
+  "grading_policy": "課堂實作/報告 70％\n期中考 10％\n期末專題報告 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士在職專班。學院:限資訊電機學院。"
+    }
+  ]
+}

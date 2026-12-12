@@ -1,0 +1,22 @@
+{
+  "serial_no": "33057",
+  "objectives": "Based on the knowledge of material science, physics and electronics. Studying the advanced semiconducting process and facility for practical integration. Thus the course content conduct the fundamental theory on plasma principle, CMOS- device physics and fluid mechanics, molecular dynamics, MEMs, vacuum technology, process for Logic/Memory and Cu-based interconnect, as well as the integration on next-generation IC technology(BEOL/FEOL and 3D IC). Other related equipment  will also be conducted, including PVD,CVD, CMP, Etcher, ECP, Epi, IMP, RTP, Metrology etc). Moreover, this course focus on advanced, novel, and key IC technology, especially the potential semiconductor materials and their applications.",
+  "content": "Week 1: Course Introduction and Overview of Semiconductor Industry\n\nWeek 2: Semiconductor Basics and Equipment\n\nWeek 3: Chemical Mechanical Polishing Process and Equipment\n\nWeek 4: Thin Film Process and Equipment I\n\nWeek 5: Holiday\n\nWeek 6: Thin Film Process and Equipment II\n\nWeek 7: The first midterm exam (4/16/2020)\n\nWeek 8: Advanced lithography technologies and Equipment\n\nWeek 9: Copper process and advanced interconnect integration\n\nWeek 10: FEOL-BEOL integration\n\nWeek 11: Advanced CVD and Etching technology\n\nWeek 12: 3D-IC technology\n\nWeek 13:  Quiz , the equipment integration in semiconductor foundry\n\nWeek 14:Next-generation semiconductor: New material and structure; testing and reliability\n\nWeek 15: Micro-/Nano-fabrication process for sensor and actuator devices\n\nWeek 16: holiday\n\nWeek 17: Team Report\n\nWeek 18: Team Report",
+  "books": "Introduction to Semiconductor Manufacturing Technology, By Hong Xiao, Pearson Prentice Hall, 2004",
+  "teaching_method": "講授",
+  "grading_policy": "第一次期中考: 25%\n第二次期中考:30%\n出席:5%\n期末分組報告:40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系碩士班、機械工程學系光機電工程碩士班、能源工程研究所碩士班。"
+    },
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系博士班、機械工程學系光機電工程博士班、能源工程研究所博士班。"
+    }
+  ]
+}

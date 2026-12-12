@@ -1,0 +1,22 @@
+{
+  "serial_no": "61036",
+  "objectives": "“近年來隨著社會進步、經濟活動繁榮，致災性劇烈中尺度天氣事件所造成的損失逐漸增加。有別於綜觀天氣系統及近地面氣象，中尺度系統多變且複雜，空間尺度可從數公里到千公里之廣，時間尺度從數十分鐘到數天之久。隨著氣象雷達觀測技術的發展，包含雙偏極化雷達及雨滴譜儀對於中尺度天氣系統的監控，以及中尺度數值模式的進步，而更了解中尺度降水系統的變化。本課程目的為介紹雙偏極化雷達及雲物理觀測, 並教授雙偏極化雷達觀測原理、雙偏極化雷達資料品質與處理、雙偏極化雷達資料特性在不同雲物理特性下的變化，雲物理特性反演，雨滴粒徑分佈特性與反演、定量降水估計(QPE)等相關議題。“",
+  "content": "“Week 1: Introduction\n\nWeek 2: Drop size distribution (DSD)\n\nWeek 3: Drop size distribution (DSD)\n\nWeek 4: Dual-polarimetric radar-intro.\n\nWeek 5: Dual-polarimetric radar-Zdr\n\nWeek 6: Dual-polarimetric radar-Kdp\n\nWeek 7: Dual-polarimetric radar-Ldr, Rhv\n\nWeek 8: Dual-polarimetric radar-DSD\n\nWeek 9: Stratiform precipitation\n\nWeek 10: Convective precipitation-Dual-polarimetric measurements\n\nWeek 11: Convective precipitation-Graupel\n\nWeek 12: Convective precipitation-Hail\n\nWeek 13: Hydrometer classification\n\nWeek 14: QPE\n\nWeek 15: Attenuation correction\n\nWeek 16: Dual-polarimetric radar-System calibration“",
+  "books": "“Doviak and Zrnic - Doppler Radar and Weather Observations, Academic Press\nRinehart (1997) - Radar for Meteorologists\nBringi, V. N., and V. Chandrasekar, 2001: Polarimetric Doppler Weather Radar: Principles and Applications. Cambridge University Press, 636 pp.“",
+  "teaching_method": "講授",
+  "grading_policy": "“Homework 30％\nMid-term 30％\nFinal report 30％\nAttendance 10％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限學士班。學院:限地球科學學院。年級:限四年級。"
+    },
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班。學院:限地球科學學院。"
+    },
+    {
+      "priority": 1,
+      "rule": "學制:限博士班。學院:限地球科學學院。"
+    }
+  ]
+}

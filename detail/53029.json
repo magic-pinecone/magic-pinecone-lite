@@ -1,0 +1,18 @@
+{
+  "serial_no": "53029",
+  "objectives": "將介紹目前主要的無線區域網路的技術 3GPP技術 為主。課程內容將介紹系統架構與通訊協定 (Protocol) 之運作、特性與效能。",
+  "content": "週次\t內容\t備註\n\n1\t3GPP 計畫簡介\n\n2\t3GPP 演進\n\n3\t4G 技術介紹\n\n4\t4G 技術介紹\n\n5\t4G 技術介紹\n\n6\t5G 技術介紹\n\n7\t5G 技術介紹\n\n8\t期中考\n\n9\t5G SA/NSA 運作\n\n10\tORAN 原理\n\n11\tNTN 技術\n\n12\t3GPP 非授權頻譜運作\n\n13\tCellular IoT 技術\n\n14\tMEC 技術\n\n15\tNR Use Cases\n\n16\t期末考\n\n17\tOAI 架設\n\n18\tORAN 架設",
+  "books": "教科書(中文)：3GPP 規格書\n教科書(英文)：3GPP Specifications",
+  "teaching_method": "講授",
+  "grading_policy": "期中考(Mid-term Exam) 30％\n期末考(Final Exam) 30％\n作業及小考(Homeworks) 40％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限通訊工程學系碩士在職專班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限碩士在職專班。學院:限資訊電機學院。"
+    }
+  ]
+}

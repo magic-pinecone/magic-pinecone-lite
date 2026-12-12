@@ -1,0 +1,22 @@
+{
+  "serial_no": "33070",
+  "objectives": "“大部分的工程問題皆無法求得解析解，最常應用的近似解法為有限元素法，有限元素法其理論架構完整與嚴謹，而且廣泛應用在各個領域，為學習分析與設計之必修課程。課程內容包含能量分析法，力學基礎理論，內插函數，常用元素公式，相關數值方法，建模求解，結果解讀等。預期學生將獲得下列能力︰\n1. 有限元素法基礎理論。\n2. 建立工程問題之有限元素模型。\n3. 相關數值方法之解題流程及程式設計。\n4. 分析結果之解讀及應用。“",
+  "content": "“(1) Introduction to FEM\n(2) Introduction to the stiffness method(displacement method)\n(3) Development of truss equations\n(4) Development of beam equations\n(5) Frame and grid equations\n(6) Development of the plane stress and plane strain stiffness equations\n(7) Derivation of the linear-strain triangular equations\n(8) Axi-symmetric elements\n(9) Isoparametric formulation\n(10) Numerical integration and modelling consideration\n(11) Three-dimensional stress analysis\n(12) Structural dynamics“",
+  "books": "“A First Course in the Finite Element Method\n5th SI Edition, by D.L. Logan, Cengage Learning Engineering, 2012.“",
+  "teaching_method": "講授",
+  "grading_policy": "“(1) Attendance: 10％\n(2) Homework: 30％\n(3) Midterm Exam.: 30％\n(4) Final Exam.: 30％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系碩士班、機械工程學系光機電工程碩士班、能源工程研究所碩士班。"
+    },
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系博士班、機械工程學系光機電工程博士班、能源工程研究所博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限機械工程學系。年級:限三年級、四年級。"
+    }
+  ]
+}

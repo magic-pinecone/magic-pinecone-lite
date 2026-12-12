@@ -1,0 +1,30 @@
+{
+  "serial_no": "41022",
+  "objectives": "了解產品成本資訊、管理規劃與控制資訊、生產管理(PP)模組與管理會計模組(CO)之關聯性、管理決策資訊及ERP對管理會計的影響。",
+  "content": "1.課程介紹及ERP簡介及管理會計概論\n2. 產品成本資訊及期刊導讀\n3.管理規劃與控制資訊及期刊導讀\n4.生產管理(PP)模組與管理會計模組(CO)之關聯性\n5.管理決策資訊及期刊導讀\n6.ERP對管理會計的影響\n7. SAP Controlling module introduction\na. SAP CO Overview +基本操作\nb. Cost Center Accounting\nc. Profit Center Accounting\nd. Internal Order\ne. Product Cost Planning\nf.  Cost Object Controlling - Production Order\ng. Profitability Analysis",
+  "books": "教材：1. 自編SAP上機教材 (統一影印) 。\n2. 國內外學術期刊-管理會計與ERP相關領域。",
+  "teaching_method": "講授\n研討\n實習/實驗",
+  "grading_policy": "成績考核：1.期中報告作業 (20％)  2. 期末分組報告 (25％)   3.出席簽到 (10％)   4.SAP上機操作(45％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系碩士班、企業管理學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。系所:限企業管理學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限學分學程-企業資源規劃。"
+    },
+    {
+      "priority": 4,
+      "rule": "學院:限管理學院。"
+    },
+    {
+      "priority": 5,
+      "rule": "學院:限非管理學院。"
+    }
+  ]
+}

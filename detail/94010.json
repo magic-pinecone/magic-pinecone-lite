@@ -1,0 +1,30 @@
+{
+  "serial_no": "94010",
+  "objectives": "Statistical inference and data analysis",
+  "content": "Two Samples inference\nANOVA\nRegression\nData analysis SPSS",
+  "books": "Statistics for Business and Management\nMcClave et al, Pearson 12+/e",
+  "teaching_method": "講授",
+  "grading_policy": "3 exam 60％\nattendance 10％\ndata analysis 30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系。年級:限二年級。班別:限A。身份:限非交換生。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限企業管理學系。年級:限三年級、四年級。班別:限A。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限企業管理學系碩士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-企業管理學系、雙主修-企業管理學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限非企業管理學系。指定課程:必須擋修MT2041。"
+    }
+  ]
+}

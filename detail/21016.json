@@ -1,0 +1,22 @@
+{
+  "serial_no": "21016",
+  "objectives": "“學習微分與積分的基本知識, 培養列式, 求解及解釋問題的應用能力“",
+  "content": "下學期課程將延續第一學期:　教科書第 7 - 12 章，　Appendix B.\n1. Integration Using Tables of Integrals, Numerical Integration, Improper Integrals, and Volumes of Solids of Revolution\n2. Calculus of Several Variables\n3. Differential Equations\n4. Probability and Calculus\n5. Taylor Polynomials and Infinite Series\n6. Trigonometric Functions 12.3, 12.4\n7. L‘Hopital‘s Rule Appendices B1, B2\n以上內容取自書內第7 - 12章和附錄 B",
+  "books": "Soon T. Tan, Applied Calculus for the Managerial, Life, and Social Sciences, 10th ed.",
+  "teaching_method": "講授",
+  "grading_policy": "小考 10％\n作業 10％\n會考四25％\n會考五25％\n會考六30％\nPython作業5％\n其他5％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系、資訊管理學系、財務金融學系、經濟學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限企業管理學系、資訊管理學系、財務金融學系、經濟學系。年級:限非一年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-企業管理學系、雙主修-企業管理學系、雙主修-資訊管理學系、雙主修-財務金融學系、雙主修-經濟學系。"
+    }
+  ]
+}

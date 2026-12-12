@@ -1,0 +1,22 @@
+{
+  "serial_no": "22023",
+  "objectives": "讓學生對於基礎物理有初步的認識, 並能運用所學過的數學及邏輯探討來分析物理問題",
+  "content": "Thermodynamics\nElectromagnetism:\n- electric field and potential; Coulomb‘s law; Gauss‘s law\n- capacitance; RC circuits; energy in electric field\n- static magnetism; Lorentz-force law; Biot-Savart law\n- electromagnetic induction and Faraday‘s law; inductance, magnetic energy\n- LC and RLC circuits\n- Maxwell‘s equations; electromagnetic waves\nOptics: single- and double-slit interference; optical gratings",
+  "books": "“Essential University Physics“ by Richard Wolfson, 4th edition",
+  "teaching_method": "講授",
+  "grading_policy": "期中考 30％ 期末考 30％ 小考 25％ 口頭報告15%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生醫科學與工程學系。年級:限非一年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限理學院學士班。年級:限一年級。"
+    }
+  ]
+}

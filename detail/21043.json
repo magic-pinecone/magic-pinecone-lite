@@ -1,0 +1,18 @@
+{
+  "serial_no": "21043",
+  "objectives": "介紹統計建模的基礎概念與方法, 說明其主要數理原理並輔以程式實作, 使學生能夠熟悉常用的統計建模理論與技巧, 並具備基本的實作與應用能力.",
+  "content": "兩樣本比較, 變異數分析, 簡單線性迴歸, 類別型資料分析",
+  "books": "Mathematical Statistics and Data Analysis (3 ed.) by John A. Rice. Cengage Learning (2007)",
+  "teaching_method": "講授\n\n個別指導",
+  "grading_policy": "平時成績: 30％, 期中考: 30％, 期末考: 40％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "指定課程:必須擋修MA3025。"
+    },
+    {
+      "priority": 2,
+      "rule": "指定課程:必須擋修MA2011。"
+    }
+  ]
+}

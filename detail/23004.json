@@ -1,0 +1,14 @@
+{
+  "serial_no": "23004",
+  "objectives": "藉由動手作實驗來幫助學習、印證課本中的基礎原理。",
+  "content": "“Exp.2 H2O2/KMnO4反應與化學計量Exp.4 水解反應及酸鹼測定Exp.7 溶液之依數性質Exp.9 第一族陽離子之測定Exp.10 陰離子定性分析Exp.11 緩衝溶液Exp.12 反應熱之測定Exp.13 碘鐘反應Exp.15 色層分析法Exp.21 清潔保養品“",
+  "books": "實驗講義",
+  "teaching_method": "講授",
+  "grading_policy": "實驗報告 40％\n實驗精神 30％（實驗裝備、實驗態度、值日生工作等）\n考試成績 30％ （期末考、隨堂考、操作考）",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限光電科學與工程學系。年級:限一年級。"
+    }
+  ]
+}

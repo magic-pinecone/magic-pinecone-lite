@@ -1,0 +1,18 @@
+{
+  "serial_no": "87001",
+  "objectives": "建立學生對切換式電源的概念，瞭解如何分析電路特性與參數設計，並應用於再生能源轉換器，進而培養學生對期刊閱讀的能力。",
+  "content": "主要介紹固態能量的轉換，包括電能轉換之基本原理及交直流及直交流電能轉換的技術及其應用。",
+  "books": "“參考書：電力電子控制( Control in Power Electronics, MARIAN P. KAZMIERKOWSKI, ACADEMIC PRESS)“",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "作業成績 30％ 期中報告 35％ 期末報告 35％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限永續綠能科技碩士學位學程、永續綠能科技博士學位學程。"
+    },
+    {
+      "priority": 2,
+      "rule": "學院:限永續與綠能科技研究學院。"
+    }
+  ]
+}

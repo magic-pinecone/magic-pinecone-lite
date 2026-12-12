@@ -1,0 +1,22 @@
+{
+  "serial_no": "72001",
+  "objectives": "歷史語言學關注的主題是「語言演變」和「語言之間的親屬關係」。本學期前半將以指定用書為綱，介紹歷史語言學的基本理論，後半討論漢語的歷史語言學議題，如文白異讀、方言層次、「詞彙擴散」(lexical diffusion)，運用漢語方言的材料執行比較法。",
+  "content": "前半: Campbell 書 (1-8 章)\n後半: 漢語歷史語言學 (音韻部分)",
+  "books": "指定用書： 【*表上課必攜】\nCampbell. Lyle. 1999, 2004, 2013. Historical Linguistics: An Introduction. MIT [第一版P140 C36 1998]\n\n參考書籍：\n徐通鏘1996《歷史語言學》，北京：商務\n丁聲樹、李榮1981〈漢語音韻講義〉，《方言》241-274\n中國社會科學院語言研究所編1981《方言調查字表》，北京：商務\n董同龢 (1968) 1996《漢語音韻學》，台北：文史哲\n橋本萬太郎1978《言語類型地理論》，東京：弘文堂 （余志鴻譯1985《語言地理類型學》，北京大學；2008，世界圖書）\n張光宇1990《切韻與方言》，台北：台灣商務\n張光宇1996《閩客方言史稿》，台北：南天\n張光宇2016《閩客方言史稿》（增訂版），台北：五南\n張光宇2019《漢語語音發展史》，台北：台灣商務\nCrowley, Terry and Claire Bowern. 2010. An Introduction to Historical Linguistics4. OUP\nLehmann, Winfred P. 1992. Historical Linguistics: an introduction3. Routledge [P140 L44 1992]\nWang, William S-Y. （王士元）1967. Competing changes as a cause of residue. Lg 45.1\nChen, Matthew（陳淵泉） and William Wang. 1975. Sound change: actuation and implementation. Lg 51.2",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "課堂報告、課堂表現",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限客家語文暨社會科學學系客家研究碩士在職專班。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限學士班。"
+    }
+  ]
+}

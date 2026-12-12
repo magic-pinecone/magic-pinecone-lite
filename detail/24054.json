@@ -1,0 +1,22 @@
+{
+  "serial_no": "24054",
+  "objectives": "為了增加學生對生命科學研究的見聞，於每周二邀請專家學者蒞臨演講",
+  "content": "週次\t日期\t內  容\n1\t2月24日\t國衛院免疫醫學研究中心蘇郁文研究員\n2\t3月3日\t中央研究院 細胞與個體生物學研究所 郭紘志研究員兼副所長\n3\t3月10日\t公用儀器講習\n4\t3月17日\t榮獲2025年「十大傑出青年」殊榮的中國醫藥大學生物醫學研究所江智聖助理教授\n5\t3月24日\t長庚醫院腎臟科主治醫師/長庚大學研發長楊皇煜教授\n6\t3月31日\t中研院分生所新進張景賀助理研究員\n7\t4月7日\t停課\n8\t4月14日\t學生心理諮商座談\n9\t4月21日\t期中考周\n10\t4月28日\t國立陽明交通大學/生物資訊中心周緻雅助理研究員\n11\t5月5日\t中研院農業生物科技研究中心蕭伃君博士\n12\t5月12日\t東吳大學微生物系詹雅帆助理教授\n13\t5月19日\t台大生命科學系江漢威博士\n14\t5月26日\t中研院植物暨微生物學研究所陳佳陽博士\n15\t6月2日\t逢甲大學環境工程與科學學系王唯匡教授\n16\t6月9日\t中研院農業生物科技研究中心 南部生物技術中心林彥伶博士",
+  "books": "No",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "注意事項: 1. On-time attendance is required for all students Early dismissal or late arrival (10 minutes) equals to the unexcused absence (遲到或早退十分鐘（含）以上者視同該次曠課) 2. A written leave request signed by the supervisor is required for any leave of absence (請假假條需載明事由,經指導老師簽名後交給負責課程的老師) 3. Sick, maternity or bereavement leave: Request for leave in 7 days after the absence （喪病假七天內繳交假條） 4. Personal leave :Request for leave in 3 days before the absence （事假須於三天前繳交假條） 5. Pleases hand in the answer sheet for the assay question after the class. 6. The final grade point=65+ 5x (the number of questions raised in QA time)-5x (cumulative unexcused absences) (學期總成績 ＝ 65 +（發問次數）x 5 -（曠課次數）× 5) 7. 由專題演講小助教負責點名及登記發問次數 （課後發問或email發問不予計算） 8. 除非指導老師具名說明，否則不接受課後請『事假』（喪病假除外）。",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系碩士班、生命科學系博士班。年級:限一年級、二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限理學院學士班。"
+    }
+  ]
+}

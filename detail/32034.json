@@ -1,0 +1,18 @@
+{
+  "serial_no": "32034",
+  "objectives": "本課程介紹鋼材基本特性、承受不同載重之鋼構件設計方法與流程及相關之梁柱接合設計。\n學生應學習到鋼結構設計之基本知識，瞭解接合與各種桿件之設計流程及應檢核之要項。",
+  "content": "1. 鋼材基本特性\na. 結構鋼組成介紹\nb. 鋼材應力應變關係\n2. 鋼構件設計\na. 拉力桿件設計\nb. 壓力桿件設計\nc. 梁桿件設計\nd. 梁柱桿件設計\n3. 接合設計\na. 焊接接合設計\nb. 螺栓接合設計\n4. LRFD 設計\n5. 專題實作\na. 鋼橋設計與製作\nb. 鋼橋載重試驗",
+  "books": "“Specification for structural steel buildings,  AISC, 2022“",
+  "teaching_method": "講授",
+  "grading_policy": "期中考 --35％\n期末考--35％\n作業 --15％\n專題實作--15％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系。年級:限四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限土木工程學系。年級:限三年級。"
+    }
+  ]
+}

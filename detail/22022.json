@@ -1,0 +1,18 @@
+{
+  "serial_no": "22022",
+  "objectives": "\"了解物理的基本原理和定律\n熟悉理論推導與應用計算\n培養學習進階物理的能力\"",
+  "content": "\"電磁學\n光學\n近代物理\"",
+  "books": "University Physics (Third Revised Edition) by H. Benson",
+  "teaching_method": "講授",
+  "grading_policy": "\"Quizzes (30%), Midterm (30%), and Final (40%)\"",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限地球科學學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限地球科學學系。年級:限非一年級。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "serial_no": "41011",
+  "objectives": "介紹管理資訊系統的基本理論",
+  "content": " 第一部份:  資訊管理的觀念與內涵\n?導引案例\n?資訊管理的定義與內涵\n?資料、資訊、知識的觀念與定義\n 第二部份：資訊系統、企業組織與策略\n?企業電子化的觀念\n?企業電子化與協同合作\n?資訊系統、組織與策略\n 第三部份：資訊科技的基礎建設\n?計算機科技基礎建設與新興科技\n?資料庫、資料倉儲\n?網際網路與通訊技術\n?資訊系統安全\n 第四部份：數位時代的資訊系統\n?企業內資訊系統：TPS、MRP、MPR-II、MIS、MES、CIM、ERP\n?企業間資訊系統：SCM、PDM\n?企業與客戶間系統：CRM\n?知識管理：KM\n?決策制定與資訊系統：DSS、EIS、BI\n?電子商務\n 第五部份：資訊系統的建置與管理\n?資訊系統的建置\n?資訊專案的管理\n?企業全球化與資訊系統的應用",
+  "books": "“ Management Information Systems, K. E. Lauden and J. P. Lauden, 16 ed. Pearson Education Inc.",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "1. 期中考 (35％)\n2. 期末考 (35％)\n3. 平時成績 [隨堂考試，作業，課堂報告，課程參與] (30％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系。年級:限二年級。身份:限非交換生。"
+    }
+  ]
+}

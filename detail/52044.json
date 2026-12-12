@@ -1,0 +1,34 @@
+{
+  "serial_no": "52044",
+  "objectives": "Through a series of recent breakthroughs, deep learning has boosted the entire field of machine learning. This course intends to teach students simple, efficient tools to implement programs capable of learning from data.",
+  "content": "1) Introduction to Artificial Neural Networks\n2) Building Neural Networks with PyTorch\n3) Training Deep Neural Networks\n4) Deep Computer Vision Using Convolutional Neural Networks\n5) Processing Sequences Using RNNs and CNNs\n6) Natural Language Processing with RNNs and Attention\n7) Transformers for Natural Language Processing and Chatbots\n8) Vision and Multimodal Transformers\n9) Speeding Up Transformers\n10) Autoencoders, GANs, and Diffusion Models\n11) Reinforcement Learning",
+  "books": "Aurélien Géron, Hands-On Machine Learning with Scikit-Learn and PyTorch: Concepts, Tools, and Techniques to Build Intelligent Systems, 1st Ed., Dec. 2025. O'Reilly Media.\nISBN-13: 979-8341607989",
+  "teaching_method": "講授",
+  "grading_policy": "Small Projects\n60% (3 projects, 20% each)\nFinal Exam (12/29)\n20%\nFinal Project\n15% (Presentation on 1/5/2023) + 15% (Final Report)\nTotal\n100% + 10% bonus",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系碩士班、資訊工程學系軟體工程碩士班、資訊工程學系AI碩士班、資訊工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限人工智慧國際碩士學位學程。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限學分學程-人工智慧技術應用。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限學分學程-大數據國際。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限領域專長-人工智慧。"
+    }
+  ]
+}

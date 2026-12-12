@@ -1,0 +1,22 @@
+{
+  "serial_no": "24044",
+  "objectives": "一: 提供學生內分泌學方面的知識\n二: 訓練學生具有口頭表達內分泌生理領域知識的能力與技巧\n三: 訓練學生具有書面表達, 文獻閱讀與整合以及批判內分泌生理領域知識的能力與技巧\n四: 藉由課堂上充分的討論啟發學生對內分泌生理領域的興趣以及專業知識的取得",
+  "content": "Week 1 Introduction to the endocrine systems of vertebrates (1-4)\nWeek 2 Nature of chemical mediation\nWeek 3 What are hormones? What do they do?\nWeek 4 Endocrine methodologies\nWeek 5 Hormone biosynthesis and metabolism.\nWeek 6 Mechanisms of hormone action.\nWeek 7 Pituitary gland and pituitary hormones\nWeek 8 Hypothalamic hormones\nWeek 9 Pineal gland\nWeek 10 Hormonal coordination of calcium homeostasis\nWeek 11 Gastrointestinal hormones\nWeek 12 Pancreatic hormones and metabolic regulation\nWeek 13 Growth hormones\nWeek 14 Thyroid hormones\nWeek 15 Catecholamines, the sympathoadrenal system and adrenal steroid hormones\nWeek 16 Reproductive hormones",
+  "books": "Textbook: Hadley, 2006. Endocrinology, 6th Edition, Prentice-Hall.\n\nReference book:GM Besser and MO Thorner, 2002. Comprehensive Clinical Endocrinology, 3rd Edition, Mosby, Elsevier Science Limited.\n\nJournals: Endocrinology, Endo Rev, J Endo, Acta Endo, J Clin Endo Metab, J Mol Endo, Horm Metab Res, Rec Prog Horm Res, J Steroid Biochem, Vit Horm, Steroids, Peptides, Horm Behav, Endo J, Clin Endo, GCE. Nature, Science, etc.",
+  "teaching_method": "講授",
+  "grading_policy": "Course requirement: Oral report, 40％; Exam or term paper 40％; Discussion/Appearance, 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系碩士班、生命科學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限學士班。學院:限理學院、工學院、生醫理工學院。"
+    }
+  ]
+}

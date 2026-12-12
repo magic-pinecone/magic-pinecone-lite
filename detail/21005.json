@@ -1,0 +1,18 @@
+{
+  "serial_no": "21005",
+  "objectives": "學習微分與積分的基本知識, 培養列式, 求解及解釋問題的應用能力",
+  "content": "Infinite Sequences and Series (review)\nParametric equations\nVector-valued functions and motions in space\nPartial derivatives\nMultiple integrals\nIntegrals and vector fields\nMore on vector analysis; divergence theorem; Stokes' theorem\nIntroduction to matrix algebra",
+  "books": "Thomas Calculus: Early Transcendentals, 14th edition in SI units",
+  "teaching_method": "講授",
+  "grading_policy": "作業(以小考的形式進行) : 微積分, 線性代數相關; 約4次;\n普物(電磁學相關: 約3次)\n電腦輔助作業 (1~2次)\n期末考(筆試)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限物理學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限物理學系。年級:限非一年級。"
+    }
+  ]
+}

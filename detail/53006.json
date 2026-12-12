@@ -1,0 +1,22 @@
+{
+  "serial_no": "53006",
+  "objectives": "教導學生如何將工程科學問題以數學微分方程式呈現，以建立學生應用工程數學的能力及數學理解與問題解析的能力。",
+  "content": "週次\t內容\t備註\n1\tChap1: Introduction to Differential Equations\n2\tChap2: First-Order Differential Equations\n3\tChap2: First-Order Differential Equations\n4\tChap3: Modeling with First-Order Differential Equations\n5\tChap4: Higher-Order Differential Equations\n6\tChap4: Higher-Order Differential Equations\n7\tChap4: Higher-Order Differential Equations\n8\tChap5: Modeling with Higher-Order Differential Equations\n9\tMid-term Exam\n10\tChap7: Laplace Transform\n11\tChap7: Laplace Transform\n12\tChap7: Laplace Transform\n13\tChap8: Systems of Linear First-Order Differential Equations\n14\tChap8: Systems of Linear First-Order Differential Equations\n15\tChap8: Systems of Linear First-Order Differential Equations\n16\tChap11: Fourier Series\n17\tChap11: Fourier Series\n18\tFinal Exam",
+  "books": "教科書：D. G. Zill and W. S. Wright, Differential Equations with Boundary-Value Problem, Brooks/Cole Cengage Learning, 9th Ed.\n參考書：W. E. Boyce, R. C. Diprima and D. B. Meade, Elementary Differential Equations and Boundary Value Problems, Wiley, 11th Ed., 2017.",
+  "teaching_method": "講授\n\n其他",
+  "grading_policy": "作業與小考  \t40％\n期中考\t        30％\n期末考\t        30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限通訊工程學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限通訊工程學系、資訊電機學院學士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限雙主修-通訊工程學系。"
+    }
+  ]
+}

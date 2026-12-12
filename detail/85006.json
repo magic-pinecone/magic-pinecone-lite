@@ -1,0 +1,26 @@
+{
+  "serial_no": "85006",
+  "objectives": "基礎認知人體生理與解剖學",
+  "content": "1.Introduction\n\n2.The human body: an orientation\n\n3.Basic chemistry\n\n4.Cells and tissues\n\n5.Skin and body membranes\n\n6.The skeletal system\n\n7.The muscular system\n\n8.The nervous system\n\n9.Midterm (50％)\n\n10.Special senses\n\n11.The endocrine system\n\n12.Blood and the cardiovascular system\n\n13.The lymphatic system and body defenses\n\n14.The respiratory system\n\n15.The digestive system and body metabolism\n\n16.The urinary system\n\n17.The reproductive system\n\n18.Final Exam (50％)",
+  "books": "1.Essential of Human Anatomy and Physiology 12th edition",
+  "teaching_method": "講授",
+  "grading_policy": "考試 100％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生醫科學與工程學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-生醫科學與工程學系、雙主修-生醫科學與工程學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限理學院學士班。"
+    }
+  ]
+}

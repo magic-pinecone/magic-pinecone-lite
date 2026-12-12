@@ -1,0 +1,14 @@
+{
+  "serial_no": "26024",
+  "objectives": "希望學生在修習本課程之後，能對半導體的光電特性，以及電子在半導體元件內的運動機制，能有更深一層的認識。",
+  "content": "課程內容前半段以固態物理為主，預計教授主題含括基本能帶結構與半導體接面等；課程後半段以光電元件為主，包括發光二極體、太陽能電池、場效電晶體等。",
+  "books": "“““Solid State Electronic Devices““ by B. G. Streetman ＆ S. K. Banerjee, Pearson (ISBN: 978-1-292-06055-2)\n““Semiconductor Optoelectronic Devices““ by Pallab Bhattacharya, Prentice-Hall (ISBN: 0-13-628-579-1)“",
+  "teaching_method": "講授",
+  "grading_policy": "“作業：30％\n期中考：30％\n期末考：40％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限學士班、碩士班、碩士在職專班、博士班、產業碩士專班。學院:限理學院。系所:限光電科學與工程學系、光電科學與工程學系碩士班、光電科學與工程學系半導體光電科技碩士班、光電科學與工程學系碩士在職專班、光電科學與工程學系博士班、光電博士學位學程(台灣聯合大學系統)。"
+    }
+  ]
+}

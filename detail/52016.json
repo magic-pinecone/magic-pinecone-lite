@@ -1,0 +1,30 @@
+{
+  "serial_no": "52016",
+  "objectives": "熟悉一般軟體所會用到的演算法，瞭解其運作原理，從中學習演算法的設計、分析與實作等基本技巧，進而認識演算法設計所可能會碰到的難題與可行的解決之道。",
+  "content": "1. 演算法基本介紹（含排序、搜尋演算法的複習）\n2. 演算法分析\n3. 設計策略1：分而治之演算法r\n4. 設計策略2：動態規劃法\n5. 設計策略3：貪心演算法\n6. 樹搜尋與回溯演算法\n7. 分支定界\n8. 計算理論與 NP 理論簡介\n9.最小成本最大流量演算法\n10.匈牙利演算法\n11.近似演算法\n12.機器學習/深度學習演算法\n13.量子演算法",
+  "books": "\"Textbooks:\nMy Book's Manuscript: book1-7AB.zip\nIntroduction to the Design and Analysis of Algorithms -- A strategic approach, R.C.T. Lee et. al., NcGraw Hill\nThomas Cormen, Charles Leiserson, Ronald Rivest and Clifford Stein, Introduction to Algorithms (3/e), MIT Press, 2009.\nReference Books:\n物件導向資料結構—使用Java語言, 江振瑞  著, 松崗圖書公司, 2005\n張元翔, 量子電腦與量子計算, 碁峰, 2020.\n陳建宏(譯), 量子計算實戰, 碁峰, 2020.\nThe Algorithm Design Manual, Steven S. Skiena, Elsevier.\n中文Java程式設計, 江振瑞  著, 儒林出版社\"\n林大貴, TensorFlow + Keras 深度學習人工智慧實務應用, 博碩文化, 2017.\n齊藤康毅, Deep Learning -- 用Python進行深度學習的基礎理論實作, O'REILLY, (吳嘉芳 譯, 碁峰資訊出版), 2017.\nAlgorithm Design: Foundations, Analysis, and Internet Examples, Michael T. Goodrich, Roberto Tamassia, Wiley, 2002. (有中譯本)\nComputer Algorithms, Ellis Horowitz et. al., Silicon Press, 2008.\nAlgorithms, S. Dasgupta, C. Papadimitriou and U. Vazirani, McGraw Hill, 2008.\nProgramming Challenges, Steven S. Skiena and Miguel Revilla, Elsevier, 2003.",
+  "teaching_method": "講授",
+  "grading_policy": "\"期中考 25%\n期末考   30%\n程式設計作業、報告、課程參與度及程式設計競賽成績 45%\"",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系。年級:限二年級。班別:限B。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊電機學院學士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-資訊工程學系、雙主修-資訊工程學系、第二專長-資訊工程程式設計。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限領域專長-軟體系統開發。"
+    }
+  ]
+}

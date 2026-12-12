@@ -1,0 +1,14 @@
+{
+  "serial_no": "09056",
+  "objectives": "請先學會Python語言以後，再修習本課程。本課程將會 [簡單地] 介紹人工智慧所需要的電腦軟體、數學、和方法。讓同學們使用Python語言，撰寫AI程式。以實做的方式，應用機器學習的技術。",
+  "content": "請參考網頁:  https://sites.google.com/view/yhkao/ml\n\n-----------------\n\n9/12 \t什是麼是人工智慧 : (二) 原理 / Install Anacona\n\n9/19 \tJupyter Notebook / Spyder / Numpy\n\n9/26 \tInstall YOLO4 / GitHub / OpenCV\n\n10/3 \tPandas / Matplotlib\n\n10/10\t國慶日, 停課一次\n\n10/17\tScikit-Learn / PyInvest / Regression\n\n10/24\tDecision tree / Random Forest / Precision, F measure, AUC\n\n10/31\tSave, Load, Validation, Kaggle / Cancer: EDA\n\n11/7 \tMNIST: MLP / MNIST: CNN\n\n11/14\tCIFAR-10: CNN / CIFAR-10: CoLab\n\n11/21\t各組繳交期末專題的題目, 每組報告3分鐘, 討論3分鐘.\n\n11/28\tStock: LSTM / Keras: ResNet50\n\n12/5 \tTransfer learning / Install OpenPose\n\n12/12\tFeature selection: Lasso / How to debug in Spyder\n\n12/19\tDimension reduction: PCA / Explainable AI\n\n12/26\t期末專題報告(8組) , 每組報告6分鐘 (50%)",
+  "books": "指定教科書:  (網路下載)  https://sites.google.com/view/yhkao/ml\n\n-------------------\n\n參考書: Python 機器學習錦囊妙計 / Chris Albon 著 / 陳健文譯",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "期中作業：40%\n期末報告：60%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限學士班。系所:限學分學程-人工智慧跨域應用(理)、學分學程-人工智慧跨域應用(文)。"
+    }
+  ]
+}

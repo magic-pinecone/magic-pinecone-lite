@@ -1,0 +1,14 @@
+{
+  "serial_no": "51035",
+  "objectives": "內容接續上學期天線課程。",
+  "content": "1，PIFA.\n2，UWA.\n3，Helical Antenna.\n4，Horn Antenna.\n5，Antenna Measurement.",
+  "books": "講義",
+  "teaching_method": "講授",
+  "grading_policy": "期末報告100%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系碩士班、電機工程學系博士班。"
+    }
+  ]
+}

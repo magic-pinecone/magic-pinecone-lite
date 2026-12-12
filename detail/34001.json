@@ -1,0 +1,22 @@
+{
+  "serial_no": "34001",
+  "objectives": "“本課程主要目標為介紹化工系學生在化學工程上所用的原理與計算技巧, 重點在能量平衡, 如何列出式子並解之.“",
+  "content": "“Ch 1. Introduction\nCh 2. Process Units and Degree of Freedom Analysis\nCh 3. Material Balance on Single-Unit Process\nCh 4. Multiunit Process Calculations\nCh 5. Material Balances on Reactive Systems\nCh 6. Multiple-Unit Systems Involving Reaction, Recycle, and Purge\nCh 7. Single- and Multiphase Systems\nCh 8. Energy and Energy Balances",
+  "books": "“Principle of Chemical Engineering Processes – Material and Energy Balances\n(Nayef Ghasem/Redhouance Henda, 2nd Edition)“",
+  "teaching_method": "講授",
+  "grading_policy": "期中及期末考試成績合計占學期成績之100%，另依出席情形及課堂參與表現酌予加分。",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學工程與材料工程學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。"
+    }
+  ]
+}

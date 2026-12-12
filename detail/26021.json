@@ -1,0 +1,9 @@
+{
+  "serial_no": "26021",
+  "objectives": "這是傅氏光學的進階課程，除了更深入之理論介紹之外，主要介紹相關的資訊處理的應用。",
+  "content": "“0. Review of Fourier optics\n\n1. Fourier transforming property of lens with spherical-wave illumination\n\n2. Abbe-Porter experiment, Zernike phase-contrast microscope, and deblurring\n\n3. Systems for convolution and correlation\n\n4. Image subtraction and differentiation using grating filters\n\n5. Pattern recognition using Vander Lugt correlator and Joint transform correlator\n\n6. Deblurring using convolution\n\n7. Range-Doppler Principle and Synthetic Aperture Radar data processing\n\n8. Holography and Holographic Interferometry\n\n9. Fast Fourier transform and Binary Fourier transform hologram\n\n10. Optical security by spatial filtering\n\n11. Computed Tomography (Fourier slice theorem and filtered back projection)\n\n12. Discrete analog optical processors\n\n13. Invariant pattern recognition (circular harmonic expansion, synthetic discriminant function, Mellin transform,radial harmonic expansion)\n\n14. Acoustic-optic signal processing systems\n\n15. Self-imaging\n\n16. Wigner distribution function and Fractional Fourier transform\n\n17. Incoherent optical processing of complex data\n\n18. Achromatic system for holography, achromatic Fresnel diffraction, Achromatic optical processing\n\n19. Space-variant optical processing, Superresolution, Interferometric imagery, …“",
+  "books": "1.同調光學與資訊處理，鄭益祥\n2.Introduction to Fourier Optics 3rd Edition 第八、九章, J. W. Goodman\n3.講義",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "“平時成績(含作業與上課抽問) 佔 40％\n期中考 30％  (期中考週上課時間 )\n期末考 30％  (期末考週上課時間 )“",
+  "distribution_conditions": []
+}

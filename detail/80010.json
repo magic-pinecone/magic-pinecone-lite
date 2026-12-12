@@ -1,0 +1,18 @@
+{
+  "serial_no": "80010",
+  "objectives": "本課程介紹地質與工程地質基礎，重點放在地震、山崩、火山、洪水及沿海災害等自然災害。學生將學習判讀地質構造、地形與災害相關條件，並運用立體投影技術分析邊坡穩定性。課程結合案例研討與實作練習，加深對災害成因與防治策略的理解。",
+  "content": "第1週：課程導論與地球系統概述\n第2週：基礎地質學I–岩石與礦物\n第3週：基礎地質學II–地層與構造\n第4週：工程地質基礎\n第5週：地形與地形分析\n第6週：立體投影圖原理及應用（基礎篇）\n第7週：地震災害\n第8週：火山災害\n第9週：山崩與土石流災害I–基礎\n第10週：山崩與土石流災害II–防治工程\n第11週：投影圖於邊坡穩定分析（進階篇）\n第12週：洪水與地質相關災害\n第13週：沿海地質災害\n第14週：氣候變遷與複合性災害\n第15週：遙測與地質災害監測\n第16週：案例研討、總結與期末考",
+  "books": "Bell, F.G. (2007). Engineering Geology. Elsevier.\nEvans, S (2011) Natural and Artificial Rockslide Dams. Springer\nHoek, E. & Bray, J.W. (1981). Rock Slope Engineering. CRC Press.\nHyndman, D. & Hyndman, D. (2016). Natural Hazards and Disasters. Cengage Learning.\nLynn, M. & BOrowsky P. (2008) The Landslide Handbook. USGS\nYamagishi, H & Bhandary N.P. (2017) GIS Landslide. Springer",
+  "teaching_method": "講授",
+  "grading_policy": "出席率：10%\n作業：50%\n報告：40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學院:限永續與綠能科技研究學院。"
+    },
+    {
+      "priority": 2,
+      "rule": "學院:限地球科學學院。"
+    }
+  ]
+}

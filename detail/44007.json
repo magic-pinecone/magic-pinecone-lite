@@ -1,0 +1,22 @@
+{
+  "serial_no": "44007",
+  "objectives": "計量經濟學將統計工具應用於分析經濟學議題。該門課提供嚴謹的數學與統計推論，對有心研究現代經濟學的同學是必要的數量分析訓練。",
+  "content": "課程內容為：\n1.\t回顧基礎統計概念\n2.\t估計與假設檢定\n3.\t簡單迴歸模型: 估計、假設檢定\n4.\t複迴歸模型: 估計、假設檢定\n5.\t計量模型: 虛擬變數模型、屬質應變數模型、聯立方程模型",
+  "books": "R. Carter Hill, William E. Griffiths, and Guay C. Lim, Principles of Econometrics, 5th edition, John Wiley ＆ Sons, Inc., 2018. (Introduction to Econometrics, Asia version)",
+  "teaching_method": "講授",
+  "grading_policy": "期中考  40％\n期末考  40％\n作業    20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限經濟學系。年級:限四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限經濟學系。年級:限三年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-經濟學系、雙主修-經濟學系。年級:限三年級、四年級。"
+    }
+  ]
+}

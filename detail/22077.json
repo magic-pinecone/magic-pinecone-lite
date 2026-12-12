@@ -1,0 +1,14 @@
+{
+  "serial_no": "22077",
+  "objectives": "“This course will focus on the important and advanced topics in “modern” Solid State Physics. Both aspects of fundamental and application will be discussed. It requires the background knowledge of Solid State Physics as well as modern physics, such as crystal structure, band structure, phonon, heat capacity, electric conductivity, Fermi energy, density of state etc.. Fundamentals of crucial materials, such as Superconductors, Semiconductors, Magnetism, etc., which were included in the course of “Introduction to Solid State Physics” would be briefly highlighted at beginning of the course.“",
+  "content": "“The major content of the course would include the following topics:\n1. Superconductors\n1-1 Conventional Superconductor\n1-2 High Tc Superconductor\n2. Magnetism ＆ Magneto-Transport\n2-1 Ferromagnetism ＆ Antiferromagnetism\n2-2 Magnetism in Low Dimensions ＆ Nanomagnetism\n2-3 Advanced Magnetoresistive Materials: Giant Magnetoresistance, MagnetoTunnel Junction and Spin-Dependent Transport\n3. Plasmons, Polariton, and Polarons\n4. Optical Processes and Excitons\n5. Dielectrics and Ferroelectrics\n6. Quantum Hall Effect; Kondo effect; Coulomb Blockade….\n7. Physics at Surface and Interface\n8. Advanced Materials:\n8-1 Graphene: Physics, Synthesis, and Application\n8-2 Multiferroic Materials\nImaging in Nanometer Scale: Advanced Techniques of Microscopies (TEM; SEM; STM)“",
+  "books": "講義",
+  "teaching_method": "講授",
+  "grading_policy": "“Quiz, Homework, Report“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限物理學系碩士班、物理學系博士班。"
+    }
+  ]
+}

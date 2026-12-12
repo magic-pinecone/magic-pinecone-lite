@@ -1,0 +1,18 @@
+{
+  "serial_no": "41041",
+  "objectives": "** 本學期會採用 GUI 與 FIORI 二種操作介面 **\n Be able describe the SAP vision of the Intelligent Enterprise\n Be able explain the basic concepts of SAP S/4HANA system.\n Be able operate the S/4HANA Gbike system\n\n更多資訊，請參考 <教學網站>\nhttps://www.cerps.com.tw/",
+  "content": "1.\t\t2/27\t課程介紹 Introduction to SAP S4HANA\t(和平紀念日不上課，併入下一周)\n2.\t\t3/06\t企業資源規劃簡介 Navigation\t(GUI/ Fiori)\n3.\t\t3/13\t企業流程管理與ERP Global Bike\t(GUI/ Fiori)\n4.\t\t3/20\t銷售與配銷模組 SD\t(GUI/ Fiori)\n5.\t\t3/27\t銷售與配銷模組 SD\t(GUI/ Fiori)\n6.\t\t4/03\t從ERP到企業數位轉型&人力資源模組 HCM (春假補假不上課，提供教材自學)\tHCM1聘用/HCM2薪資\n7.\t\t4/10\t企業之採購管理 MM\t(GUI/ Fiori)\n8.\t\t4/17\t企業之採購管理MM\t(GUI/ Fiori)\n9.\t\t4/24\t生產規劃與控制 PP\t(GUI/ Fiori)\n10.\t\t5/01\t期中考週 Implementation Exam\n11.\t\t5/08\t生產規劃與控制 PP\t(GUI/ Fiori)\n12.\t\t5/15\t專案管理與企業雲端運算與應用 PS (校慶不上課，提供教材自學) \t(GUI/ Fiori)\n13.\t\t5/22\t倉儲庫存管理系統 WM\tWM1/WM2\n14.\t\t5/29\t倉儲庫存管理系統  WM\tWM3/WM4\n15.\t\t6/5\t品質管理模組 QM\t(GUI/ Fiori)\n16.\t\t6/19\t期末考週Final Exam\t期末前通過國際證照，學期成績滿分，免考期末。",
+  "books": "SAP S/4 HANA GBIKE 中英文手冊\nIntroduction to SAP S/4HANA Using_Global_Bike 4.3 (202507)\nSAP 自編 GBIKE 教材",
+  "teaching_method": "講授\n研討\n實習/實驗\n個別指導",
+  "grading_policy": "隨堂練習測試30％\n作業20％\n出席10％\n期末考40％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。學院:限管理學院。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。學院:限管理學院。"
+    }
+  ]
+}

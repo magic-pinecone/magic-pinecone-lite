@@ -1,0 +1,18 @@
+{
+  "serial_no": "34037",
+  "objectives": "系統性地針對使用於生物醫學之材料進行介紹，內容包含生醫材料之特性、製造、應用與可能遭受的問題，以期學生能夠獨立發掘問題並設計實驗進行相關的研究。",
+  "content": "“1. Materials for Biomedical Applications\n2. Chemical Structure of Biomaterials\n3. Physical Properties of Biomaterials\n4. Mechanical Properties of Biomaterials\n5. Biomaterial Degradation\n6. Biomaterial Processing\n7. Surface Properties of Biomaterials\n8. Protein Interactions with Biomaterials\n9. Cell Interactions with Biomaterials\n10. Biomaterial Implantation and Acute Inflammation\n11. Wound Healing and the Presence of Biomaterials\n12. Immune Response to Biomaterials\n13. Biomaterials and Thrombosis\n14. Infection, Tumorigenesis and Calcification of Biomaterials“",
+  "books": "“Textbook\nBiomaterials: The Intersection of Biology and Materials Science\nEdited by JS Temenoff and AG Mikos\n1st Ed. Pearson Press. 2008\n\nSupplementary Reading:\nBiomaterials Science-An introduction to Materials in Medicine,\nRatner B.D. Hoffman A.S., Schoen F.J., and Lemons, J.E.\n2nd Ed, Academic Press, 2004\n生醫材料\n劉士榮、高宜娟 著\n第一版 滄海書局 2010“",
+  "teaching_method": "講授",
+  "grading_policy": "30％ Personal Presentation\n70％ Homework",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系碩士班、化學工程與材料工程學系博士班、化學工程與材料工程學系工學博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學工程與材料工程學系。"
+    }
+  ]
+}

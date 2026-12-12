@@ -1,0 +1,22 @@
+{
+  "serial_no": "94007",
+  "objectives": "“在資本市場中，財務報表不僅為股東、債權人、管理者、主管機關及其他利害關係人建立了一個溝通橋樑，亦幫助其作投資、融資、與管理等決策。本課程主要在引導初學者認識財務報表、瞭解財務報表係如何產生、及學習如何閱讀與應用財務報表的資訊。\n\n1.培養企業活動之分析、報導與解釋能力\n2.培養會審準則之理解與應用能力\n3.強化英語閱讀與表達能力，以及職業道德與社會責任之認知能力“",
+  "content": "“The courses Accounting I, II focus on ways in which accounting principles are used in business operations. Students can learn the following Parts.\nPart 1: ACCOUNTING in BUSINESS\nPart 2: ACCOUNTING PROCEDURES\nPart 3: ACCOUNTING for MERCHANDISING OPERATIONS\nPart 4: INVENTORIES and COST of SALES\nPart 5: ACCOUNTING for RECEIVABLES\nPart 6: ACCOUNTING for LONG-TERM ASSETS\nPart 7: CURRENT LIABILITIES\nPart 8: LONG-TERM LIABILITIES\nPart 9: ACCOUNTING for CORPORATIONS\nPart 10: REPORTING the STATEMENT of CASH FLOWS\nPart 11: PARTS FOR FURTHER STUDY (optional)\nCash and Internal Controls\nFinancial Statement Analysis\nInvestments\nAccounting Ethics\nPart 12:Examination\nPart 13:Holidays“",
+  "books": "Jerry. J. Weygandt, and Paul D. Kimmel. Financial Accounting: Financial Accounting IFRS, custom edition, 5/e Wiley. 2023.",
+  "teaching_method": "講授",
+  "grading_policy": "出席 ＆ 作業          30％\n期中＆期末考       70％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊管理學系。年級:限一年級。指定課程:必須先修MT1031。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊管理學系。指定課程:必須先修MT1031。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-資訊管理學系、雙主修-資訊管理學系。指定課程:必須先修MT1031。"
+    }
+  ]
+}

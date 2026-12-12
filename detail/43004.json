@@ -1,0 +1,26 @@
+{
+  "serial_no": "43004",
+  "objectives": "本課程的主要目的為訓練同學具有開發資料庫管理系統的能力。本課程包含理論與專案實作。理論部份將著重在資料庫管理的基本概念，包括資料庫模型、實體關聯圖設計、資料表正規化、SQL 結構化查詢語言、資料庫系統基礎資安概念以及進階的資料庫技術探討等。專案實作將以實現資料庫理論為主，並以模擬實務的案子進行實作。",
+  "content": "1. Course introduction\n2. Database Systems\n3. Data Models\n4. The Relational Database Model\n5. Entity Relational (ER) Modeling & Advanced Data Modeling\n6. Normalization of Database Tables & Relational Algebra\n7. Structured Query Language (SQL) & Advanced SQL\n8. Midterm exam\n9. Database Design\n10. Database Systems\n11. Big data & cloud\n12. Stored Procedures\n13. Stored Procedures and Security\n14. Database Implementation I\n15. Database Implementation II\n16. Final exam",
+  "books": "自編教材",
+  "teaching_method": "講授\n研討\n實習/實驗",
+  "grading_policy": "50% Quiz & 50% Assignment",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊管理學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊管理學系。年級:限一年級、三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-資訊管理學系、雙主修-資訊管理學系、學分學程-地球科學資訊、學分學程-商業智慧與分析、領域專長-物聯網應用。"
+    },
+    {
+      "priority": 4,
+      "rule": "身份:限申請校學士。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "serial_no": "46006",
+  "objectives": null,
+  "content": "Seminar",
+  "books": "Seminar",
+  "teaching_method": "研討",
+  "grading_policy": "Attendance 100%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限工業管理研究所博士班。年級:限一年級。"
+    }
+  ]
+}

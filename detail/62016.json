@@ -1,0 +1,14 @@
+{
+  "serial_no": "62016",
+  "objectives": "培養野外地質調查基礎技能與報告寫作能力",
+  "content": "1. 序論、地質調查規劃與野外工具\n\n2. 地質構造測量及儀器使用\n\n3. 地表地質調查\n\n4. 地下地質調查\n\n5. 地形圖\n\n6. 地質圖\n\n7. 野外調查報告撰寫",
+  "books": "教師自備教材",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "野外作業與報告 100%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "指定課程:必須同修(含先修)GP3014。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "serial_no": "41013",
+  "objectives": "本課程提供基礎與廣泛的介紹人力資源管理，以對組織中的員工有所了解。",
+  "content": "課程目標：The primary goal of this course is to provide students a basic knowledge of human resource management\n\n進度/週次 日期 課        程        內        容\n1 2/26 Course Introduction/ Course Requirements/ Introductory Overview\n2 3/5 The Strategic Role of Human Resource Management\n3 3/12 Strategic Human Resource Management and the HR Scorecard\n4 3/19 Job Analysis\n5 3/26 Class Exercises\n6 4/2 Personnel Planning and Recruiting\n7 4/9 Employee Testing and Selection/Interviewing Candidates\n8 4/16 Training and Developing Employees\n9 4/23 Mid-term\n10 4/30 Class Exercises\n11 5/7 Performance Management and Appraisal\n12 5/14 Establishing Strategic Pay Plans /Managing Careers\n13 5/21 Pay for Performance and Financial Incentives\n14 5/28 Class Exercises\n15 6/4 Benefits and Services\n16 6/11 Labor Relations and Collective Bargaining/Employee Safety and Health\n17 6/18 Break\n18 6/25 Final-Term Exam",
+  "books": "書名：Human Resource Management\n作者：Gary Dessler\n書商：Prentice Hall",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "1. Attendance and Participation 30％\n2. Exam 40％\n3. Class Assignment/Exercises 30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系。年級:限二年級。班別:限B。身份:限非交換生。指定課程:必須先修BA2015。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限企業管理學系。年級:限三年級、四年級。班別:限B。指定課程:必須先修BA2015。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-企業管理學系、雙主修-企業管理學系、學分學程-企業管理、學分學程-電子商務(EC)、學分學程-創意與創業。"
+    }
+  ]
+}

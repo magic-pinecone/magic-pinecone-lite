@@ -1,0 +1,18 @@
+{
+  "serial_no": "51051",
+  "objectives": "本課程旨在系統性介紹主流半導體記憶體的基本原理、架構演進與微縮挑戰。內容涵蓋從快閃記憶體，新興記憶體如RRAM、PCM與FeFET/FeRAM與神經網路的連結，讓同學能理解不同記憶體技術的運作模式、電路設計方法以及在可靠度、變異性與製程微縮下所面臨的問題。同時，本課程將協助同學由基礎電路學、元件製程到系統的完整觀念。透過案例探討與技術比較，學生不僅能掌握各類記憶體的特性與應用場域，亦能理解其在高效能運算、人工智慧與資料密集型服務中的關鍵角色。課程也將強調新興技術在企業研發與產業升級中的重要性，使同學能將學術知識與實務需求相互連結。最終目標是培養學生具備跨領域思維與創新解決問題的能力，能面對未來半導體產業快速變動的挑戰，並為人工智慧應用及企業需求提供前瞻性的專業基礎。",
+  "content": "1. 半導體記憶體與邏輯元件物理回顧\n\n2. 快閃記憶體 (FLASH)\n-Flash 元件物理與機制\n-NAND 與 NOR 架構與機制\n-可靠度物理與微縮問題\n\n3. 新興記憶體\n-3D XPoint 概念\n-電阻式記憶體 (RRAM)\n-相變化記憶體 (PCM)\n-鐵電電晶體/鐵電記憶體 (FeFET/FeRAM)\n-權重與神經網路 概念 (weight update/neuro network)",
+  "books": "Semiconductor Memory Devices and Circuits, Shimeng Yu\nISBN 9780367687151\n214 Pages 185 B/W Illustrations\nPublished April 14, 2025 by CRC Press",
+  "teaching_method": "講授",
+  "grading_policy": "100",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學院:限資訊電機學院。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限學分學程-半導體。"
+    }
+  ]
+}

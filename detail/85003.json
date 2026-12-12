@@ -1,0 +1,22 @@
+{
+  "serial_no": "85003",
+  "objectives": "本課程將深入介紹如何使用 Python 語言實現物件導向程式設計(OOP)。透過從零開始教學python語法，到認識類別(class)、物件(object)、繼承(inheritance)、封裝(encapsulation)以及多型(polymorphism)等核心概念，學習如何構建具模組性、可維護且具擴展性的程式架構。課程將以實際案例與練習，幫助學員掌握如何在開發中應用 OOP 技術，強化解決問題的邏輯與效率。如果預備修習生醫系「BM1011--人工智慧程式入門」課程的同學，強烈建議先修過本門課程。",
+  "content": "1.\t物件導向基礎簡介與類別流程\n2.\t基礎python：資料結構與序列化\n3.\t基礎python：流程控制\n4.\t基礎python：函式與模組\n5.\tI/O與物件導向：繼承與基底類別\n6.\t例外與自訂\n7.\t設計模式與程式測試",
+  "books": "自編講義",
+  "teaching_method": "講授",
+  "grading_policy": "課程參與 30%\n期中考 30%\n期末考 40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限雙主修-生醫科學與工程學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-生醫科學與工程學系。"
+    }
+  ]
+}

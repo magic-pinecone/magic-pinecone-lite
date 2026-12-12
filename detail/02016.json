@@ -1,0 +1,9 @@
+{
+  "serial_no": "02016",
+  "objectives": "本課程的主要目標為介紹分散式雲端地理資訊系統之設計與建造時所需瞭解的知識與方法。內容將包含雲端地理資訊系統之系統架構、資料庫概念、空間資料存取方法、地理空間網路、地理資訊混搭、行動式地理資訊系統、及雲端地理資訊系統應用。學生將透過實作學習如何使用程式語言建造雲端地理資訊系統。",
+  "content": "1. 雲端地理資訊系統之簡介\n2. 雲端地理資訊系統架構\n3. 資料庫概念\n4. 空間資料存取方法\n5. 地理空間網路\n6. 地理資訊混搭\n7. 行動式地理資訊系統\n8. 雲端地理資訊系統應用",
+  "books": "授課教師準備之上課講義。\n參考書：\n1. Fu, P. and Sun, J., 2010. Web GIS: Principles and Applications. 1st edition, ESRI Press: Redlands, USA. ISBN 978-1-58948-245-6.\n2. Worboys, M. and Duckham, M., 2004. GIS: A Computing Perspective. 2nd edition, CRC Press: Boca Raton, USA. ISBN 0-415-28375-2.\n3. Rigaux, P., Scholl, M., and Voisard, A., 2002. Spatial Databases: With Application to GIS. 1st edition, Morgan Kaufmann Publishers: San Francisco, USA. ISBN 978-1-55860-588-6.",
+  "teaching_method": "講授\n\n其他",
+  "grading_policy": "實作成績（40％）\n學期專案（30％）\n期末測驗（20％）\n課堂參與（10％）",
+  "distribution_conditions": []
+}

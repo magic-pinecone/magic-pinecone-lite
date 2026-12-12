@@ -1,0 +1,22 @@
+{
+  "serial_no": "48009",
+  "objectives": "This course is a required course for minor and program students in the department of finance. This course tries to introduce students to the basic concepts of investments, including elements of investments, portfolio theory, security analysis, and active investment management. The goal of this class is to provide you with a structure for thinking about investment theory and show you how to address investment problems in a systematical manner.",
+  "content": "Tentative course content:\nCh 2 Asset Classes and Financial Instruments\nCh 3 How Securities Are Traded\nCh 4 Mutual Funds and Other Investment Companies\nCh 5 Risk, Return, and the Historical Record\nCh 6 Capital Allocation to Risky Assets\nCh 7 Efficient Diversification\nCh10 Arbitrage Pricing Theory and Multifactor Models of Risk and Return\nCh11 The Efficient Market Hypothesis\nCh12 Behavioral Finance, Technical Analysis, and Artificial Intelligence\nCh14 Bond Prices and Yields\nCh16 Managing Bond Portfolios\nCh20 Options Markets: Introduction\nCh23 Futures, Swaps, and Risk Management\nCh24 Portfolio Performance Evaluation",
+  "books": "Bodie, Z., Kane, A., Marcus, A., and N. Racculia. 2026, Investments. 14 editions. McGraw Hill.",
+  "teaching_method": "講授",
+  "grading_policy": "期中考（30％）\n期末考（30％）\n課堂討論與參與（10％）\n小考（30％）",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限輔系-財務金融學系、雙主修-財務金融學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限經濟學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限學分學程-財務金融、學分學程-金融科技。"
+    }
+  ]
+}

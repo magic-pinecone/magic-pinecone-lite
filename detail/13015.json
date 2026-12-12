@@ -1,0 +1,18 @@
+{
+  "serial_no": "13015",
+  "objectives": "在大一法文課程所奠定的基礎上，持續累積字彙，建立法文進階閱讀的基礎，進而培養文本的解析能力，使學生能夠在法文辭典的輔助下理解較為艱深的字句和文法，剖析文本的組織結構，解讀具備一定難度的文章和作品。",
+  "content": "選文主要取自十九、二十世紀的法語文學文本，以一個專題為中心，選不同作家的同主題文本，以進行主旨、書寫、觀點等各方面的文本分析和比較。\n\n選文來源列舉：Charles Baudelaire, Emile Zola, Gustave Flaubert, Henri Michaux, Raymond Queneau, Nathalie Sarraute, Roland Barthes, Marguerite Duras, Georges Perec, Jacques Roubaud, Claude Simon, Michel Butor, Patrick Modiano, André Breton, Annie Ernaux, Edgar Allan Poe, Sei Shônagon, Franz Kafka, Walter Benjamin…",
+  "books": "à préciser en cours",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "平時表現（出席、參與、創意書寫) 50％\n期中評量 25％\n期末評量 25％\n*重修規定：請假累計5堂課,或曠課累計3堂課。",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限法國語文學系。年級:限二年級。學號:限單號。指定課程:必須先修FR1023、先修FR1024。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限領域專長-法語文學。"
+    }
+  ]
+}

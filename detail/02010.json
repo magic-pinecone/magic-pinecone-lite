@@ -1,0 +1,14 @@
+{
+  "serial_no": "02010",
+  "objectives": "專題討論",
+  "content": "口頭報告\n邀請演講",
+  "books": "國外文獻閱讀",
+  "teaching_method": "研討",
+  "grading_policy": "口頭報告 (60%)\n參與 (20%)\n書面報告 (20%)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限遙測科技碩士學位學程。年級:限一年級。"
+    }
+  ]
+}

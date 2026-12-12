@@ -1,0 +1,14 @@
+{
+  "serial_no": "52041",
+  "objectives": "開發 LLMs/SLMs、RAG、代理、它們的架構、應用和評估",
+  "content": "Term Project：每位同學實作一個符合Reading Hub範圍內的Term Project，包含\n1.\t每位同學從老師推薦的Reading Hub中自行選擇一個Topic做為Term Project題目\n2.\t展現 “與Term Project相關的先備知識” (依照 Reading Hub，製作30頁投影片口頭報告，格式不拘，可以用AI生成)\n3.\t撰寫 “構想書與Proof of Concept (PoC)” (請 TA 提供範本)\n4.\t驗證 “Final Project Demo” (需從 Functionality and Performance 兩個面向，說明 System Architectures, Applications and Evaluations, 需要有比較的 Benchmark)\n\n上課方式：\n1.\t上課前一天，每位報告人透過CooK.ai上傳報告資料 (任何形態方式都OK)\n2.\t上課後一天，所有同學透過CooK.ai 撰寫 “課後反思” (follow 附件一’s format)\n3.\t上課使用CooK.ai 同學請自帶NB",
+  "books": "彙集了最新的學術論文、技術文章和業界見解，旨在涵蓋 AI 應用與其社會責任的關鍵領域。\n\nAI 永續性 (Green AI)\nAI 職業影響與技能\n知識圖譜 (Knowledge Graphs)\n多模態 RAG 與 OCR\nLLM 路由與評估\nAI 工具與工作流程\nRAG 架構優化與幻覺\nGreen AI 與 LLM 碳足跡\n多模態 RAG 與 OCR",
+  "teaching_method": "講授\n研討\n實習/實驗\n個別指導\n其他",
+  "grading_policy": "課後反思 (20%)、\n期中期末考試 (20%, 從 Reading Hub 中出題)、\nTerm Project (60%)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系碩士班、資訊工程學系軟體工程碩士班、資訊工程學系AI碩士班、資訊工程學系博士班。"
+    }
+  ]
+}

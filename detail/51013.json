@@ -1,0 +1,26 @@
+{
+  "serial_no": "51013",
+  "objectives": "增進學員對連續、離散時間訊號的瞭解，明白類比、數位系統間的差異，運用AI完成類比與數位系統設計，並且達成訊號分析",
+  "content": "1. 緒論\n2.線性時不變系統的時域表示\n3.訊號與線性時不變系統的傅立葉表示\n4.傅立葉表示在混合訊號類型中的應用\n5.在通訊系統中的應用\n6.利用連續時間複數指數表示訊號：拉普拉斯轉換\n7.利用離散時間複數指數表示訊號：z轉換\n8.期中考\n9.在線性回授系統中的應用\n10.頻譜分析\n11.影像系統導論\n12.濾波器設計導論\n13.數位訊號處理實作實驗\n14.使用AI進行類比/數位濾波器設計\n15.練習使用AI進行訊號分析、頻譜分析\n16. 期末考",
+  "books": "\"教科書：\nSimon Haykin, and Barry Van Veen: “Signals and Systems” (Second Edition), Wiley, 2003.\n參考書：\nAlan V. Oppenheim, Ronald W. Schafer, and John R. Buck: \"\"Discrete-Time Signal Processing\"\" (Second Edition), Prentice Hall, 1999.\"",
+  "teaching_method": "講授",
+  "grading_policy": "期中考佔35%，期末考佔35%，報告佔20%，平常成績佔10%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限電機工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限資訊電機學院學士班、輔系-電機工程學系、雙主修-電機工程學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限領域專長-智慧電子。"
+    }
+  ]
+}

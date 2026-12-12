@@ -1,0 +1,18 @@
+{
+  "serial_no": "33053",
+  "objectives": "分析在機器設計上是相當重要的一個環節，僅透過靜力分析往往無法解決許多動力機械實際反映的問題，如：疲勞、動平衡、振動噪音…等。故本課程旨在教授如何應用數值輔助運算工具、CAD/CAE工具進行動力機器之結構設計、動力模擬及分析，使同學可以延伸過去的機械製圖、動力學及機構學基礎進行機械系統之動態負載模擬、分析及改善。在這門課程中，將可以使同學習得：多體動力學之基礎知識、Mathematica和Matlab數值輔助運算工具及CAD/CAE模型建立及解析技巧。",
+  "content": "第一部份：ADAMS操作及工程實例演練\n第二部份：多體動力學理論基礎",
+  "books": "1. ADAMS Tutorial Kit for Mechanical Engineering Courses, 3rd Ed., MSC Software.\n2. J.B. McConville, J.F. McGrath, Introduction to ADAMS Theory, Mechanical Dynamics, Inc., Michigan (1998)\n3. T. McDevitt, Treatment of frictional contact problems in MSC.ADAMS, In: Proceedings of 2002 North American MSC.ADAMS Users Conference. Scottsdale, AZ (2002).",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "期中第一次上機測驗 20％ (第6週)\n期中第二次上機測驗 20％ (第12週)\n期末分組實作專題報告 30％ (第13~16週)\n平時作業 20％\n出席及平時表現 10％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限學士班。年級:限四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限碩士班、博士班。"
+    }
+  ]
+}

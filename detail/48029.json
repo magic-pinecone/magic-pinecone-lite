@@ -1,0 +1,18 @@
+{
+  "serial_no": "48029",
+  "objectives": "這是一門關於股權衍生性商品定價的課程，共兩學期。第一學期目標在建立衍生性商品的定價理論基礎，第二學期在於數值計算。經過一年的訓練，同學應有能力可以評價市面上任何股權相關的衍生性商品的價格。",
+  "content": "“基礎財務數學 (Brownian Motion, Ito Lemma, Girsanov Theorem, etc.)\n\nBinomial Tree Model (CRR Model)\n\n平賭過程定價 (Martingale Pricing Theory)\n\nValuation of Plain Vanilla Options (Black and Scholes formula)\n\nValuation of Options on a Dividend-paying Stock (or Stock Index)\n\nValuation of Currency Options\n\nValuation of Binary Options (or Digital Options)\n\nValuation of Barrier Options\n\nValuation of Reset Options\n\nValuation of Asian Options.\n\nValuation of Rainbow Options\n\nOther related topic in derivatives pricing“",
+  "books": "陳松男、金融工程學（三版）、新陸出版社。",
+  "teaching_method": "講授",
+  "grading_policy": "期中考 (30％)、期末考 (30％)、作業 (20％)、報告 (20％)\n附註：老師保留調整配分權利",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限財務金融學系碩士班。年級:限一年級。指定課程:必須先修FM6016。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限數學系碩士班、財務金融學系碩士班、學分學程-財務工程。"
+    }
+  ]
+}

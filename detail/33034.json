@@ -1,0 +1,22 @@
+{
+  "serial_no": "33034",
+  "objectives": "由歷史開始，闡述西元前羅馬水渠到牛頓第二定律，到太空梭到大氣、海洋、生物等流體力學的物理現象，建立學生對於力場描述與分析流場的基本能力，佐以數學和三大守恆定律（質量、動量、能量），並以實驗影片加強印象，使學生具備探討與流體力學相關之物理世界，並能將所學的知識運用於其他與流體力學相關的工程、環境和生物等領域上。",
+  "content": "1. Basic Properties of Fluid:\nDimensions, dimensional, homogeneity, and units, measures of fluid mass and weight, ideal gas law, viscosity, compressibility of fluids, surface tension.\n2. Fluid at Rest Pressure and Its Effects\nPressure at a point, Basic equation for Pressure Field, pressure variation in a fluid at rest, standard atmosphere, manometry, hydrostatic force on a plane surface, pressure prism, hydrostatic force on a curved surface, buoyancy, flotation, and stability.\n3. Fluid in Motion-The Bernoulli Equation:\nF = ma along a streamline, F = ma normal to a streamline, physical interpretation, static, stagnation (total), and dynamic pressure, examples of use of the bernoulli equation, the energy line and the hydraulic grade line, restrictions on the use of bernoulli equation.\n4. Kinematics of Fluid Motion:\nThe velocity field (Eulerian and Lagrangian flow descriptions), the acceleration field, control volume and system representation, the Reynolds transport theorem.\n5. Flow Analysis Using Control Volumes:\nConservation of mass－the continuity equation, Newton’s second law－the linear momentum and moment-of-momentum equations, first law of thermodynamics－the energy equation.\n6. Flow Analysis Using Differential Methods\nFluid element kinematics, conservation of mass, conservation of linear momentum, inviscid flow, potential flows, viscous flows.\n7. Similitude, Dimensional Analysis, and Modeling:\nBuckingham Pi theorem, determination of Pi term, some additional comments about dimensional analysis.\n(Optional if time permits) 8. Internal Flows:\nGeneral characteristics of pipe flow, dimensional analysis of pipe flow.",
+  "books": "Text\n-- Munson’s Fluid Mechanics (Global Ed.) by Philip, Andrew, and John\nOther references\n-- Introduction to Fluid Mechanics (6th Ed.)\tby Fox & McDonald\n-- Applied Fluid Mechanics (4th Ed.)\tby Mott\n-- An Album of Fluid Motion\tby Van Dyke",
+  "teaching_method": "講授\n\n其他",
+  "grading_policy": "Assignments\n-- rationale for problems\n-- almost weekly\n-- due following week\n-- returned and discussed week after\n-- ~ 25 % of grade\n-- try before asking\nMidterm Exam I: CH1~CH3\n-- ~ 20 % of grade\n-- details to be announced\nMidterm Exam II: CH3~CH6\n-- ~ 20 % of grade\n-- details to be announced\nFinal Exam: CH1~CH8 (focusing on CH6~CH8)\n-- ~ 35 % of grade\n-- details to be announced\nImpression of your ATTITUDE\n-- ~ 10 % of grade (Bonus) 全勤\nLectures\n-- physical/chemical interpretations\n-- mathematical derivations\n-- ask & respond questions",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系。年級:限二年級。班別:限C。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限機械工程學系。年級:限三年級、四年級。班別:限C。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限機械工程學系。"
+    }
+  ]
+}

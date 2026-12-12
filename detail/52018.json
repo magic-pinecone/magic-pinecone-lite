@@ -1,0 +1,18 @@
+{
+  "serial_no": "52018",
+  "objectives": "培養學生網路與資料庫之程式設計能力",
+  "content": "Basics of Python (lists, tuple, set, dictionary, read ＆ write files, Object-oriented programming)\nDatabase SQLite\nGUI with wxPython\nDatabase MySQL\nDatabase Mongo DB\nWeb development with Python and Flask\nWeb scraping with Python\nPython and machine learning (decision tree)\nPython and machine learning (clustering)\nPython and machine learning (Yolo)\nPython and machine learning (GPT)",
+  "books": "自編教材",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "Group hands-on assignment 45％\nMini-project 1: 25％\nMini-project 2: 25％\nParticipation: 5％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊電機學院。年級:限三年級、四年級。"
+    }
+  ]
+}

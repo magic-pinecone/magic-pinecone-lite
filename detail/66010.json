@@ -1,0 +1,9 @@
+{
+  "serial_no": "66010",
+  "objectives": "協助學生熟悉Matlab，使其可以Matlab作為主要工具進行資料解碼、數據視覺化。進一步逐一介紹地球科學領域資料分析所必須具備的統計學、迴歸分析、機率與風險分析、傅立葉頻譜分析、小波轉換及初步數位影像處理等原理，並以課堂實作方式，透過實際觀測或預測數據之處理，讓學生活用Matlab各項指令與相關工具箱。",
+  "content": "1. 資料分析與Matlab介紹\n2. 颱風各項參數視覺化-利用 netCDF 與 m_map工具箱\n3. 基礎統計學\n4. 線性迴歸分析\n5. 機率論與風險分析\n6. 傅立葉分析與頻譜分析\n7. 小波轉換分析\n8. 基礎數位影像處理",
+  "books": "Data Analysis Methods in Physical Oceanography 2nd ed. By W.J. Emery and Richard E. Thomson",
+  "teaching_method": "講授\n\n個別指導",
+  "grading_policy": "上課實作表現(70％)，期末考試(30％)",
+  "distribution_conditions": []
+}

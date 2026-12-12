@@ -1,0 +1,22 @@
+{
+  "serial_no": "09063",
+  "objectives": "1. Python程式設計\n2. Python第三方函式庫",
+  "content": "【請留意】上課地點可能調整為教研大樓三樓，請留意課程公告或email通知，請自備筆記型電腦",
+  "books": "1. 精通 Python：運用簡單的套件進行現代運算(第二版) (ISBN: 9789865024864)",
+  "teaching_method": "講授",
+  "grading_policy": "1. 期中考：30％\n\n2. 期末個人專題：40％\n\n3. AI口試：20％\n\n4. 蘇格拉底對話作業(6次)：10％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限學士班。系所:限學分學程-人工智慧跨域應用(文)。"
+    },
+    {
+      "priority": 1,
+      "rule": "系所:限微學程-智慧永續生活、微學程-智慧數據分析與應用。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。"
+    }
+  ]
+}

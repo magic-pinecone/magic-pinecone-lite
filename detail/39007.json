@@ -1,0 +1,18 @@
+{
+  "serial_no": "39007",
+  "objectives": "本課程目標為介紹電子材料與元件之基本特性，此外並將嘗試介紹不同電子材料與元件於產業界之應用，除了引導同學對電子材料與元件有初步的概念外、亦讓同學對其在產業界的應用有所瞭解。",
+  "content": "1. 半導體元件物理簡介\n\n2. 薄膜電阻概念與量測\n\n3. 載子與摻雜濃度介紹\n\n4. 接觸電阻\n\n5. 蕭特基能障\n\n6. 電子元件簡介",
+  "books": "“Principles of Electronic Materials and Devices, S. O. Kasap (McGraw-Hill)\nSemiconductor Material and Device Characterization, D. Schroder (Wiley)“",
+  "teaching_method": "講授",
+  "grading_policy": "“出席/課堂表現: 10％\n期中考1: 30％\n期中考2: 30％\n期末報告: 30％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限材料科學與工程研究所碩士班、材料科學與工程研究所博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限非材料科學與工程研究所碩士班。"
+    }
+  ]
+}

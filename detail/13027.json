@@ -1,0 +1,22 @@
+{
+  "serial_no": "13027",
+  "objectives": "⚠️請務必在第一堂課出席，以便師生共同確立教學目標與課堂守則。若任何因素導致無法出席，請務必在課前寫信聯絡老師「請假1次」並說明理由。\n\nCe cours s‘attache a developper les capacites d‘expression ecrite des etudiants a travers la formulation de textes structures de niveaux simple et intermediaire et le renforcement de la maitrise des aspects lexicaux, syntaxiques, analytiques et formels.",
+  "content": "-Les etudiants doivent assimiler des methodes redactionnelles essentielles a la composition de divers types de textes structures (textes narratifs, descriptifs, explicatifs, argumentatifs, etc.) -Une attention particuliere est apportee aux points de grammaire qui n’ont pas encore ete entierement assimiles a ce stade des etudes. Ce cours vise par ailleurs a etendre le vocabulaire des etudiants. -Les etudiants sont en outre inities a la redaction de textes argumentes a travers des exercices les preparant au cours de 4eme annee.",
+  "books": "Pas de manuel pour ce cours",
+  "teaching_method": "講授\n\n實習/實驗\n個別指導",
+  "grading_policy": "期中期末評量50％。出缺席與遲到狀況、課堂表現、學習態度… 50％。缺席達5次扣考，同學可在第一堂課詢問相關執行細節。",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限法國語文學系。年級:限三年級。學號:限單號。指定課程:必須先修FR2031、先修FR2032。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限法國語文學系。年級:限四年級。指定課程:必須先修FR2031、先修FR2032。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限雙主修-法國語文學系。指定課程:必須先修FR2031、先修FR2032。"
+    }
+  ]
+}

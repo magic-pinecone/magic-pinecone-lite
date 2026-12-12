@@ -1,0 +1,34 @@
+{
+  "serial_no": "23008",
+  "objectives": "此課程的主要目標是使學生獲得有機化學領域之基本概念與知識。",
+  "content": "此課程的主要目的是使學生獲得有機物質之結構、性質、反應、反應機構、合成方法及其應用等知識的基本概念，幫助學生系統性、有效率的學習，並培養其對有機化學的興趣和協助學生了解有機化學及生物化學、藥學、環工、高分子化學、有機材料等領域之相關性，進而拓展到將來學術及工業上的研究與應用。",
+  "books": "“教科書:\nOrganic Chemistry,\nJohn E. McMurry (Author)\nPublisher: Brooks Cole; 9 edition (January 1, 2016)\n\n參考書:\nSolomons, T. W. G. and Fryhle G. B. ““Organic Chemistry““; John Wiley ＆ Sons\nCarey, F. A., ““Organic Chemistry““; McGraw-Hill.\nEge, S. N.,  ““Organic Chemistry““; Heath,.\nFessenden, R. J. and Fessenden, J. S.,  ““Organic Chemistry““; McGraw.\nMorrison, R. T. and Boyd, R. K.,  ““Organic Chemistry““; P-H.\nSchmid, R. ““Organic Chemistry““; Mosby.“",
+  "teaching_method": "講授",
+  "grading_policy": "1.學習態度\n2.考試",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學學系。年級:限三年級、四年級、延修生。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限輔系-化學學系、雙主修-化學學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限理學院學士班。年級:限非一年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限領域專長-尖端材料化學。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限學分學程-生科職涯、學分學程-前瞻半導體。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "serial_no": "85015",
+  "objectives": "講授資料結構與演算法的基本原理與程式設計策略 (密碼卡請email 授課教師詢問，adamhuan@gmail.com)",
+  "content": "第01週　演算法的課程介紹；第02週　資料結構：array, list, stack, queue, tree, heap；第03週　程式設計：algorithmic thinking, computational complexity；第04週　演算法：sorting, insertion sort, merge sort；第05週　資料結構：heap；第06週　資料結構：binary search tree；第07週　資料結構：AVL tree, decision tree (lower bound)；第08週　期中考；第09週　演算法：clustering, k-means；第10週　演算法：NP-completeness；第11週　資料結構：dictionary, hashing table；第12週　演算法：greedy algorithms；第13週　演算法：divide and conquer；第14週　演算法：approximation algorithms；第15週　演算法專題：selected machine learning examples；第16週　期末考",
+  "books": "“(教科書) Algorithms by Jeff Erickson(參考書) Introduction to Algorithms by Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, and Clifford Stein“",
+  "teaching_method": "講授",
+  "grading_policy": "作業，程式實作(30％)，期中考(30％)，期末考(30％)，其他：出席率(10％,包括依據考試分數調整最後總分)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生醫科學與工程學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限理學院學士班、輔系-生醫科學與工程學系、雙主修-生醫科學與工程學系。"
+    }
+  ]
+}
