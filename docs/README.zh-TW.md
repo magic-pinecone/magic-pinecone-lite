@@ -17,7 +17,7 @@ Magic Pinecone Lite（神奇松果 Lite）是目前的試行版本，聚焦於�
 - **課表預覽**：加入或移除課程，並在本機預覽課表結果。
 - **分享連結**：將已選課程編碼為精簡的分享碼，讓其他使用者可以開啟。
 - **靜態資料同步**：擷取課程、課程詳細資訊、獎助學金與工讀資訊，並輸出為 JSON 檔案。
-- **GitHub Pages 部署**：從 release tag 建置並部署 Flutter Web 應用程式。
+- **GitHub Pages 部署**：從 release tag 建置並部署 Lite 的 KMP 網頁版（來自 mpc-compose）。
 
 ## 資料分支
 
@@ -70,16 +70,16 @@ uv run python scripts/fetch_data.py
 
 ## 部署
 
-Flutter Web 應用程式會經由 `.github/workflows/pages.yml` 部署到 GitHub Pages。
+<https://magic-pinecone.github.io/magic-pinecone-lite/> 上的網頁現在是 Lite 的 Kotlin Multiplatform 版本，
+來自 [mpc-compose](https://github.com/magic-pinecone/mpc-compose) 的 `:webApp` 模組。`app/` 中的 Flutter 應用程式已不再部署。
 
-符合 `v*.*.*` 的 release tag 會觸發：
+`.github/workflows/pages.yml` 會 checkout mpc-compose（預設為 `refactor/lite`），接著執行：
 
 ```bash
-flutter pub get
-flutter analyze
-flutter test
-flutter build web --release --base-href /magic-pinecone-lite/
+./gradlew :core:jsTest :webApp:jsBrowserDistribution
 ```
+
+並將 `webApp/build/dist/js/productionExecutable` 發布到 GitHub Pages。`github-pages` environment 只接受從 release tag 部署，因此請推送 `v*.*.*` tag 來部署。
 
 資料同步 workflow 會定期執行，也可以從 GitHub Actions 手動觸發。
 
