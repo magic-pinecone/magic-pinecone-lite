@@ -1,0 +1,22 @@
+{
+  "serial_no": "52019",
+  "objectives": "電腦視覺結合了影像與視訊處理以及圖形識別等相關技術。因此本課程之主要內容在於教導學生電腦視覺之相關技術及應用，其應用部分將特別強調智慧型監控的部份。透過本課程可使學生進一步瞭解各種影像處理及圖形識別的技術與應用。",
+  "content": "“ 簡介\n 影像:\n1. 相機模型，成像與表示\n2. 二元影像分析\n3. 影像增強與濾波\n4. 影像邊緣\n5. 色彩\n6. 紋理\n 圖形辨識:\n1. 分類器設計原理\n2. 模型選擇\n3. 特徵選擇\n 視覺:\n1. 影像分割\n2. 移動分析\n 應用:智慧型監控“",
+  "books": "“R. C. Gonzalez, R. E. Woods, Digital Image Processing, Prentice-Hall\nShapiro and Stockman, Computer Vision, Prentice-Hall“",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "“Class participation and quiz 5％\nLab 45％\nMidterm 25％\nFinal 25％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊電機學院。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限學分學程-人工智慧技術應用。"
+    }
+  ]
+}

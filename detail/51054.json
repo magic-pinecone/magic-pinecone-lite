@@ -1,0 +1,18 @@
+{
+  "serial_no": "51054",
+  "objectives": "讓同學理解奈米元件之量子效應",
+  "content": "\"課程概述：討論奈米結構,在此基礎上講授單電子電晶體,單光子放射器及自旋電子學\n課程目標：讓同學理解奈米元件之量子效應\nQuantum mechanics\n-Time-independent perturbation\n-Time-dependent perturbation\n-Fermi golden rule\nField quantization\n-Harmonic oscillator\n-Quantization of radiation osccillators\n-Bunching and antibunching\n-Electron photon interactions\nQuantum comunications\n-Communication\n-Quantum states\n-Cryptography\nTunneling devices\n-Single electron transistor (SETs)\n-SETs under optical pumping\n-Single photon generator\n-Spin polarize tunneling current\nSpintronics\n-Electron spin\n-Spin manipulation mechanis\n-Spin orbital interaction\n-Ferromagnetic/Semiconductor heterstructure\"",
+  "books": "\"教科書 自編講義\n參考書 Solid state  physics, C. kittel and Physics of optoelectronic devices, Shun Lien Chuang and other references\"",
+  "teaching_method": "講授",
+  "grading_policy": "Mid-term examination 50%\nFinal report 50%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學院:限資訊電機學院。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限學分學程-半導體。"
+    }
+  ]
+}

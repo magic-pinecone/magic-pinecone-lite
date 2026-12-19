@@ -1,0 +1,34 @@
+{
+  "serial_no": "23012",
+  "objectives": "下學期之無機化學課程內容分三大部份；(一)主族化學，(二)配位化學、與(三)有機金屬化學。課程目標主要讓學生充份了解其中每一部份之基本觀念、化學鍵結理論、物理與化學性質、及其應用。重點力求突出主要化學性質及其與結構的關係，注重與理論部分相關內容的呼應，培養學生根據化學原理理解並靈活運用元素化學知識的能力。",
+  "content": "無機化學下學期之範將含蓋課本從第八、九、十、十一、十二、十三、十四與十五章。第八章主要討論週v表中之主族元素，第九、十、十一、十二章將討論配位化學，第十三、十四章將討論有機金屬化學，第十五章將討論主族與有機金屬化學之平行性。",
+  "books": "“1. ‘Inorganic Chemistry‘ by Gary L. Miessler ＆ Donald A. Tarr, 4th edition, 2011, Pearson, USA\n2.‘Basic Inorganic Chemistry‘ by F. Albert Cotton ＆ Geoffrey Wilkinson ＆ Paul L. Gaus\n3.‘Concepts and Models of Inorganic Chemistry‘ by Bodie Douglas ＆ Darl McDaniel ＆ John Alexander“",
+  "teaching_method": "講授",
+  "grading_policy": "期中考 (35％)\n期末考 (35％)\n小考及作業(10％)\n筆記 (10％)\n點名 (10％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學學系。年級:限四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限輔系-化學學系、雙主修-化學學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限理學院學士班。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限領域專長-尖端材料化學。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限學分學程-前瞻半導體。"
+    }
+  ]
+}

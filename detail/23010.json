@@ -1,0 +1,30 @@
+{
+  "serial_no": "23010",
+  "objectives": "學習熱力學基本定律及在化學上的應用",
+  "content": "課程內容為平衡熱力學。主要將介紹\n1. 氣體性質\n2. 熱力學第一定律\n3. 熱化學\n4. 熱力學第二及第三定律\n5. Physical Transformations of Pure Substances\n6. Simple Mixture and Phase Diagram\n7. 化學平衡",
+  "books": "Peter Atkins, Julio de Paula & James Keeler, Physical Chemistry, International Edition",
+  "teaching_method": "講授",
+  "grading_policy": "第一次期中考: 50％; 期末考: 50％。",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學學系。年級:限四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限輔系-化學學系、雙主修-化學學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限理學院學士班。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限學分學程-前瞻半導體、學分學程-前瞻PCB設備與製造、學分學程-前瞻PCB材料與製程。"
+    }
+  ]
+}

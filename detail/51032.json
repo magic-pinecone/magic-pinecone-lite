@@ -1,0 +1,9 @@
+{
+  "serial_no": "51032",
+  "objectives": "使大學部學生具有電波系統基礎概念",
+  "content": "\"課程概述：微波系統導論為進入電波領域的入門課程\n課程目標：使大學部學生具有電波系統基礎概念\n\nReview of waves and transmission lines\n-Wave propagation\n-Transmission line equation\n-S-parameters\n-Smith chart\nBuilding blocks\n-Antenna\n-Transmission line\n-Passive components\n-Active components\nReceiver, transmitter and oscillator systems\n-System consideration\n-Noise figure\n-Dynamic range\n-Third-order intercept point\nRadar and sensor systems\n-Radar equation\n-Radar cross section\n-Pulse radar\n-FMCW radar\nWireless communication systems\n-Friis transmission equation\n-Space loss\n-Satellite communication\n-Personal communication\"",
+  "books": "\"教科書 Kai Chang, RF and Microwave Wireless Systems, John Wiley & Sons, Inc.\n參考書 David M. Pozar, Microwave Engineering, John Wiley & Sons, Inc.\"",
+  "teaching_method": "講授",
+  "grading_policy": "Midterm 40%\nFinal 40%\nHomework 20%",
+  "distribution_conditions": []
+}

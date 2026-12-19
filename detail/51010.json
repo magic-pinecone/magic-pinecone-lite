@@ -1,0 +1,9 @@
+{
+  "serial_no": "51010",
+  "objectives": "學習者能夠具有基本的量子物理及統計物理觀念，了解半導體之能帶理論及其基本特性，為學習半導體元件、光電元件、奈米元件奠定基礎。",
+  "content": "課程概述：本課以歷史上著名之各種實驗與發現介紹物質與光均具有波性及粒子性，隨而引出微觀世界量子化的概念。結合所闡述的量子物理及統計物理，吾人可以了解原子、分子及固體之光譜成因以及其物理化學特性。本課程也將介紹基本的半導體物理及其元件工作原理。\n課程目標：學習者能夠具有基本的量子物理及統計物理觀念，了解半導體之能帶理論及其基本特性，為學習半導體元件、光電元件、奈米元件奠定基礎。\nThe quantum theory of light\n-Blackbody radiation\n-Planck’s law\n-Photoelectric effect\n-Compton effect and x-rays\n-Particle-wave complementarity\nThe particle nature of matter\n-The composition of atoms\n-The Bohr atom\n-The Franck-Hertz experiment\nMatter waves\n-De Broglie wavelength\n-The Dvisson-Germer experiment\n-Matter wave packets\n-The Heisenberg uncertainty principle\n-The wave-particle duality\nQuantum mechanics in one dimension\n-The Born interpretation\n-Particle in a box\n-The finite square well\nThe quantum oscillator\n-Expectation values\n-Tunneling phenomena\nQuantum mechanics in three dimensions\n-Particle in a three-dimensional box\n-Space quantization\n-Quantization of angular momentum and energy\n-Atomic Hydrogen\nAtmoic structure\n-Zeeman effect\n-The spinning electron\n-The spin-orbit interaction\n-The exclusion principle\n-The periodic table\n-X-ray spectra and Moseley’s law\nStatistical Physics\n-The Maxwell-Boltzmann distribution\n-Bose-Einstein distribution\n-Fermi-Dirac distribution\n-Molecular structure Bonding mechanisms\n-Molecular rotation and vibration\n-Molecular spectra\nThe solid state\n-Bonding in solids\n-Quantum theory of metals\n-Band theory of solids\n-Semiconductor devices\n-Superconductivity\n-Lasers",
+  "books": "“Modern Physics for Scientists and Engineers, 4th ed. by Stephen Thornton and Andrew Rex“",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "“Homework (10％), Midterms (2x25％), Final (25％), Term paper (15％)“",
+  "distribution_conditions": []
+}

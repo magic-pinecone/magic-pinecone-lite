@@ -1,0 +1,18 @@
+{
+  "serial_no": "25008",
+  "objectives": "學習空間統計的基礎知識及執行空間資料分析。",
+  "content": "課程教材將上傳至線上平台(ee-class)，內容涵蓋以下主題：\n1. 地理統計(Geostatistics)\n2. 格點空間模型(Spatial models on lattices)\n3. 空間點過程(Spatial point processes)\n4. 時空模型(Space-time models)",
+  "books": "1. Cressie, N. (1993). Statistics for Spatial Data, revised edition. Wiley: New York\n2. Schabenberger, O. and Gotway, C. A. (2005). Statistical Methods for Spatial Data Analysis. Chapman ＆ Hall/CRC： Boca Raton\n3. Wikle, C. K., Zammit-Mangion, A., and Cressie, N. (2019). Spatio-Temporal Statistics with R. Chapman ＆ Hall/CRC, Boca Raton, FL (download at https://spacetimewithr.org/)",
+  "teaching_method": "講授\n研討\n\n個別指導",
+  "grading_policy": "1. 課堂作業 (40％)\n2. 期中報告 (20％)\n3. 期末專題 (40％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "指定課程:必須先修ST6021、先修ST6038。且檢定指定課程平均成績達70分以上。"
+    }
+  ]
+}

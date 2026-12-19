@@ -1,0 +1,9 @@
+{
+  "serial_no": "90008",
+  "objectives": "本課程旨在為學生提供生理信號處理及其在智慧醫療中應用的堅實基礎。具體目標包括：\n1.\t理解生理信號及其測量方法\n2.\t信號處理技術\n3.\t醫療領域中的機器學習與人工智慧\n4.\t穿戴式設備與遠程監測系統的整合\n5.\t臨床應用與案例分析\n課程結束後，學生將能夠設計與實現生理數據處理系統，應用機器學習模型於醫療數據中，並理解智慧醫療技術的潛力與限制。",
+  "content": "Unit 1: Introduction to DH\nUnit 2: Neural Communication and Electrophysiological Recording Techniques\nUnit 3: BioNeuronal feedback training and Brain-Computer Interfaces (BCI)\nUnit 4: The cardiac cycle (EKG) and measurement of HRV\nUnit 5: Skeletal muscles and movement disorders EMG studies\nUnit 6: Introduction to Galvanic Skin Response (GSR)\nUnit 7: Respiratory System Assessments and Diagnostic Tools\nUnit 8: precision medicine and telemedicine",
+  "books": "自編教材\n參考書\n1. Digital Health: Mobile and Wearable Devices for Participatory Health Applications\n2.Digital Health: A transformative approach, 1e, Edition",
+  "teaching_method": "講授\n研討\n實習/實驗\n個別指導\n其他",
+  "grading_policy": "實驗作業 (10％)\n期中考試 (20％)\n期末專案 (30％)\n小測驗與課堂參與 (20％)\n研究論文評論與報告 (20％)",
+  "distribution_conditions": []
+}

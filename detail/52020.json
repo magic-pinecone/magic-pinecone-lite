@@ -1,0 +1,14 @@
+{
+  "serial_no": "52020",
+  "objectives": "1. 強調雲端服務的安全觀念與實作\n2. 深入探討雲端服務的合法與合規議題\n3. 雲端服務相關的資安議題議題探討",
+  "content": "This course will cover the following topics:\nCloud Service Security Overview, Cloud Data, Cloud Application Security, Cloud Platform Management and Security Concerns, Data Center and Cloud Operations, and Cloud Regulations and Laws.",
+  "books": "講義",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "Midterm Exam: 35％, Final Exam: 35％, Lab: 15％, and Class Participation: 15％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系。年級:限三年級、四年級。"
+    }
+  ]
+}

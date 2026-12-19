@@ -1,0 +1,30 @@
+{
+  "serial_no": "21023",
+  "objectives": "在本課程中，我們將探討數學定理如何解決現實世界的問題。線性代數是這項訓練的完美科目。例如，對角化在解決常係數常微分方程和尋找馬可夫過程的穩態方面發揮關鍵作用。內積空間為近似值和最佳化提供了基礎。奇異值分解在數位世界中也有重要的應用。\n\n我們還將培養數學寫作和閱讀的軟實力。對數學系學生來說，向工程師有效傳達複雜的數學概念是一項關鍵技能。我們希望學生能夠掌握這一點",
+  "content": "本課程涵蓋以下主題：\n1. 馬可夫鏈\n2. 常係數常微分方程\n3. Jordan 標準形*\n4. 內積空間\n5. Gram–Schmidt 正交化\n6. 正交投影\n7. 最佳逼近*\n8. 譜定理\n9. 奇異值分解\n10. 主成分分析*\n\n*視課程進度決定是否講授。",
+  "books": "Gilbert Strang, Introduction to Linear Algebra, 4th ed.\n*Stephan Ramon Carcia and Roger A. Horn, A Second Course in Linear Algebra\n*Stephen H. Friedberg, Arnold J. Insel, and Lawrence E. Spence, Linear Algebra\n**Stephen W. Goode and Scott A. Annin, Differential Equations and Linear Algebra\n* Books marked with an asterisk are the primary textbook\n** Books marked with double asterisks are my favorite",
+  "teaching_method": "講授\n\n其他",
+  "grading_policy": "期末成績依下列比重計算，最後以等第呈現（例如 A+ = 90、A = 85、A− = 80）。課程中提供的加分機會也會反映在期末等第。\n\n出席（工作坊）：10%\nWeBWorK 線上作業：10%\n小考（四取三）：15%\n口試（10 分鐘）：10%\n期中考：20%\n期末考：35%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系。年級:限一年級。班別:限A。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限理學院學士班。年級:限一年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限數學系。年級:限非一年級。班別:限A。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限理學院學士班。年級:限非一年級。"
+    },
+    {
+      "priority": 5,
+      "rule": "系所:限學分學程-量子技術、學分學程-前瞻半導體。"
+    }
+  ]
+}

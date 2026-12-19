@@ -1,0 +1,22 @@
+{
+  "serial_no": "62014",
+  "objectives": "學習地球物理探勘方法，可以應用於資源探勘，工程地質調查，構造地質調查。",
+  "content": "1.折射震測法 2.反射震測 CDP 原理 3.濾波 4.速度分析 5. 風化層修正 6.殘餘靜態修正 7. NMO 疊加 8. 疊後移位",
+  "books": "Yilmaz: Seismic Data Analysis. SEG publication.2001",
+  "teaching_method": "講授",
+  "grading_policy": "依教師上課公告為主",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限地球科學學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限地球科學學系。年級:限非三年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限地球科學學院學士班。"
+    }
+  ]
+}

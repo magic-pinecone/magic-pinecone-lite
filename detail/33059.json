@@ -1,0 +1,22 @@
+{
+  "serial_no": "33059",
+  "objectives": "人工智慧(AI)是由人工創造的智慧系統，是透過學習演算法模擬人類根據輸入資訊所進行的決策模式的機器。本課程主要介紹傳統機器學習與目前運用廣泛的強化學習。課程將從數學基礎開始，介紹目前各演算法的精神、邏輯、與推導方法，並介紹所需要的數學工具，亦即To know what, why, and how。課程中，每個主題將訓練學生以Python的基本指令自行撰寫程式實現演算法，然後與相關Python等套件(如:sklearn)或Matlab相關指令做比較，最後探討AI的產業應用案例。\n\n本課程主要培養決策、統計、機器學習、程式撰寫、資訊技術等科學的整合能力，及製造系統與技術實作能力，包括：\n1. 歸納人類的思考模式與決策方法然後以數學工具表達的能力\n2. 將實務問題以數學表達並且提出解決對策的能力\n3. 以Python程式語言實現演算法的邏輯以及數學運算的能力\n4. 應用程式語言解決實務問題的能力\n5. 簡報與書面報告的語言與文字論述的邏輯能力",
+  "content": "1. 人工智慧概論\n2. 機器學習(1)： PCA演算法與工程應用實作\n3. 機器學習(2)： LDA演算法與工程應用實作\n4. 機器學習(3)： SVM演算法與工程應用實作\n5. 機器學習(4)： 決策樹與隨機森林演算法與工程應用實作\n6. 機器學習(5)： K-Means演算法與工程應用實作\n7. 機器學習(6)： 整體學習\n8. 強化學習(1)： 強化學習(RL)概論\n9. 強化學習(2)： 強化學習理論基礎-馬可夫決策模型(MDP)\n10. 強化學習(3)： MDP最佳化策略演算法：Value iteration ＆ Q value iteration method\t\n11. 強化學習(4)： Model-based RL與Model-free RL演算法\n12. 深度強化學習： DQN, Actor-critic methods",
+  "books": "自編講義\n\n參考書\n1. Artificial Intelligence –A Modern Approach,  4/e, Stuart Russell and Peter Norvig, ISBN-10 ‏ : ‎ 1292401133, ISBN-13 ‏ : ‎ 978-1292401133\n2. Python Machine Learning, Third Edition, Raschka, Sebastian,Mirjalili, Vahid, 2019.\n3. Reinforcement Learning-An Introduction, Richard S. Sutton, Andrew G. Barto,· MIT Press, 2018.",
+  "teaching_method": "講授",
+  "grading_policy": "課堂宣布",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系碩士班、機械工程學系光機電工程碩士班、能源工程研究所碩士班、機械工程學系博士班、機械工程學系光機電工程博士班、能源工程研究所博士班、機械工程學系工學博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。學院:限工學院。系所:限機械工程學系。年級:限四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限學士班。學院:限工學院。系所:限機械工程學系。年級:限三年級。"
+    }
+  ]
+}

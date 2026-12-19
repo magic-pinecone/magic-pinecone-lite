@@ -1,0 +1,18 @@
+{
+  "serial_no": "24034",
+  "objectives": "1.學習奈米科技的基本概念和應用。\n2.全面探討材料科學與免疫學之間的相互作用。\n3.瞭解奈米藥物對免疫系統的潛在不良影響。",
+  "content": "1.免疫學概述-先天免疫\n\n2.免疫學概述-適應性免疫\n\n3.奈米材料的物理化學性質\n\n4.奈米材料與細胞之間的相互作用-I\n\n5.奈米材料與細胞之間的相互作用-II\n\n6.奈米粒子與免疫系統\n\n7.奈米粒子與先天免疫\n\n8.口頭報告\n\n9.奈米粒子對先天免疫的TLR信號傳導的影響-I\n\n10.奈米顆粒對先天免疫的TLR信號傳導的影響-II\n\n11.奈米粒子對先天免疫細胞的影響\n\n12.奈米粒子與適應性免疫\n\n13.奈米顆粒對T細胞的作用\n\n14.奈米粒子對B細胞的影響\n\n15.奈米粒子對免疫系統的治療方法-I\n\n16.奈米粒子對免疫系統的治療方法-II\n\n17.奈米粒子對免疫系統的治療方法-III\n\n18.口頭報告",
+  "books": "Newest scientific papers in nanotechnology",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "Presentation/Oral Exam (20％)+ Presentation/Oral Exam (20％) +Attendance/participation (60％) =100％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系碩士班、生命科學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    }
+  ]
+}

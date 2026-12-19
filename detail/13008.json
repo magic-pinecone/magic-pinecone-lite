@@ -1,0 +1,18 @@
+{
+  "serial_no": "13008",
+  "objectives": "⚠️請務必在第一堂課出席，以便師生共同確立教學目標與課堂守則。若任何因素導致無法出席，請務必在課前寫信聯絡老師「請假1次」並說明理由。\n\nLes etudiants doivent pouvoir produire des discours simples sur des sujets courants (experience, projet ou opinion personnels ; description ou recit simples). Il n’est pas exige a ce stade de produire des enchainements de phrases parfaitement fluides et entierement corrects aux niveaux grammatical et lexical, mais plutot d’arriver a se faire comprendre en respectant le rythme d’une conversation informelle et l’ordre logique de la pensee courante. Les themes abordes en classe sont pour la plupart en rapport avec la culture des pays francophones.",
+  "content": "Le but de ce court est de permettre aux etudiants de developper leur capacite a produire des discours suivis. Pour cela ils seront exerces a bien maitriser les structures grammaticales de base de la langue francaise, et notamment :- les subordonnees consecutives- les conjonctions de subordination- les questions indirectes- les phrases relatives- les agents de liaisonAu niveau lexical ils devront acquerir les principaux mots cles de la langue francaise, qui leur permettront de se faire comprendre dans la plupart des situations de la vie courante mais aussi d’exprimer d’une maniere generale leurs idees.",
+  "books": "A communiquer dans la classe",
+  "teaching_method": "講授\n\n實習/實驗\n個別指導",
+  "grading_policy": "期中期末評量50％。出缺席與遲到狀況、課堂表現、學習態度… 50％。缺席達5次扣考，同學可在第一堂課詢問相關執行細節。",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限法國語文學系。年級:限二年級。指定課程:必須先修FR1019、先修FR1020。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限領域專長-法語入門。"
+    }
+  ]
+}

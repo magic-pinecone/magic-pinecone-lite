@@ -1,0 +1,14 @@
+{
+  "serial_no": "21032",
+  "objectives": "這門課的目標是向同學介紹基礎的數論內容以及數論這門學科所關心的問題。希望可以藉此引起同學對於數論的興趣。",
+  "content": "這門課的內容包含了：整數同餘的定義及基本性質; 費馬小定理; 歐拉定理以及其在密碼學的應用; 高斯的二次互逆律。",
+  "books": "Elementary number theory, 7th edition, by David M. Burton",
+  "teaching_method": "講授",
+  "grading_policy": "平時成績：40 %\n期中考：30 %\n期末考：30%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系。年級:限二年級、三年級、四年級。"
+    }
+  ]
+}

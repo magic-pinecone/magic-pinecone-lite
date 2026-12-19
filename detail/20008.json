@@ -1,0 +1,14 @@
+{
+  "serial_no": "20008",
+  "objectives": "introduction to biostatistics",
+  "content": "Data presentation\nNumerical summary measures\nRates and standardization\nLife tables\n\nProbability\nTheoretical probability distributions\nSampling distribution of the mean\nConfidence intervals\n\nHypothesis testing\nComparison of two means\nAnalysis of variance\nNonparametric methods\nInference on proportions\nContingency tables\nMultiple 2 X 2 tables\nCorrelation\nSimple linear regression\nMultiple regression\nLogistic regression\nSurvival analysis",
+  "books": "M Pagano & K Gauvreau, Principles of Biostatistics, 2nd Ed. Brook/Cole, Belmont, CA, USA, 2000\n\nT Glover & K Mitchell, An Introduction to Biostatistics, 2nd Ed. Waveland Press Inc. Long Grove, IL, USA, 2008",
+  "teaching_method": "講授",
+  "grading_policy": "midterm 50%\nfinal 50%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系系統生物與生物資訊碩士班、生醫科學與工程學系生物醫學工程碩士班、生醫科學與工程學系系統生物與生物資訊博士班、生醫科學與工程學系生物醫學工程博士班。"
+    }
+  ]
+}

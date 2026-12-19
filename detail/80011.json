@@ -1,0 +1,18 @@
+{
+  "serial_no": "80011",
+  "objectives": "本課程目的在於讓學生瞭解海域地質災害的種類、災害型態、影響規模、發生頻率及減災方向，同時融入環境永續發展議題。使學生對於海域地質災害具備足夠的認知，無論在離岸或近岸工程的規劃、設計、環境評估，或是減災政策方向的擬定，都能夠以更全面的角度進行思考。",
+  "content": "1. 海洋地質基礎。\n2. 海洋地質/地球物理探測方法。\n3. 海底地震、海嘯。\n4. 海底山崩。\n5. 海底火山及熱液系統。\n6. 海岸變遷。\n7. 海域地質災害監測技術。\n8. 風險評估、減災調適策略。",
+  "books": "1. Natural Hazards and Disasters, 6th Edition by Donald Hyndman & David Hyndman (ISBN-13: 9780357851579)\n2. Natural Hazards and the Mitigation of their Impact by Gábor Mezősi (ISBN: 978-3-031-07226-0)\n3. Journal Papers",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "出席與課堂參與：20%\n作業：30%\n期末報告：50%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學院:限永續與綠能科技研究學院。"
+    },
+    {
+      "priority": 2,
+      "rule": "學院:限地球科學學院。"
+    }
+  ]
+}

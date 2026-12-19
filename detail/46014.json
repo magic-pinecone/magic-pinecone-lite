@@ -1,0 +1,14 @@
+{
+  "serial_no": "46014",
+  "objectives": "工業4.0的目標是創建智能工廠，通過物聯網，資通訊技術，雲計算，大數據分析等對製造技術進行升級和改造。該課程介紹了這些技術的基本概念、實際用途、案例研究以及製造系統的規劃與控制。本課程將重點放在討論智能製造中的管理和技術方面，包含三個主要的教學目標：\n1.學習有關管理智能製造系統的最新知識，特別是放在系統的決策和業務方面。通過廣泛的閱讀和課堂講授，學生將了解最佳實踐。\n2.培養學生解決智能製造問題時進行分析和戰略思考的能力，透過準備和介紹該領域中幾個特定主題來完成。\n3.通過閱讀著名期刊的精選評論和/或調查文章，將學生介紹到管理智能系統的研究議程中。",
+  "content": "1: 簡介 (請攜帶筆電到管二館506 / 504 )\n2: 工業4.0簡介/實務：FESTO CP-Factory\n3: 數位虛擬工廠：FlexSim I – 工廠建模\n4: SCADA介紹/實務：FlexSim II –工廠資料可視化、分析與調整\n5: 自動化：機器人流程自動化 I – 辦公室流程自動化\n6: 系統整合：機器人流程自動化 II – 案例研究\n7: 校際活動週(停課一次)\n8: 最佳化：機器人流程自動化 III + FlexSim IV\n9: 案例分析報告\n10: 智能製造中的框架和關鍵技術\n11: 智能製造中的文獻回顧\n12: 工業應用和案例研究I\n13: 大數據與分析\n14: 工業應用和案例研究II\n15: 機器學習和深度學習文獻回顧\n16: 工業應用和案例研究III",
+  "books": "Selected articles from prestigious journals including Management Sci., Operations Research, Marketing Sci., Interfaces, HBR, etc.\nThomas O. Boucher, Design of Industrial Information System, 2006, Elsevier Inc.\nStouffer, Keith ＆ Falco, Joseph ＆ Kent, Karen. 2006. Guide to Supervisory Control and Data Acquisition (SCADA) and Industrial Control Systems Security\nPlattfrom Industrie 4.0, https://www.plattform-i40.de/\nM. P. Groover, Automation, Production, and Computer-Integrated Manufacturing, 2001, Prentice-Hall International, Inc.",
+  "teaching_method": "講授\n研討\n實習/實驗\n個別指導",
+  "grading_policy": "平常成績30％\n專案報告20％\n作業成績30％\n工廠分析專題20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    }
+  ]
+}

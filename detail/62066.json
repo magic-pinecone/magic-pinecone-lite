@@ -1,0 +1,14 @@
+{
+  "serial_no": "62066",
+  "objectives": "協助學生研究論文寫作",
+  "content": "從專業的英文雜誌中，由學生自行挑選與論文相關的題材數篇，以書報討論的方式輪流上台報告。",
+  "books": "專業的英文雜誌",
+  "teaching_method": "研討",
+  "grading_policy": "依據1.準備內容 2.口頭表達 3.問題回答 4.參與討論程度",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限地球科學學系地球物理博士班。"
+    }
+  ]
+}

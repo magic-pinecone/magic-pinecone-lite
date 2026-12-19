@@ -1,0 +1,26 @@
+{
+  "serial_no": "85009",
+  "objectives": "C++程式語言數據結構的基礎介紹 (這學期課堂已收滿，不再發密碼卡)",
+  "content": "1.C/C++ 基礎介紹 (1週)；2.變數和基本類型 (1週)；3.字串陣列矩陣(1週)；4.計算式(1週)；5.敘述式(1週)；6.函式(1週)；7.類別(1週)；8.輸入輸出(1週)；9.序列式容器(1週)；10.通用演算法(1週)；11.關聯容器(1週)；12.動態資料 (1週)；13.物件導向程式設計(4週)；14.期中考(1週)；15.期末考(1週)",
+  "books": "C++ Primer 5th Edition 中文版，作者： Stanley B. Lippman, Josée Lajoie, Barbara E. Moo，譯者： 黃銘偉， 出版社：碁峰\nFundamentals of Data Structures in C, 2nd Edition, Eliis Horowitz, Sartaj Sahni, Susan Anderson-Freed",
+  "teaching_method": "講授",
+  "grading_policy": "紙筆/程式作業 30％\n期中考 30％\n期末考 30％\n出席率及課堂表現 10％ (依據考試分數做加權調整最後總分)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生醫科學與工程學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限理學院學士班、輔系-生醫科學與工程學系、雙主修-生醫科學與工程學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限學分學程-智慧生醫晶片。"
+    }
+  ]
+}

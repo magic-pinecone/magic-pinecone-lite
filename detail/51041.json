@@ -1,0 +1,22 @@
+{
+  "serial_no": "51041",
+  "objectives": "完成本課程後，學生將具備以下能力：\n1. 建立機器人幾何模型：熟練掌握座標轉換與運動學分析。\n2. 執行動力學分析：能推導機器人運動之物理方程。\n3. 設計軌跡與控制方案：開發平滑路徑並設計控制演算法。\n4. 硬體整合與感知：整合致動器、感測器等系統。",
+  "content": "本課程旨在學習機器人的分析、控制與應用。課程首先介紹機器人之基本組件與幾何基礎，接著探討運動學、路徑規劃及控制系統等核心理論，並進一步整合致動器、感測器及智慧控制等技術應用。透過學習本課程，學生將具備初步分析、設計與開發機器人系統的知識基礎。",
+  "books": "Introduction to Robotics: Analysis, Control, Applications,3/e, 2020, Saeed B. Niku, Wiley, ISBN: 9781119527626.\nReference:\n1. Robot Modeling and Control, 2/e, 2020, Mark W. Spong, Seth Hutchinson, M. Vidyasagar, Wiley, ISBN: 9781119523994.\n2. Introduction to Robotics: Mechanics and Control, 4/e, 2022, J. Craig, Pearson, ISBN: 9781292164939.\n3. 智慧型機器人－原理與應用，林其禹、郭重顯、邱士軒、李敏凡、范欽雄、林伯慎，2021，ISBN: 9789864129348。",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "平時：20%\n作業：40%\n報告：40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系碩士班、電機工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限電機工程學系。年級:限四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "學院:限資訊電機學院。"
+    }
+  ]
+}

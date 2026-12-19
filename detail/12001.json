@@ -1,0 +1,22 @@
+{
+  "serial_no": "12001",
+  "objectives": "This course introduces students to the fundamentals of English phonetics, focusing on the systematic study of speech sounds and their transcription. In the first half of the semester, students will develop a strong foundation in articulatory and acoustic phonetics, learning to read and apply the International Phonetic Alphabet (IPA) for precise sound notation. Building on this, the course will explore practical applications of phonetic analysis in linguistic contexts, equipping students with the terminology and skills to describe and analyze English sounds accurately. Selected readings will further introduce students to issues of sound variation and sociolinguistic patterns, enhancing their understanding of how phonetics interacts with identity, norms, and cultural practices. By the end of the course, students will be able to transcribe speech sounds, describe their production and properties, and discuss phonetic phenomena using appropriate technical language.",
+  "content": "1\t\tIntroduction to phonetics\n\n2\t\tOverview of the human speech mechanism, Representing the sounds of speech ＆ Consonants\n\n3\t\tVowels\n\n4\t\tThe larynx, voicing and voice quality, review ＆ in-class practice\n\n5\t\tApproximants ＆ plosives\n\n6\t\tFricatives\n\n7\t\tNasals ＆ Glottalic and velaric airstream\n\n8\t\tReview ＆ in-class practice\n\n9\t\tWright et al. (2005). Ladies ﬁrst? Phonology, frequency, and the naming conspiracy. Linguistics 43, 531–561.\n\n10\t\tPodesva ＆ Sakiko (2014). Sociophonetics, gender, and sexuality. In Ehrlich, Meyerhoff ＆ Holmes (eds.), The Handbook of Language, Gender, and Sexuality 103–122. Chichester, West Sussex: Wiley Blackwell.\n\n11\t\tLabov (1972). The social stratification of (r) in New York city department stores.  Sociolinguistic Patterns 43-54. Philadelphia: University of Pennsylvania Press.\n\nMather (2012). The social stratification of /r/ in New York City: Labov’s department store study revisited. Journal of English Linguistics 40, 338–356.\n\n12\t\tGibson (2024). Pop Song English as a supralocal norm. Language in Society 53, 471–498.\n\n13\t\tEckert (2018). Jocks, burnouts and sound change.  Meaning and Linguistic Variation: The Third Wave in Sociolinguistics 40–65. Cambridge: Cambridge University Press.\n\n14\t\tBaran (2014). Linguistic practice and identity work: Variation in Taiwan Mandarin at a Taipei County high school. Journal of Sociolinguistics 18, 32–59.\n\n15\t\tPodhovnik. (2023). The feline territory of language. Purrieties of language: How we talk about cats online 22–40. Cambridge: Cambridge University Press.\n\n16\t\tFinal Presentation",
+  "books": "Ogden, Richard (2009). An Introduction to English Phonetics. Edinburgh: Edinburgh University Press.",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "Attendance, In-class Participation\t10％\nGroup presentation \t20％\nAssignment 1 \t20％\nAssignment 2  25％\nFinal Proposal (group)\t25 ％\nBonus: Quizzes        5％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限英美語文學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限英美語文學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限雙主修-英美語文學系。"
+    }
+  ]
+}

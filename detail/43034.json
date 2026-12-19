@@ -1,0 +1,18 @@
+{
+  "serial_no": "43034",
+  "objectives": "This advanced-level course aims to foster your comprehension of qualitative research methods. It concentrates on providing a succinct overview of the conceptual and methodological considerations associated with conducting qualitative research, with a specific focus on applying these methods within the realm of information systems. The course underscores the potential for qualitative, non-statistical research in Management Information Systems (MIS) to yield unexpected and profound insights into individuals and systems. Upon completion of the course, you will have a well-defined project, a clear understanding of the necessary tasks, and the ability to adeptly navigate the challenges posed by qualitative methods, including unforeseen events.",
+  "content": "Module 1: Basic Concepts\n\nModule 2: Research Strategy and Research Design\n\nModule 3: Data Collection Methods\n\nModule 4: Managing, Analyzing, and Interpreting Data\n\nModule 5: Evaluation, Writing, and the Future of Qualitative Research",
+  "books": "Details regarding the required textbooks and reference materials will be disclosed during the first class.",
+  "teaching_method": "講授\n研討\n\n其他",
+  "grading_policy": "The grading guidelines will be introduced to students in our first class",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊管理學系碩士班、資訊管理學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。學院:限管理學院。年級:限四年級。"
+    }
+  ]
+}

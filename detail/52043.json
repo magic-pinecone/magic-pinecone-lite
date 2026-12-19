@@ -1,0 +1,26 @@
+{
+  "serial_no": "52043",
+  "objectives": "讓學生了解計算機結構之原理與發展",
+  "content": "“Fundamentals of Computer Design\nInstruction Set Principles and Pipelining\nAdvanced Pipelining and Instruction Level Parallelism (ILP)\nScoreboard, Tomasulo\nBranch Prediction\nMemory Hierarchy, Cache\nVirtual Memory\nI/O, Storage\nMulti-Processers“",
+  "books": "“J. L. Hennessy and D. A. Patterson, Computer Architecture: A Quantitative Approach, fourth Edition, Morgan Kaufmann Publishing Co.\n\nD. A. Patterson and J. L. Hennessy , Computer Organization ＆ Design: The hardware/software interface, Morgan Kaufmann Publishing Co.“",
+  "teaching_method": "講授",
+  "grading_policy": "15％ Quiz and Class Participation\n28％ Mid-term1\n28％ Mid-term2\n29％ Final Examination",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系碩士班、資訊工程學系軟體工程碩士班、資訊工程學系AI碩士班、資訊工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限人工智慧國際碩士學位學程。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限資訊電機學院學士班。年級:限三年級、四年級。"
+    }
+  ]
+}

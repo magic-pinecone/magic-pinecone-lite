@@ -1,0 +1,14 @@
+{
+  "serial_no": "46011",
+  "objectives": "本實習課程之目的，旨在提供同學商業模擬軟體ARENA實地操作的機會。 透過軟體的操作培養學生建立模擬模型解決實務問題之能力。",
+  "content": "Modules and functions in ARENA",
+  "books": "“Kelton, W. D. , Sadowski, R. P. , and Sturrock, D. T. Simulation with Arena, 4th edition. McGraw-Hill.“",
+  "teaching_method": "實習/實驗",
+  "grading_policy": "Homework\nExam",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。指定課程:必須同修(含先修)IA7032。"
+    }
+  ]
+}

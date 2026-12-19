@@ -1,0 +1,14 @@
+{
+  "serial_no": "32036",
+  "objectives": "本課程經由課堂講授以及實習操作讓學生確實地熟習GIS的基本內涵以及基礎的相關應用。目的在於幫助學生具備收集、分析以及表現地理資訊等量化方法的能力。本課程將使用GIS軟體進行教學，學生將學習如何使用GIS軟體來進行空間資料的基本處理及出圖功能。",
+  "content": "本課程藉演講與實作，修課學生必須完成每週實習以及作業，包含文獻閱讀與GIS實作。課程將會有一次課堂測驗以及學期計畫。計畫必須於期末前進行口頭報告並繳交書面報告。",
+  "books": "\"Chang, K. T., 2016, Introduction to Geographic Information Systems, 8th edition, McGraw-Hill: New York.\"",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "在第一堂課程中共同討論",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限學士班。年級:限非一年級。"
+    }
+  ]
+}

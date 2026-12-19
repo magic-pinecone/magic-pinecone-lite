@@ -1,0 +1,22 @@
+{
+  "serial_no": "48021",
+  "objectives": "Financial Statement Analysis Taught in English\nConduct the fundamental analysis on a company and finish a high quality security analysis report",
+  "content": "Week 01: Introduction\n\nWeek 02-04: Financial Projection ＆ Modeling\n\nWeek 05-07: Business Analysis\n\nWeek 08-09: Financial Analysis\n\nWeek 10-13: Valuation Methods: Cash Flow Based, Multiple Based\n\nWeek 14: Investment Recommendation\n\nWeek 15~: Other Optional Topics\n\nFinal Exam Week: Final Presentation\n\n1st hour activities: Model presentations, progress reports",
+  "books": "Recommended Readings:\nSecurity Analysis and Business Valuation on Wall Street (2nd ed.) by Hooke, Wiley, 2010\nInvestment Banking: Valuation, Leverage Buyouts, and Mergers ＆ Acquisitions (3rd ed.), by Rosenbaum and Pearl, Wiley, 2021\nOther References:\nFinancial Modeling and Valuation: A Practical Guide to Investment Banking and Private Equity (2nd ed.) by Pignataro, Wiley, 2022\nFinancial Statement Analysis: A Valuation Approach (International Edition) by Soffer and Soffer, Pearson, 2002",
+  "teaching_method": "講授",
+  "grading_policy": "Valuation Model 20％\nThe Security Analysis Report 60％\nClass Participation 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系碩士班、財務金融學系碩士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限數學系、財務金融學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限學分學程-會計。"
+    }
+  ]
+}

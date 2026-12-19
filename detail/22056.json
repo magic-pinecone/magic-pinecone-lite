@@ -1,0 +1,9 @@
+{
+  "serial_no": "22056",
+  "objectives": "本課程旨在為學生提供關鍵知識、數學和計算工具的實踐培訓以及現代生物物理學研究的視角，以便學生能夠定量描述與理解生物現象。",
+  "content": "(1) 生物影像數據處理與分析\n(2) 經典生物物理模型介紹\n(3) 科學文獻導讀\n(4) 人工智慧深度學習模型簡介(以CNN模型為例) – *依課程進度彈性調整*",
+  "books": "(1) R. Phillips et al., Physical Biology of the Cell (ISBN: 978-0815344506)\n(2) Philip Nelson, Biological Physics (ISBN: 978-0716743729)\n(3) J. Broeke et al., Image Processing with ImageJ (ISBN: 978-1785889837)",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "(1) 期中專題報告–口頭報告 (25％)\n(2) 期中專題報告–紙本報告 (25%)\n(3) 期末文獻閱讀–口頭報告 (30%)\n(4) 出席狀況 (15％)\n(5) 學習態度與課堂表現 (5％)",
+  "distribution_conditions": []
+}

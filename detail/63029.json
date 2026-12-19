@@ -1,0 +1,9 @@
+{
+  "serial_no": "63029",
+  "objectives": "課程第一部分介紹高光譜儀的原理與應用，培養學生從第一原理出發，整合光學、光譜學、物理、線性代數、統計學與訊號處理等跨領域知識，並理解「基礎物理現象—感測技術—大氣傳播效應—資料開發演算法」之間的緊密關聯。閱讀高光譜儀設計的參考書，進行口頭以及書面報告。",
+  "content": "第一階段高光譜儀的原理與應用：(1.1)高光譜儀的原理與應用:掌握高光譜遙測的物理機制與物質光譜特性\n\n理解電磁輻射、繞射與干涉、基本輻射度學、大氣散射與光學厚度等環境物理效應（對應第 2 章）\n\n認識不同地表材質（礦物、有機物、人造物）在反射率與放射率上的光譜特徵與變異性（對應第 3 章）(1.2)理解成像光譜儀的光學設計、校正與大氣補償(1.3) 建立高維度光譜資料的統計模型與線性轉換能力。學習以多變量常態分佈、高斯混合模型等統計方法描述高光譜資料立方體（datacube）的分佈特性（對應第 7 章）。運用主成分分析（PCA）、最大雜訊分量（MNF）、典型相關分析（CCA）與線性判別分析（LDA）等線性光譜轉換技術進行降維與特徵增強\n\n(1.4)應用光譜混合分析與統計訊號偵測於實務資料開發\n\n第二階段高光譜儀的技術層面：各組報告如何設計一套高光譜儀以及相關需求",
+  "books": "《Hyperspectral Imaging Remote Sensing: Physics, Sensors, and Algorithms》\nHyperspectral Satellites and System Design》（Shen-En Qian)",
+  "teaching_method": "講授",
+  "grading_policy": "Attendance + Regular Assignments: 70%\nFinal Project: 30%",
+  "distribution_conditions": []
+}

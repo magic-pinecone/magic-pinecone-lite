@@ -1,0 +1,18 @@
+{
+  "serial_no": "24053",
+  "objectives": "1. 理解機制導向毒理學及不良結果路徑（AOP）之基本概念，並應用於毒理研究假說之建立。\n2. 熟悉體外細胞毒理與免疫毒理研究模型，具備選擇適當實驗方法及規劃研究策略之能力。\n3. 理解細胞壓力、發炎及免疫調控等毒理作用機制，並分析關鍵事件與毒性反應之關聯。\n4. 培養毒理研究文獻分析、實驗設計、研究數據判讀及機制驗證之能力。",
+  "content": "1. 機制導向毒理學概念、研究問題與假說建立\nIntroduction to Mechanism-Based Toxicology\n2. 不良結果路徑（AOP）架構與應用\nAdverse Outcome Pathway (AOP) Framework\n3. 毒理學研究與實驗設計\nExperimental Design in Toxicology\n4. 體外毒理學研究模型\nIn Vitro Models in Toxicology\n5. 細胞毒性、細胞死亡與存活機制\nCytotoxicity and Cell Fate\n6. 氧化壓力、氧化還原調控與抗氧化防禦\nOxidative Stress and Redox Regulation\n7. 內質網壓力、粒線體功能障礙與細胞壓力反應\nER Stress and Mitochondrial Dysfunction\n8. 自噬、粒線體自噬及細胞壓力適應\nAutophagy and Cellular Stress Responses\n9. 免疫毒性、發炎反應與免疫功能調控\nFundamentals of Immunotoxicology\n10. 發炎訊號傳遞與調控機制\nInflammatory Signaling Pathways\n11. 巨噬細胞活化、極化及功能性分析\nMacrophage Activation and Polarization\n12. 免疫細胞共培養、細胞間訊息傳遞與微環境\nImmune Cell Interactions and Co-culture Models\n13. 毒理作用機制之實驗驗證策略\nExperimental Strategies for Mechanistic Validation\n14. AOP關鍵事件整合與機制導向實驗設計\nAOP-Guided Experimental Design\n15. 毒理研究文獻解析、數據判讀及研究限制\nCritical Analysis of Toxicological Research\n16. 學生研究設計報告與綜合討論\nResearch Proposal Presentation and Discussion\n彈性授課\n17. 毒理實驗技術與操作實務 I\nPractical Training in Toxicological Techniques I\n18. 毒理實驗技術與操作實務 II\nPractical Training in Toxicological Techniques II",
+  "books": "教科書/參考書Textbook/References\tNewest scientific papers in Mechanism-Based Toxicology",
+  "teaching_method": "講授\n研討\n實習/實驗\n個別指導",
+  "grading_policy": "出席: 50%\n報告: 50%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系碩士班、生命科學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    }
+  ]
+}

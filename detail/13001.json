@@ -1,0 +1,18 @@
+{
+  "serial_no": "13001",
+  "objectives": "本課程的教學對象為法語初學者，透過對話練習，讓學習者具有表達和日常生活相關主題的基礎能力。",
+  "content": "透過不同情境的主題短篇對話文章，先學習基本固定句型，進而延伸做對話練習。",
+  "books": "Claire Miquel, Communication progressive du français, niveau débutant, Cle international.",
+  "teaching_method": "講授",
+  "grading_policy": "1. 課堂參與表現(出席、討論、發言、回答問題) : 20％\n2. 作業 : 20％\n3. 期中考: 30％\n4. 期末考: 30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限法國語文學系。年級:限一年級。學號:限雙號。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限領域專長-法語入門。"
+    }
+  ]
+}

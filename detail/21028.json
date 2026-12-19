@@ -1,0 +1,26 @@
+{
+  "serial_no": "21028",
+  "objectives": "介紹偏微分方程基礎原理",
+  "content": "1. Distribution Theory\n2. Fourier Transforms\n3. Sobolev Spaces\n4. Elliptic Partilal Differential Equations",
+  "books": "The course will based on the following self-edited lecture note\nhttps://portal.math.ncu.edu.tw/drive/files/PDE.pdf\nReferences:\nLawrence C. Evans Partial Differential Equations 2nd Edition American Mathematical\nSociety, Providence\nRobert Dautray and Jacques-Louis Lions Mathematical Analysis and Numerical Methods\nfor Science and Technology, Volume 2 Functional and Variational Methods\nSpringer-Verlag\nHa¨ım Brezis Analyse fonctionnelle: Th´eorie et applications Masson",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "上課表現:70%，測驗 30%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系。年級:限二年級。班別:限A。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限數學系、理學院學士班。年級:限二年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限數學系、理學院學士班。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限學分學程-前瞻半導體。"
+    }
+  ]
+}

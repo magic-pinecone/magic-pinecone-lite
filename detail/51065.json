@@ -1,0 +1,9 @@
+{
+  "serial_no": "51065",
+  "objectives": "本課程的目標在教導學生了解線性代數的基本概念和數學上的運算技巧，學習利用向量空間、線性轉換、矩陣與行列式的計算方式，來快速解決各類工程上所面臨的問題。",
+  "content": "第1章 矩陣與方程式系統; 第2章 行列式; 第3章 向量空間; 第4章 線性轉換; 第5章 正交; 第6章 特徵值; 第7章 數值線性代數。",
+  "books": "Linear Algebra with Applications by Steven J Leon, 9th Edition, PEARSON.",
+  "teaching_method": "講授\n\n其他",
+  "grading_policy": "1. 出席＆討論 (10％) 2. 期中考 (45％) 3. 期末考或報告 (45％)",
+  "distribution_conditions": []
+}

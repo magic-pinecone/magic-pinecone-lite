@@ -1,0 +1,18 @@
+{
+  "serial_no": "22018",
+  "objectives": "幫助學生建立分析和量化技能及信心，以便在科學和工程的問題解決中應用物理基本原理；\n解決迷思概念，幫助學生建立更強的概念理解；\n透過介紹物理在科學、技術和日常生活中的應用，幫助學生看到他們正在學習的物理學的相關性並獲得思考的樂趣；\n幫助學生在最根本的層面欣賞宇宙的基本定律；",
+  "content": "PART FOUR Electromagnetism\nChapter 20 Electric Charge, Force, and Field\nChapter 21 Gauss’s Law\nChapter 22 Electric Potential\nChapter 23 Electrostatic Energy and Capacitors\nChapter 24 Electric Current\nChapter 25 Electric Circuits\nChapter 26 Magnetism: Force and Field\nChapter 27 Electromagnetic Induction\nChapter 28 Alternating-Current Circuits\nChapter 29 Maxwell’s Equations and Electromagnetic Waves\nPART SIX Modern Physics\nChapter 34 Particles and Waves",
+  "books": "R. Wolfson, Essential University Physics, 4th ed. (vol. 2)",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "平時 30％\n段考1 30％\n段考2 10％\n段考3 30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限大氣科學學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限大氣科學學系。年級:限非一年級。"
+    }
+  ]
+}

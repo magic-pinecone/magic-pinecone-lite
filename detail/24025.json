@@ -1,0 +1,22 @@
+{
+  "serial_no": "24025",
+  "objectives": "“The aim of the course is to provide the student with broad knowledge in the field of molecular evolution (i.e., the evolution of DNA, RNA, and proteins), and with in-depth knowledge of model-based methods for phylogenetic tree reconstruction and hypothesis testing in an evolutionary context. Although the study of molecular evolution does require a certain level of mathematical understanding, the basic concepts are fairly easy to understand.“",
+  "content": "1. Data and information resources.\n2. Hand-on section: Internet Data Base ＆ MEGA or DnaSP.\n3. Hand-on section: Internet Data Base ＆ MEGA or DnaSP.\n4. Nucleic acid, amino acid and protein variation.\n5. Phylogenetic analysis I: Distance, Parsimony, and Maximum Likelihood.\n6. Hand-on section: Analysis Software\n7. Hand-on section: Analysis Software\n8. Phylogenetic analysis II: Bayesian and Coalescence.\n9. The nature of the common ancestor.\n10. Natural selection.\n11. Models of Molecular evolution.\n12. Applications of Molecular Phylogenetics.\n13. Molecular evolution rate and molecular clock.\n14. Molecular evolution at population, species or higher level.\n15. Evolution in Gene regulation and expression.\n16. Microarray and other related modern technology in molecular evolution.\n17. Final oral report.\n18. Final oral report.",
+  "books": "“Li, W.-H., and D. Graur. 2000. Fundamentals of molecular evolution. 2nd Edition, Sinauer Associates, Massachussetts.\nPage, R. and E. Holmes. 1998. Molecular evolution: a phylogenetic approach. Blackwell, London.“",
+  "teaching_method": "講授\n\n實習/實驗\n個別指導",
+  "grading_policy": "“課後作業 (70％)\n期末報告 (30％)“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限理學院學士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限生命科學系碩士班、生命科學系博士班。"
+    }
+  ]
+}

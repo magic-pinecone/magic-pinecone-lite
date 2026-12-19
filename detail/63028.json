@@ -1,0 +1,9 @@
+{
+  "serial_no": "63028",
+  "objectives": "太空任務的設計與執行是一種跨領域的挑戰：我們必須先從任務目標的定義與價值開始，再從之延伸出任務的作業與工程需求及因應方式。本課將針對太空任務設計的重要系統與概念進行入門介紹，並提供國家太空中心、產學或INSPIRE衛星任務實作的應用、體驗機會。",
+  "content": "修本課的學生將分組，針對指定衛星酬載提出考量到科學或其他相關需求的太空任務目標。接下來會依照任務目標及酬載規格延伸出太空飛行體的作業及工程需求，並評估可行之因應對策。這個流程最後將產生一個針對指定酬載的太空任務的概念設計方案，以及相關系統的基礎設計藍圖。",
+  "books": "Brown, C. (2003), Elements of Spacecraft Design, AIAA, 1st Edition, ISBN-13: 978-1563475245.\n\nWertz, J.R., and W.J. Larson (1999), Space Mission Analysis and Design, Microcosm Press, Third Edition, ISBN: 978-1881883-10-4.",
+  "teaching_method": "講授\n研討\n實習/實驗",
+  "grading_policy": "任務構想審查 (Mission Concept Review: Pre-Phase A Concept Study)\n任務 AO: 15％\n委員審查 / 同學對其他小組審查: 15％ （學生必須對其他小組進行審查、提供建議）\n\n系統定義審查 (System Definition Review: Phase A, Concept and Technology Development)\n設計報告(Design Description Document): 15％\n委員審查 / 同學對其他小組審查: 15％ （學生必須對其他小組進行審查、提供建議）\n\n評估報告、作業: 40％",
+  "distribution_conditions": []
+}

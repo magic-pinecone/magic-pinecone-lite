@@ -1,0 +1,22 @@
+{
+  "serial_no": "26001",
+  "objectives": "本課程引導學生瞭解光學與光電的發展與基本概念, 並訓練其閱讀文獻的能力。",
+  "content": "Geometrical Optics (幾何光學)\nSi Photonics (矽光子)\nSemiconductor Devices (半導體元件)\nBiosensors (生醫感測元件)\nQuantum Optics (量子光學)\nBlackbody Radiation (黑體輻射)\nPhotoelectric Effect (光電效應)\nLaser Physics (雷射)\nMeta Lens (超穎透鏡)",
+  "books": "SCI 論文",
+  "teaching_method": "研討",
+  "grading_policy": "發問品質: 50%\n口頭簡報: 50%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限光電科學與工程學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限光電科學與工程學系、理學院學士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-光電科學與工程學系、雙主修-光電科學與工程學系。"
+    }
+  ]
+}

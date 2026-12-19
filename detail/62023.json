@@ -1,0 +1,18 @@
+{
+  "serial_no": "62023",
+  "objectives": "使學生能瞭解大地測量學的基本概念、基本理論以及基本的技術與方法。",
+  "content": "1.利用測量原理和三角關係,將測量學應用於地球物理研究上\n2.熟悉水準儀,經緯儀,電子經緯儀,GPS等測量儀器“",
+  "books": "1. 實用平面測量學(尹鍾奇著)\n2. GPS原理和應用(PPT講義)",
+  "teaching_method": "講授",
+  "grading_policy": "1.實習報告\n2.期末考“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限地球科學學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限地球科學學院學士班。"
+    }
+  ]
+}

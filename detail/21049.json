@@ -1,0 +1,18 @@
+{
+  "serial_no": "21049",
+  "objectives": "學習使用圖論解決問題.",
+  "content": "1.Network flow problems\n\n2.Graph coloring\n\n3.Edges and cycles\n\n4.Planar graphs\n\n5.Perfect graphs\n\n6.Ramsey Theory",
+  "books": "Bondy and Murty:Graph theory with applications",
+  "teaching_method": "講授",
+  "grading_policy": "期中考50％\n期末考50％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系碩士班、數學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限數學系。年級:限三年級、四年級。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "serial_no": "52059",
+  "objectives": "介紹影像處理的基本原理與應用技術，透過專題討論及實作，培養學生影像處理技術應用與問題解決能力。",
+  "content": "1. 緒論\n2. 影像處理技術與應用\n3. 專題討論與實作\n4. 專題成果發表",
+  "books": "1.\tRafael C. Gonzalez and Richard E. Woods, Digital Image Processing, 4th Edition, Pearson, 2018.\n2.\tRichard Szeliski, Computer Vision: Algorithms and Applications, 2nd Edition, Springer, 2022.",
+  "teaching_method": "講授\n研討\n實習/實驗\n\n其他",
+  "grading_policy": "專題評量：100%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系博士班。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "serial_no": "85001",
+  "objectives": "本課程的目的是幫助學生建構基礎且廣泛的生物學概念。課程內容將包含於細胞生物學、分子生物學與人體生理學。為增加學生學習興趣，本課程也將專題介紹生物學與工程領域的結合，以實際例子介紹基礎生物學的在生活上的應用與發展。",
+  "content": "第01週 Ch1 - Introduction : Biology Today\n第02週Ch2 - Essential Chemistry for Biology\n第03週Ch3 - The molecules of Life\n第04週Ch 4 ＆5 -The cell\n第05週Ch 6 ＆ 7- Cell energy: cellular respiration and photosynthesis\n第06週Ch8 -Cellular reproduction\n第07週Ch 10 - The structure and function of DNA\n第08週Ch 11 - How Genes are controlled\n第09週Midterm exam\n第10週Ch21- Animal Structure and Function\n第11週Ch22-Nutrition and Digestion\n第12週Ch23 Circulation and Respiration\n第13週Ch25 hormone\n第14週Ch26 - Reproduction and Development\n第15週Ch27 I - The senses : Visual and auditory system\n第16週Ch27 II- The senses : sensory and motor system\n第17週 field trip\n第18週 Final Exam“",
+  "books": "Campbell Essential Biology with Physiology, third edition",
+  "teaching_method": "講授\n研討\n實習/實驗",
+  "grading_policy": "Mid exam : 30％ Final exam : 30 ％ Project : 20 ％ Homework and attendance : 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限學士班。系所:限生醫科學與工程學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生醫科學與工程學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-生醫科學與工程學系、雙主修-生醫科學與工程學系。"
+    }
+  ]
+}

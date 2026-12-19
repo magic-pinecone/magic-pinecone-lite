@@ -1,0 +1,9 @@
+{
+  "serial_no": "26028",
+  "objectives": "學習拓樸絕緣體相關知識以應用於當前研究",
+  "content": "1. Berry phase\n2. Chern number\n3. Zak phase and topological polarization\n4. 1D and 2D lattice models\n5. Graphene model and descrete symmetries\n6. Quantum Hall Effect\n7. Haldane model\n8. Kane-Mele ＆ BHZ models\n9. Z2 invariants\n10. Topological photonics\n11. Topological acoustics\n12. Topological mechanics",
+  "books": "Text book:\nA Short Course on Topological Insulators: Band Structure and Edge States in One and Two Dimensions (Lecture Notes in Physics)\nby Janos K. Asboth, Laszlo Oroszlany, and Andras Palyi\n\nReference Book:\n1. Topological Insulators and Topological Superconductors\nby B. Andrei Bernevig and Taylor L. Hughes\n2. Topological Insulators: Dirac Equation in Condensed Matter (2017 Ed.)\nby Shun-Qing Shen",
+  "teaching_method": "講授\n\n個別指導",
+  "grading_policy": "Homeworks: 40％\nFinal Report: 60％“",
+  "distribution_conditions": []
+}

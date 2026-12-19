@@ -1,0 +1,22 @@
+{
+  "serial_no": "26004",
+  "objectives": "讓學生學會將電磁學知識應用於生活與研究的問題中",
+  "content": "1. 電磁感應與時變電磁場\n2. 真空中的 Maxwell 方程組\n3. 介質中的 Maxwell 方程組\n4. 守恆定律\n5. 電磁波的傳播、反射，與透射\n6. 導波\n7. 電磁輻射\n8. 相對論中的電磁學",
+  "books": "Introduction to Electrodynamics 4th 版本\n作者 David J. Griffiths",
+  "teaching_method": "講授\n\n個別指導",
+  "grading_policy": "期中考 35％，期末考 35％，作業 30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限光電科學與工程學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限光電科學與工程學系、理學院學士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限輔系-光電科學與工程學系、雙主修-光電科學與工程學系。"
+    }
+  ]
+}

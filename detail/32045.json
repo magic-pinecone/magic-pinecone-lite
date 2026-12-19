@@ -1,0 +1,14 @@
+{
+  "serial_no": "32045",
+  "objectives": "學生在此課程中將會學到振動與噪音相關原理、量測設備與分析技術之認知與振動與噪音控制技術於工程實務上之應用。",
+  "content": "課程大綱如下\n• 振動原理與特性\n• 振動量測\n• 振動控制技術與應用\n• 噪音原理與特性\n• 噪音量測\n•  噪音控制與應用\n• 噪音與振動影響評估",
+  "books": "授課教師準備的講義\n1. Noise and Vibration Analysis, Signal Analysis and Experimental Procedures, Wiley, 2011\n2. Theory of Vibration Protection, Springer,2016",
+  "teaching_method": "講授\n\n個別指導",
+  "grading_policy": "作業: 30％\n期中測驗與專案計畫書: 30％\n期末專案書面與口頭報告: 40％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    }
+  ]
+}

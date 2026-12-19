@@ -1,0 +1,14 @@
+{
+  "serial_no": "24010",
+  "objectives": "針對各類型生物醫學影像進行原理與應用介紹\nIntroduction to the Principles and Applications of Various Types of Biomedical Imaging\n與學生進行互動，課前分組準備課程簡報，課程中教師會進行講課與討論\nEngage with students through interactive sessions, with groups preparing course presentations before class. During the class, the instructor will deliver lectures and lead discussions.",
+  "content": "1\t課程簡介與大綱說明 \tIntroduction\n2\t一般x光影像成像原理介紹\tPrinciple of x-ray\n3\t電腦斷層影像成像原理介紹\tPrinciple computer tomography\n4\t核磁共振影像成像原理介紹\tPrinciple of MRI\n5\t核子醫學影像成像原理介紹—單光子造影\tPrinciple of SPECT image\n6\t核子醫學影像成像原理介紹—正子造影\tPrinciple of PET image\n7\t光學影像成像原理介紹\tPrinciple of Optical image\n8\t超音波影像成像原理介紹\tPrinciple of Ultrasound\n9\t期中報告 (不上課)\tMidterm report (no-course)\n10\t腦部疾病相關分子影像的應用\tMolecular image on brain disease\n11\t腦癌相關分子影像的應用\tMolecular image on brain tumor\n12\t分子核磁共振影像應用\tPrinciple and application of molecular MRI\n13\t磁振基因圖譜原理與應用\tPrinciple and application of radiogenomic\n14\t免疫相關疾病分子影像的應用\tMolecular image on immune-related disease\n15\t轉譯醫學影像\tImage application on Translational medicine\n16\t期末紙本報告\tFinal report\n17\t彈性上課時間\tFlexible class time\n18\t彈性上課時間\tFlexible class time",
+  "books": "Sonography Principles and Instruments 9th Revised edition Nuclear Medicine: The Requisites 4th Revised edition Computed Tomography 3rd Edition Molecular Imaging: Principles and Practice",
+  "teaching_method": "講授",
+  "grading_policy": "出席(30％) / 期中口頭報告(40％) / 期末紙本報告 (40％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系。"
+    }
+  ]
+}

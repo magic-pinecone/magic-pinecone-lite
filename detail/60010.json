@@ -1,0 +1,18 @@
+{
+  "serial_no": "60010",
+  "objectives": "The aim of this course is: via mathematics equations to understand the essential parts of cloud and precipitation physics.",
+  "content": "\"1.  Thermodynamics of Dry Air\n\n2.  Water Vapor and its Thermodynamic Effects\n\n3.  Parcel Buoyancy and Atmospheric Stability\n\n4.  Mixing and Convection\n\n5.  Formation of Cloud Droplets\n\n6.  Droplet Growth by Condensation\n\n7.  Initiation of Rain in Nonfreezing Clouds\n\n8.  Formation and Growth of Ice Crystals\n\n9.  Rain and Snow\n\n10. Precipitation Processes\"",
+  "books": "\"A Short Course in Cloud Physics, 3rd Edition” by Rogers, R.R., and M.K. Yau,, Pergamon Press, 293 pp\"",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "mid-term report: 30%\nfinal repot: 40%\"",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限地球系統科學國際研究生博士學位學程。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限博士班。學院:限地球科學學院。系所:限地球系統科學國際研究生博士學位學程。"
+    }
+  ]
+}

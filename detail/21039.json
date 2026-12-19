@@ -1,0 +1,14 @@
+{
+  "serial_no": "21039",
+  "objectives": "本課程主要是「MA3111數學影像處理」的配套課程，我們將進一步介紹基於偏微分方程和變分方法的影像處理高等數學技術。本課程強調實際實施和電腦模擬。此外，每位學生都必須完成一個有關影像處理的研究項目並進行數次演示。",
+  "content": "This course will cover the following topics of image processing:\n(1) Advanced PDE and variational methods for image processing\n(2) Advanced optimization methods for image processing\n(3) Principal component pursuit theory with applications to image processing\n\n詳細資料請參考：http://www.math.ncu.edu.tw/~syyang/",
+  "books": "無指定課本，主要為自編教材投影片及部份專業期刊論文。\n\n其他參考書：\n(1) G. Aubert and P. Kornprobst, Mathematical Problems in Image Processing: Partial Differential Equations and the Calculus of Variations, Second Edition, Springer Verlag, New York, 2002.\n(2) T. F. Chan and J. Shen, Image Processing and Analysis: Variational, PDE, Wavelet, and Stochastic Methods, Society for Industrial and Applied Mathematics, Philadelphia, 2005.\n(3) D. Cremers, Computer Vision I: Variational Methods, Online Resources, Departments of Informatics & Mathematics, Technical University of Munich, Germany, 2019/2020.\n(4) R. C. Gonzalez and R. E. Woods, Digital Image Processing, Fourth Edition, Pearson Education Limited, New York, 2018.",
+  "teaching_method": "講授\n研討\n\n個別指導",
+  "grading_policy": "專題報告(40%)、專題實作和期末報告(40%)、出席及其他(20%)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "指定課程:必須擋修MA3111。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "serial_no": "34035",
+  "objectives": "1. 回顧基本的熱力學定律與平衡的概念\n2. 學習如何利用熱力學模型計算各類相平衡問題\n3. 簡介微觀下的分子間作用力如何影響巨觀下的熱力學性質",
+  "content": "1. 導論\n2. 熱力學定律\n3. 逸度及其計算\n4. 液-氣相平衡\n5. 液-液相平衡\n6. 氣體與固體在溶液中之溶解度\n7. 電解質水溶液\n8. 化學平衡\n9. 分子間作用力簡介",
+  "books": "1. S. I. Sandler, Biochemical, and Engineering Thermodynamics, 4th ed., John Wiley ＆ Sons, Inc. New York, 2006.\n2. J. M. Prausnitz, R.N. Lichtenthaler, E. G. de Azevedo, Molecular Thermodynamics of Fluid-Phase Equilibria, 3rd ed., Prentice-Hall, New York, 1999.",
+  "teaching_method": "講授",
+  "grading_policy": "1. 期中考 40％\n2. 期末考 40％\n3. 作業、報告、小考、課程參與 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系碩士班、化學工程與材料工程學系博士班、化學工程與材料工程學系工學博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學工程與材料工程學系。"
+    }
+  ]
+}

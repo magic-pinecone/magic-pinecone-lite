@@ -1,0 +1,9 @@
+{
+  "serial_no": "63021",
+  "objectives": "This class is an EMI class.\nThe objectives are\n1. To provide an English learning environment for students to learn and communicate the subjects in English\n2. To develop students' mathematical skills needed for their research. The class will cover three topics: Linear Algebra, Statistics, and Complex .",
+  "content": "The following subjects will be taught in English:\n\nStatistics: including different statistical distributions, estimation of uncertainties, and Bayesian statistics\nLinear Algebra: including determination of eigenvalue and egenfunction, and different matrix inversion applications\nComplex Analysis: including different properties and applications of complex analysis",
+  "books": "Mathematical Methods for Physicists by Arfken & Weber\nStatistics: A guide to the use of statistical methods in the physical sciences, by R. J. Barlow\nNumerical Recipes by Press, Tuekolsky, Vetterling & Flannery",
+  "teaching_method": "講授",
+  "grading_policy": "Homework: 40%\nExam: 50%\nParticipation: 10%",
+  "distribution_conditions": []
+}

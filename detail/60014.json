@@ -1,0 +1,14 @@
+{
+  "serial_no": "60014",
+  "objectives": "To help students obtain fundamental knowledge about active and passive remote sensing systems",
+  "content": "Introductions to remote sensing systems and hands-on exercises",
+  "books": "Campbell and Wynne, 2015, Introduction to Remote Sensing, 5th Edition\nAger 2021, Essentials of SAR, 1st Edition",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "Course Attendance: 30%\nLab Reports: 70%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限博士班。學院:限地球科學學院。系所:限地球系統科學國際研究生博士學位學程。"
+    }
+  ]
+}

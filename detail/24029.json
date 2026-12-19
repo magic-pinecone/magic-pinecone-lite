@@ -1,0 +1,22 @@
+{
+  "serial_no": "24029",
+  "objectives": "本課程學生建議具有生物學以及微生物學知識背景",
+  "content": "1.\tIntroduction to Advanced Microbiology\n2.\tMicrobial Metabolic Diversity\n3.\tMicrobial Nutrient Acquisition and Limitation\n4.\tMicrobial Responses to Environmental Stress\n5.\tMicrobial Interactions\n6.\tMicrobial Community Organization\n7.\tHost–Microbe Symbiosis\n8.\tMicrobial Dysbiosis and Disease\n9.\tMicrobial Diversity and Community Structure\n10.\tMicrobial Community Assembly\n11.\tMicrobial Biogeochemical Cycling\n12.\tMicrobial Responses to Environmental Disturbance\n13.\tMicrobiome and Metagenomic Approaches\n14.\tMetatranscriptomics and Multi-omics Integration\n15.\tJournal Presentation\n16.\tJournal Presentation\n17.\t彈性教學- Watching Course-Related Videos\n18.\t彈性教學- Self Learning",
+  "books": "1. Environmental Microbiology 4th Edition - 2026\n2. Microbiology related literatures published in academic journals",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "1. Attendance: 20%\n2. Class Participation, Group Discussions, and Workshop Assignments: 40%\n3.Final Presentations: 40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系碩士班、生命科學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限生醫科學與工程學系系統生物與生物資訊碩士班、生醫科學與工程學系生物醫學工程碩士班、生醫科學與工程學系跨領域轉譯醫學博士班。"
+    }
+  ]
+}

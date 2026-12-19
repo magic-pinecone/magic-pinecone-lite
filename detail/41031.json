@@ -1,0 +1,22 @@
+{
+  "serial_no": "41031",
+  "objectives": "本課程講授管理科學的進階統計方法，有助於建立究工具與實務應用之概念。課程目標在於培養學生能使用統計軟體進行資料分析與解析報表資訊。",
+  "content": "1.Introduction\n2.Analysis of Covariance Structure:Principle Components\n3.Analysis of Covariance Structure:Factor Analysis\n4.Structural Equation Model (SEM) I\n5 SEM II\n6.SEM II\n7.Inferences about Multivariate Means & Linear Models (MANOVA)\n8. Discriminant Analysis\n9. Cluster Analysis\n10 Multidimensional Scaling\n11 Correspondence Analysis\n12 Conjoint Analysis",
+  "books": "\"1.Hair J.F.,Anderson,R,E.,Tatham,R.L. and Black W.C.(2006),Multivariate data Analysis,6/e,Prentice Hall(Textbook\n)\"",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "Assignments: 50%\nMid. & Final Exam 40%\nClass participation & Attendance :15%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系碩士班。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限企業管理學系碩士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限碩士班。"
+    }
+  ]
+}

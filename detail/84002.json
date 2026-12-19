@@ -1,0 +1,18 @@
+{
+  "serial_no": "84002",
+  "objectives": "介紹電腦輔助分析與診斷在臨床醫學的應用",
+  "content": "\"電腦輔助分析與診斷: 5週書報討論: 3週實驗設計: 4週實驗結果分析: 4週\"\n程式語言教學: Python, Tensorflow, PyTorch, Swift",
+  "books": "\"(參考書) Pattern Recognition and Machine Learning by Christopher M. Bishop(參考書) Hands-On Machine Learning with Scikit-Learn,Keras & TensorFlow by Aurelien Geron\"",
+  "teaching_method": "講授\n研討\n實習/實驗\n個別指導",
+  "grading_policy": "書面報告50%，口頭報告50%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系、生醫科學與工程學系系統生物與生物資訊碩士班、生醫科學與工程學系生物醫學工程碩士班、生醫科學與工程學系跨領域轉譯醫學博士班、生醫科學與工程學系系統生物與生物資訊博士班、生醫科學與工程學系生物醫學工程博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限非生醫科學與工程學系。"
+    }
+  ]
+}

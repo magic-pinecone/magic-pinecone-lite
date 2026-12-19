@@ -1,0 +1,9 @@
+{
+  "serial_no": "90006",
+  "objectives": "本課程是國立中央大學生醫科學與工程學系與財團法人國家衛生研究院生醫工程與奈米醫學研究所共同開設課程，旨在探討生物晶片及醫學影像技術在動物和非動物檢測領域的應用的課程。通過這堂課，學生可以瞭解到生物晶片原理及應用，以及醫學影像技術，例如：X-ray、Ultrasound、MRI、PET、CT/μ-CT、IVIS等，各種影像系統在動物疾病診斷、治療以及研究中的重要角色；同時，這門課也會涵蓋生物晶片及醫學影像技術在非動物替代（NAMs）方面的應用。藉由實例分析和實地參訪，學生能夠掌握生物晶片及醫學影像技術的基本知識和技能，並能夠理解其在不同領域的實際應用和重要性。(所有授課地點在國立中央大學)",
+  "content": "1.\t課程介紹 (NCU/陳靖昀老師)\n\n2.\t何謂生物晶片(NHRI/Dr. Didem Rodoplu Solovchuk)\n\n3.\t生物晶片如何應用於再生醫療 (NHRI/Dr. Didem Rodoplu Solovchuk)\n\n4.\t生物晶片應用實例介紹 (I) (NHRI/Dr. Didem Rodoplu Solovchuk)\n\n5.\t生物晶片應用實例介紹 (II) (NHRI/Dr. Didem Rodoplu Solovchuk)\n\n6.\t何謂醫學影像 (NCU/陳靖昀老師/預計邀請臨床放射科醫師)\n\n7.\t醫學影像如何應用於活體動物 (NCU/陳靖昀老師/博克科技)\n\n8.\tUltrasound於臨床之治療應用 (NHRI/陳景欣老師)\n\n9.\tUltrasound影像於活體動物及NAMs之應用 (NHRI/陳景欣老師)\n\n10.\t參訪「財團法人國家衛生研究院生醫工程與奈米醫學研究所」(NCU/陳靖昀老師/NHRI學務辦公室)\n\n11.\tMRI於臨床影像之應用 (NHRI/郭立威老師)\n\n12.\tMRI於活體大動物及小動物之應用 (NHRI/郭立威老師)\n\n13.\tX-ray及μ-CT於活體動物及生物材料之應用 (NCU/陳靖昀老師/台達電子)\n\n14.\tμ-CT駐點實作：國立中央大學 (NCU/陳靖昀老師/台達電子)\n\n15.\t醫學影像分析暨AI建模 (NCU/陳健章老師)\n\n16.\t期末成果分享 (NCU/陳靖昀老師)",
+  "books": "自編教材",
+  "teaching_method": "講授",
+  "grading_policy": "課堂表現：20％\n作業：10％\n課中報告：20％\n學期專題：40％\n出席率：20％",
+  "distribution_conditions": []
+}

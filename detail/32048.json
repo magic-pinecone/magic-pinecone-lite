@@ -1,0 +1,18 @@
+{
+  "serial_no": "32048",
+  "objectives": "增進學生對於地震危害度分析、設計、以及應用，並加強學生用Excel編寫程式能力",
+  "content": "1_機率\n2_地震頻率計算\n3_地動衰減式\n4_地震危害度分析原理\n5_地震危害度計算\n6_Excel VBA\n7_撰寫地震危害度計算電腦程式",
+  "books": "Geotechnical Earthquake Engineering, by SL Kramer",
+  "teaching_method": "講授",
+  "grading_policy": "作業20%；期中考30%；期末考50%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系碩士班、土木工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限土木工程學系。年級:限三年級、四年級。"
+    }
+  ]
+}

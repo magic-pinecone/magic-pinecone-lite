@@ -1,0 +1,14 @@
+{
+  "serial_no": "25010",
+  "objectives": "The goal of this course is to let student understand new and popular issues related to statistics and probability and the corresponding probabilistic or statistical methods.",
+  "content": "1 Financial Engineering\n2 Biostatistics\n3 Industrial Statistics\n4 Statistical Inference\n5 Other Important Issue related to Statistics and Probability",
+  "books": "NA",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "Attendance 50% Discussion 50/%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限統計研究所碩士班、統計研究所博士班。"
+    }
+  ]
+}

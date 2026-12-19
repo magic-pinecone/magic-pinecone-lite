@@ -1,0 +1,18 @@
+{
+  "serial_no": "52037",
+  "objectives": "U3BlY2lhbCBQcm9qZWN0IGluIENvbXB1dGVyICBTY2llbmNl",
+  "content": "4oCcUGFwZXIgUmVhZGluZwpTeXN0ZW0gRGVtbwpHcm91cCBEaXNjdXNzaW9u4oCc",
+  "books": "U2VsZWN0ZWQgcGFwZXJzL2Jvb2tz",
+  "teaching_method": "研討\n\n個別指導",
+  "grading_policy": "100",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系博士班。年級:限一年級、二年級、三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊工程學系博士班。"
+    }
+  ]
+}

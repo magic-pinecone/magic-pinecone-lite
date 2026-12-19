@@ -1,0 +1,26 @@
+{
+  "serial_no": "51022",
+  "objectives": "建立學生對電機控制與電力電子的基本概念，學習直流機、感應機與同步機之參數量測與控制原理，並瞭解如何利用功率半導體元件進行電能轉換與應用。",
+  "content": "課程內容主要介紹電機控制的基本原理並進行實驗，包括電力電子、電能轉換器、電動機與發電機等裝置，並瞭解如何利用電力電子技術完成電機控制的目的。授課內容主要分成四個部分：\n1.直流電動機控制\n2.直流發電機控制\n3.交流電動機控制\n4.交流發電機控制",
+  "books": "教科書：實驗講義\n參考書：\n1. Principles of Electric Machines and Power Electronics 3/e (ISBN: 9781118078877)\n2. Electric Machinery Fundamentals 5/e (ISBN: 9786269708147)",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "平常成績：20%\n實驗報告：80%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系。年級:限四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限電機工程學系。年級:限三年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-電機工程學系、雙主修-電機工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限資訊電機學院學士班。年級:限三年級、四年級。"
+    }
+  ]
+}

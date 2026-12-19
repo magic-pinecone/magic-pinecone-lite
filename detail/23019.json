@@ -1,0 +1,22 @@
+{
+  "serial_no": "23019",
+  "objectives": "學習化學研究新知，科學研究如何報告。",
+  "content": "邀請研究者演講，鼓勵。",
+  "books": "無",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "出席，提問與簡要心得。",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學學系碩士班。年級:限一年級、二年級。"
+    },
+    {
+      "priority": 1,
+      "rule": "系所:限化學學系博士班。年級:限一年級、二年級、三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學學系碩士班、化學學系博士班。"
+    }
+  ]
+}

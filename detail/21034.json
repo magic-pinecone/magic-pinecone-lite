@@ -1,0 +1,38 @@
+{
+  "serial_no": "21034",
+  "objectives": "學生修完此課程會對最佳化基本知識還有解法有概念並且有實際操作MATLAB去解決的能力。同時也會知道這些工具在一些組合問題上的應用!",
+  "content": "\"1: Mathematical preliminaries (數學基礎知識)\n2: Unconstrained optimization (非條件式的最佳化問題)\n3: Least squares (最小平方法)\n4: The gradient method (微分法)\n5: Newton’s method (牛頓法)\n6: Convex sets  (凸集合)\n7: Convex functions (凸函數)\n8: Convex optimization (凸最佳化)\n9. Convex optimization applied on combinatorics problems. (凸最佳化工具應用在組合問題)\"",
+  "books": "凸最佳化，史蒂芬 博得 與 麗芬 范德奔, 劍橋大學出版社",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "\"Exam : 70% (30% Midterm, 40% finals)\nHW: 20%\nReport : 10%\"",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系。年級:限二年級。班別:限B。指定課程:必須先修MA1001、先修MA1002、先修MA2007、先修MA2008。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限理學院學士班。年級:限二年級。指定課程:必須先修MA1001、先修MA1002、先修MA2007、先修MA2008。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限數學系。年級:限四年級。班別:限B。指定課程:必須先修MA1001、先修MA1002、先修MA2007、先修MA2008。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限理學院學士班。年級:限四年級。指定課程:必須先修MA1001、先修MA1002、先修MA2007、先修MA2008。"
+    },
+    {
+      "priority": 5,
+      "rule": "系所:限數學系。年級:限三年級。班別:限B。指定課程:必須先修MA1001、先修MA1002、先修MA2007、先修MA2008。"
+    },
+    {
+      "priority": 6,
+      "rule": "系所:限理學院學士班。年級:限三年級。指定課程:必須先修MA1001、先修MA1002、先修MA2007、先修MA2008。"
+    },
+    {
+      "priority": 7,
+      "rule": "系所:限學分學程-巨量資料分析。指定課程:必須先修MA1001、先修MA1002、先修MA2007、先修MA2008。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "serial_no": "41028",
+  "objectives": "本課程主要針對碩士班以上之學生設計，著重投資學核心理論介紹、期刊文獻閱讀以及討論。學生可透過此課程獲得投資學之核心與進階知識，以及透過閱讀相關期刊文獻了解其應用，另外也可進一步嘗試從中尋找論文研究方向。",
+  "content": "1.核心與進階投資學理論介紹：風險與報酬、多元投資、資本資產定價模型、套利定價理論、效率市場假說、行為財務學以及投資績效衡量。\n\n2.相關期刊文獻閱讀與討論。",
+  "books": "1. Zvi Bodie, Alan J. Marcus, and Alex Kane, “Essentials of Investments”, 2022 (12e), McGraw Hill Education (華泰文化代理).\n2. Zvi Bodie, Alan J. Marcus, and Alex Kane, “Investments”, 2021 (12e), McGraw Hill Education (華泰文化代理).\n3. 相關期刊文獻。",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "期中報告：30％;\n期末報告：40％;\n課堂參與: 30％ (討論：20％、出席：10％)。",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系碩士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限碩士班。學院:限管理學院。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限碩士班。學院:限非管理學院。"
+    }
+  ]
+}

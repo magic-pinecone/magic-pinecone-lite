@@ -1,0 +1,26 @@
+{
+  "serial_no": "93003",
+  "objectives": "介紹機率與統計的原理以及在工程上的應用",
+  "content": "1.Probability Theory (機率理論)\n2.Random Variables (隨機變數)\n3.Probability Distributions (統計分配)\n4. Estimation (統計推定)\n5.Tests of Hypotheses (假設檢定)",
+  "books": "“Applied Statistics for Engineers and Scientists. 3rd Edition. Jay L. Devore, Nicholas R. Farnum, Jimmy A. Doi.\n工程統計(Modern Engineering Statistics). Lawrence L. Lapin著, 潘南飛、溫志中編譯.\n工程統計學：原則與應用(修訂版). J. Susan Milton, Jesse C. Arnold. 吳榮彬 譯.\nA Modern Introduction to Probability and Statistics [electronic book] by F.M. Dekking, C. Kraaikamp, H.P. Lopuhaa? L.E. Meester. Springer, 2005.\n應用統計學. 徐世輝 著.“",
+  "teaching_method": "講授",
+  "grading_policy": "“Homework 30％\nParticipation/Project 20％\nMid-Term Exam 25％\nFinal Exam 25％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系。年級:限二年級。"
+    },
+    {
+      "priority": 1,
+      "rule": "系所:限工學院學士班。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限土木工程學系。年級:限三年級、四年級。"
+    }
+  ]
+}

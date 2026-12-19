@@ -1,0 +1,26 @@
+{
+  "serial_no": "41036",
+  "objectives": null,
+  "content": null,
+  "books": null,
+  "teaching_method": null,
+  "grading_policy": null,
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限博士班。學院:限管理學院。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限企業管理學系碩士班。"
+    },
+    {
+      "priority": 4,
+      "rule": "學制:限碩士班。學院:限管理學院。"
+    }
+  ]
+}

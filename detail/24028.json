@@ -1,0 +1,18 @@
+{
+  "serial_no": "24028",
+  "objectives": "此課程主旨在以分子的層次解說細胞的生命現象及功能。課程目標：藉整合生命科學相關的生物化學、分子生物學、細胞學、遺傳學、生理學等基礎知識，以細胞的角度、分子的層次更深入探討生命現象及功能 ，同時增加學生在生命科學領域專業知識。",
+  "content": "The Syllabus of Molecular Cell Biology WeekDateTopicsInstructors\n1 Chapter 13 Intracellular vesicular traffic SJ Fan\n2 Chapter 14 Energy conversion: mitochondria and chloroplasts CH Yeh\n3 Chapter 14 Energy conversion: mitochondria and chloroplasts CH Yeh\n4 Chapter 15 mechanisms of cell communication CY Huang\n5 Chapter 15 mechanisms of cell communication CY Huang\n6 Chapter 16 Cytoskeleton SJ Fan\n6 The first examination (chapter 13, 14, 15)\n7 National holiday\n8 Chapter 19 Cell junctions, cell adhesion, and the extracellular matrix SL CHEN\n9 Chapter 17 The cell cycle PY WU\n10 Chapter 17 The cell cycle PY WU\n11 Chapter 18 Apoptosis PY WU\n12 Chapter 20 Cancer PY WU\n12 The second examination (chapter 16, 17, 18, 19)\n13 Chapter 24 Pathogens, infection, and innate immunity YH Luo\n14 Chapter 24 Pathogens, infection, and innate immunity / Chapter 25 The adaptive immunity YH Luo\n15 Chapter 25 The adaptive immunity YH Luo\n16 Final examination (chapter 20, 24, 25)",
+  "books": "Molecular Biology of the Cell, eds. Alberts et al., 5th ed.",
+  "teaching_method": "講授",
+  "grading_policy": "Attendance/Performance, Assignments, Tests and Three written exams 100％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系碩士班、生命科學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    }
+  ]
+}

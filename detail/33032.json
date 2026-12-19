@@ -1,0 +1,22 @@
+{
+  "serial_no": "33032",
+  "objectives": "流體力學是機械系的基礎課程，可應用在需多工程領域，這門課旨在瞭解基本的流體動力學現象，進而探討相關工程應用。課程教學目標在幫助學生建立描述與分析流場的概念與能力，以數學和物理方法闡述質量和動量守恆定律，使學生具備探討流體力學相關工程問題的理論基礎，未來可將所學的知識運用於與流體力學相關的工程、環境和生物醫學等領域。",
+  "content": "1. 流體力學簡介與基本概念\n2. 流體靜力學、壓力與浮力之性質\n3. 伯努力方程式及其應用與限制\n4. 流體運動學與雷諾傳輸定理\n5. 質量、動量與能量之控制體積分析\n6. 流體動力學基本微分方程式及其應用\n7. 因次分析",
+  "books": "教科書\nGerhart, A. L., Hochstein, J. I., Gerhart, P. M., 2021, Munson, Young, and Okiishi’s Fundamentals of Fluid Mechanics, 9th Ed., John Wiley ＆ Sons. (滄海書局代理，Tel 04-27088787）\n參考書\n1. Cengel, Y. A. and Cimbala, J. M. 2010, Fluid Mechanics: Fundamentals and Applications, Mc Graw Hill.\n2. Van Dyke, M., An Album of Fluid Motion, Parabolic Press, Stanford, 1982.",
+  "teaching_method": "講授",
+  "grading_policy": "出席參與 (10％)、作業 (10％)、期中考I (30％)、期中考II (30％)、期末考 (30％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系。年級:限三年級。班別:限A。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限機械工程學系。年級:限二年級、四年級。班別:限A。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限機械工程學系。"
+    }
+  ]
+}

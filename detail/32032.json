@@ -1,0 +1,26 @@
+{
+  "serial_no": "32032",
+  "objectives": "本課程教授營建管理的核心知識，包括營建產業介紹、專案執行、採購與招投標方式、專案組織與領導、專案時程管理、專案品質管理、專案成本管理、工程糾紛與處理方式、工程與環保、ICT技術在營建管理之應用等，以利學生日後可以具備管理工程專案的基本知識。",
+  "content": "1 Course Introduction\n2 Organizing and Leading Construction Projects\n3 Project Delivery Methods\n4 Empirical Case in Taiwan\n5 Introduction to Engineering Forensics\n6 Smart City Implementation\n7 Project Implementation and Chronology\n8 Midterm Exam\n9 Construction Planning and Control\n10 Scheduling Techniques- ADM＆PDM ＆ Leveling\n11 Integrated Schedule and Cost Management\n12 Construction Dispute Resolution\n13 Environmental Protection in Construction\n14 ICT＆ BIM in Construction Management\n15 Government Procurement Act\n16 Final Exam",
+  "books": "教科書\n Gould and Joyce編著，“Construction Project Management”，高立圖書公司。\n參考資料\n 教師提供上課講義",
+  "teaching_method": "講授",
+  "grading_policy": "平常成績…………………………………10％\n期中報告…………………………………15％\n期中考……………………………………25％\n作業………………………………………10％\n小考………………………………………15％\n期末考……………………………………25％\n總分………………………………………100％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系。年級:限四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限土木工程學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限土木工程學系。年級:限二年級。"
+    }
+  ]
+}

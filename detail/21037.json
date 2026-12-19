@@ -1,0 +1,18 @@
+{
+  "serial_no": "21037",
+  "objectives": "環與模的理論是數學中重要的基礎科目。透過此課程，培養學生抽象思考與獨立思考的能力。",
+  "content": "我們將介紹環論、模論與表現理論的基本知識。 若時間充足，我們將講授李理論的方面的應用。",
+  "books": "書名：Algebras and Representation Theory (Springer Undergraduate Mathematics Series book series)\n作者：Karin Erdmann, Thorsten Holm\nISBN: 978-3-319-91997-3",
+  "teaching_method": "講授",
+  "grading_policy": "“課堂表現及出席率:10％\n小考及作業:40％\n期中考:30％\n期末考試:30％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限領域專長-代數學。"
+    }
+  ]
+}

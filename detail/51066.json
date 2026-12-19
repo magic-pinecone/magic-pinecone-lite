@@ -1,0 +1,9 @@
+{
+  "serial_no": "51066",
+  "objectives": "學習控制系統理論之基礎概念，使該修課學生能清楚理解什麼是控制系統，使其後續能對系統做基本的控制設計與效能分析。修習本課程後學生會了解如何描述線性系統的動態方程，判斷系統的穩定性，同時了解時域、S域、頻域，極點與頻率響應分析等技術。",
+  "content": "1. 控制系統導論\n2. 動態系統建模\n3. 動態系統微分方程式之解\n4. 方塊圖與訊號流程圖\n5. 線性控制系統之穩定性\n6. 回授控制系統之重要元件\n7. 控制系統之時域性能\n8. 狀態空間分析與控制設計\n9. 根軌跡分析",
+  "books": "Automatic Control Systems, by Farid Golnaraghi, Benjamin C. Kuo, 10th Edition, 2017.",
+  "teaching_method": "講授\n\n其他",
+  "grading_policy": "1. 出席＆討論 (10％) 2. 期中考 (45％) 3. 期末報告 (45％)",
+  "distribution_conditions": []
+}

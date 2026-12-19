@@ -1,0 +1,26 @@
+{
+  "serial_no": "32002",
+  "objectives": "讓同學了解應用力學之相關知識，對未來之力學課程有初步之基礎。",
+  "content": "1.基本定理\n2.質點力平衡\n3.彎矩與等效系統\n4.合力分析與剛體平衡\n5.質心重心形心與均部載重\n6.剛體結構分析\n7.內力分析\n8.摩擦力\n9.面積二次矩\n10.虛功原理",
+  "books": "1.Vector Mechanics for Engineers - Statics, Ferdinand .P Beer, 12th Ed. in SI unit, McGraw-Hill.\n2.Engineering Mechanics - Statics, Russell C. Hibbeler, 14th Ed. in SI unit, Pearson.“",
+  "teaching_method": "講授",
+  "grading_policy": "作業            10％\n第一次考試 20％\n第二次考試 20％\n第三次考試 20％\n第四次考試 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系。年級:限一年級。班別:限A。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限土木工程學系。年級:限非一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-土木工程學系、雙主修-土木工程學系。"
+    }
+  ]
+}

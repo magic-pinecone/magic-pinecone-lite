@@ -1,0 +1,14 @@
+{
+  "serial_no": "80007",
+  "objectives": "本課程介紹熱交換器的種類及原理，熱交換器是熱處理的基本工具，其應用非常廣泛，而且與能源有緊密的結合，課程深入的探討設計方法及多種熱交換器，包含Double-Pipe、Shell-and-Tube、Fin-and-Tube、Compact及Heat Pipe Heat Exchangers，學生將對熱交換器的原理有深入的了解，並能依需要選擇及設計適當的熱交換器。",
+  "content": "授課內容：\n1. 基礎介紹\n2. 設計方法及需求\n3. 熱交換器溫度分佈，LMTD方法及?-NTU方法\n4. 鰭片的性能及選擇與成本估算\n5. 套管式熱交換器\n6. 殼管式熱交換器\n7. 鰭管式熱交換器\n8. 其他熱交換器",
+  "books": "\"王啟川, 熱交換設計, 五南出版社, 2007\"",
+  "teaching_method": "講授",
+  "grading_policy": "課堂參與 5%\n作業 35%\n期中考 30%\n期末考 30%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學院:限永續與綠能科技研究學院。"
+    }
+  ]
+}

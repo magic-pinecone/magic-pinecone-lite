@@ -1,0 +1,18 @@
+{
+  "serial_no": "66009",
+  "objectives": "1. 了解海洋之基本結構及特性\n2. 了解海洋之物理、化學、地質及生物過程\n3. 明瞭海洋在地球系統中之重要性\n4. 了解整體海洋環境的相關性",
+  "content": "1. 海盆之地質構造\n2. 海洋及大氣環流\n3. 海水化學特性\n4. 海洋生態\n5. 海洋環境問題\n6. 海洋與氣候\n7. 介紹地球旋轉座標上的運動 : 科氏力與Rossby number\n8. 密度分層與艾克曼效應\n9. 漩度與 Kelvin Theorem\n10. 潮汐\n11. 大洋環流\n12. 表面波與內波",
+  "books": "1. Tom Garrison, Essentials of Oceanography, 7th ed. Thomson Learning Inc., Pacific Grove\n2. Supplementary readings",
+  "teaching_method": "講授",
+  "grading_policy": "作業及平時考20％、期中及期末考80％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學院:限地球科學學院。"
+    },
+    {
+      "priority": 2,
+      "rule": "學院:限非地球科學學院。"
+    }
+  ]
+}

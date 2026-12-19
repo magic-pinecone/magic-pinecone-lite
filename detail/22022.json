@@ -1,0 +1,18 @@
+{
+  "serial_no": "22022",
+  "objectives": "\"了解物理的基本原理和定律\n熟悉理論推導與應用計算\n培養學習進階物理的能力\"",
+  "content": "As a freshman physics course, the primary goal of PH1031/1032 is to prepare science and/or\nengineering students for more advanced courses in their own programs. The main topics of PH1032 include electricity, magnetism, electromagnetic waves, wave optics, and (if time allows) a very brief introduction to the theory of relativity and early quantum physics. In particular, calculus and basic vector analysis are incorporated into PH1035/1036. We will follow the textbook closely (Chapters 22–38, except 36). Given the limited time, we will only go over the most important and fundamental contents in class.",
+  "books": "University Physics (4th Edition) by H. Benson",
+  "teaching_method": "講授",
+  "grading_policy": "\"Quizzes (30%), Midterm (30%), and Final (40%)\"",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限地球科學學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限地球科學學系。年級:限非一年級。"
+    }
+  ]
+}

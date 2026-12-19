@@ -1,0 +1,26 @@
+{
+  "serial_no": "21027",
+  "objectives": "本學期的目標是對抽象代數中的基礎「環論」與「體論」有基礎的認識，並在學習的過程中，熟悉如何以數學邏輯與語言來推演數學證明。",
+  "content": "1. Rings, Fields and Integral Domains\n2. Rings of Polynomials and Factorization\n3. Homomorphisms and Factor Rings\n4. Prime and Maximal Ideals\n5. Unique Factorization Domains and Euclidean Domains\n6. Introduction to Field Extensions",
+  "books": "A first course in Abstract Algebra by John Fraleigh, 7th edition",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "上課表現 15％\n作業 20％\n期中考與期末考各佔 30％ 與 35％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系。年級:限二年級。班別:限A。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限數學系、理學院學士班。年級:限二年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限數學系、理學院學士班。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限領域專長-代數學。"
+    }
+  ]
+}

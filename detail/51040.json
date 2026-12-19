@@ -1,0 +1,22 @@
+{
+  "serial_no": "51040",
+  "objectives": "讓該課程的修課學生了解非線性系統的架構、及各種分析方法，包含穩定性分析、效能表現分析、強健性分析等。",
+  "content": "1. Basic analysis of nonlinear system\n2. Analysis of feedback system\n3. Advanced analysis of nonlinear system\n4. Design of Nonlinear control",
+  "books": "1. Nonlinear Systems, by Hassan Khalil, 3rd Edition, 2002.\n2. Applied Nonlinear Control, by J. E. Slotine, W. Li, Prentice-Hall, 1991.",
+  "teaching_method": "講授\n\n其他",
+  "grading_policy": "1. 出席＆討論 (10％)\n2. 期中考 (45％)\n3. 期末報告 (45％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系碩士班、電機工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限電機工程學系。年級:限四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限學士班。學院:限資訊電機學院。"
+    }
+  ]
+}

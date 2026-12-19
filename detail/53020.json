@@ -1,0 +1,14 @@
+{
+  "serial_no": "53020",
+  "objectives": "此課程內容的目標將是讓學生習知分散式電腦網路系統的理論基礎、系統平台技術以及網連技術與應用，課程亦導讀所屬研究領域最新的期刊與會議論文，引領學生更清楚了解所屬領域的研究進展與趨勢。",
+  "content": "授課內容(中文)\n週次\t內容\t備註\n1\t分散式網路系統簡介\n2\t分散式網路系統架構\n3\t分散式網路系統架構\n4\t分散式網路系統架構\n5\t分散式網路通訊模型\n6\t分散式網路通訊模型\n7\t分散式網路通訊模型\n8\t期中考\n9\t特選議題之論文研討與簡報：Mobile Edge Computing\n10\t特選議題之論文研討與簡報：Mobile Edge Computing\n11\t特選議題之論文研討與簡報：Industrial IoT (IIoT)\n12\t課程專題報告與簡報 I\n13\t特選議題之論文研討與簡報：Networking and Computing in Home Energy Management System (HEMS)\n14\t特選議題之論文研討與簡報：Networking and Computing in Smart Grids\n15\t特選議題之論文研討與簡報：Green Networking and Computing\n16\t課程專題報告與簡報 II",
+  "books": "教科書/參考書\n教科書(英文)：\nM. V. Steen and A. S. Tanenbaum, Distributed Systems: Principles and\nParadigms, ed. 4, Amazon, (40 USD), ISBN: 0136135536 (2023)",
+  "teaching_method": "講授\n研討\n\n其他",
+  "grading_policy": "Exam 50 ％\nHomework 25 ％\nProject 25 ％(Report 10% + Presentation 15%)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。學院:限資訊電機學院。"
+    }
+  ]
+}
