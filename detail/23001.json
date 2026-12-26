@@ -1,0 +1,34 @@
+{
+  "serial_no": "23001",
+  "objectives": "普通化學是為期兩個學期的課程，介紹有機、無機、物理和分析化學的入門知識。其目標為使學生擁有基礎的化學概念，以銜接更進階的課程及應用於大學或研究所的專題計畫。",
+  "content": "授課 10 章\n第9章 能量、焓和熱化學\n第10章 自發性、熵和自由能\n第11章 電化學\n第12章 量子力學與原子學說\n第13章 鍵結的概念\n第15章 化學動力學\n第16章 液體和固體\n第17章 溶液的性質\n第18章 主族元素\n第19章 過渡元素和配位化學",
+  "books": "“Steven S. Zumdahl and Donald J. DeCoste, ““Chemical Principles““, 8th Ed.“",
+  "teaching_method": "講授",
+  "grading_policy": "課堂小考與作業: 40％, 期中及期末考試: 60％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限理學院學士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限雙主修-化學學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學學系。年級:限非一年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限學士班。學院:限理學院。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限學分學程-前瞻PCB設備與製造、學分學程-前瞻PCB材料與製程。"
+    }
+  ]
+}

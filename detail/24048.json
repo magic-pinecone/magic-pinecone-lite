@@ -1,0 +1,18 @@
+{
+  "serial_no": "24048",
+  "objectives": "Structural, functional, and activity assays for aminoacyl-tRNA synthetases.",
+  "content": "1-2 DNA: Structure and function\n3-4 Basic Techniques in gene analysis\n5-6 Vectors\n7-8 Polymerase chain reaction\n9-10 Cloning a gene\n11-12 Gene identification\n13-14 Creating mutations\n15-16 Protein production and purification",
+  "books": "1.自編教材比例 50%\n2. Textbook: Analysis of genes and genomes",
+  "teaching_method": "講授\n研討\n\n個別指導",
+  "grading_policy": "Presentation 80% + Q&A 20%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系碩士班、生命科學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    }
+  ]
+}

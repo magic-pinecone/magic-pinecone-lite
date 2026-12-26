@@ -1,0 +1,22 @@
+{
+  "serial_no": "44012",
+  "objectives": "這門第二學期的公共經濟學課程聚焦於租稅政策分析，強調從效率和分配的角度評估各種稅收對個人的影響。此外，課程還涵蓋了預算赤字、政府債務，以及中央與地方政府角色等相關議題。",
+  "content": "1.\t租稅概論\n2.\t租稅效率\n3.\t租稅效率\n4.\t租稅公平\n5.\t租稅公平\n6.\t租稅的經濟效果\n7.\t租稅的經濟效果\n8.\t期中考\n9.\t所得稅\n10.\t 消費稅\n11.\t 消費稅\n12.\t 財產稅\n13.\t 公債理論與制度\n14.\t 公債理論與制度\n15.\t 政府預算與財政紀律\n16.\t 地方財政\n17.\t 期末考",
+  "books": "Course Material\n徐偉初、歐俊男、謝文盛，2020，財政學（5版），台北：華泰。\nOther Material\nRosen,Harvey S. and Ted Gayer, Public Finance,10th Edition,2014\nGruber, Jonathan, Public Finance and Public Policy, 5th Edition, 2015",
+  "teaching_method": "講授",
+  "grading_policy": "出席率 20％\n期中考 40％\n期末考 40％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限經濟學系。年級:限四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限經濟學系。年級:限三年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-經濟學系、雙主修-經濟學系。年級:限三年級、四年級。"
+    }
+  ]
+}

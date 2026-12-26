@@ -1,0 +1,18 @@
+{
+  "serial_no": "26029",
+  "objectives": "了解電磁波在非均向介質中的行為與應用",
+  "content": "“Electromagnetic field, Polarization, EM wave in Anisotropic Media, Jones Calculus, Electro-Optics, Acoustic-Optics“",
+  "books": "1.Optical Waves in Crystals by A. Yariv and P. Yeh\n2.Optical Waves in Layered Media byP. Yeh",
+  "teaching_method": "講授",
+  "grading_policy": "“*評量方式:考試\n\n*\n預期達到之教育目標及對學生之要求：本課程需要一些基礎光學、電磁學和工程數學的知識. 所以建議先行修讀過前數之三門課方行修讀本課程, 否則會有困難.“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限光電科學與工程學系碩士班、光電科學與工程學系半導體光電科技碩士班、光電科學與工程學系碩士在職專班、光電科學與工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限光電科學與工程學系、光電科學與工程學系光電產業碩士專班。"
+    }
+  ]
+}

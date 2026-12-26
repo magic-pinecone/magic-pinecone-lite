@@ -1,0 +1,18 @@
+{
+  "serial_no": "13007",
+  "objectives": "本課程承接大一上學期的基礎法語課程，旨在透過閱讀十九世紀法國經典文學的改編文本，深化對於基礎法語語法的掌握並提升修課同學的閱讀能力與思辨能力。在增進語言能力的同時，本課程更強調文學素養的建立，尤其在授課時特別倚重敘事結構與敘事推進以及人物角色的分析，希望為大二進階法語與法國文學相關課程奠定根基。",
+  "content": "第一週至第七週：《小法黛特》(閱讀改編版本和原著第一章)\n第八週至第九週：期中考(口試)\n第十週至第十五週：《悲慘世界》(閱讀改編版本和原著若干章)\n第十六週：期末考(筆試)\n\n另學期初會和修課同學約定課外時間，解答同學疑惑，討論艱深的章節和字句。",
+  "books": "Hugo, Victor. Les Misérables. Gallimard, 1995.\nHugo, Victor. Les Misérables. Adapted by Jimmy Bertini, Cideb, 2008.\nSand, George. La Petite Fadette. Éditions Pocket, 1999.\nSand, George. La Petite Fadette. Adapted by G. Bonato, Cideb, 2002.",
+  "teaching_method": "講授",
+  "grading_policy": "期中考(口試) 40%，期末考(筆試) 40%，出席率與課堂表現 20%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限法國語文學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限領域專長-法語文學。"
+    }
+  ]
+}

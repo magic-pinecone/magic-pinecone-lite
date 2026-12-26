@@ -1,0 +1,18 @@
+{
+  "serial_no": "62030",
+  "objectives": "本課程旨在使學生具備地球水文循環之基礎知識，講授主導水在大氣、陸地或海洋系統中循環與分布之機制，並介紹與水及環境相關之專題，如颱風、聖嬰現象、氣候變遷、水資源與水文統計。本課程係為非主修水文、水資源或水利相關科系之大學部學生設計；修畢本課程後，學生將對水文循環中的關鍵過程具備整體而廣泛的認識。",
+  "content": "大氣與海洋環流（General Circulation of the Atmosphere and the Ocean）\n行星邊界層（Planetary Boundary Layer）\n降水（Precipitation）\n陸域水文分析基礎：流體靜力學、流體動力學、能量損失\n蒸發散（Evapotranspiration）\n入滲（Infiltration）\n逕流（Runoff）：集水區水文特性、流量量測\n流量歷線與演算（Hydrograph & Routing）：單位歷線、水文演算與水力演算\n水文統計與頻率分析（Hydrologic Statistics & Frequency Analysis）",
+  "books": "Hornberger, G. M., et al., 1998, Elements of Physical Hydrology, Johns Hopkins University Press.\nChow, V. T., Maidment, D. R., and Mays, L. W., 1988, Applied Hydrology, McGraw-Hill.\nJones, J. A. A., 1997, Global Hydrology, Longman.\nRuddiman, W. F., 2001, Earth's Climate: Past and Future, W. H. Freeman and Company.\nDingman, S. L., 2002, Physical Hydrology, 2nd ed., Prentice Hall.\nViessman, W. Jr., and Lewis, G. L., 1996, Introduction to Hydrology, 4th ed., HarperCollins.\nPielke, R. A., 1990, The Hurricane, Routledge.\nGill, A. E., 1982, Atmosphere–Ocean Dynamics, Academic Press.\nStull, R. B., 1988, An Introduction to Boundary Layer Meteorology, Kluwer Academic Publishers.",
+  "teaching_method": "講授",
+  "grading_policy": "期中考／期末考 60%；小考／作業／課堂表現 40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限學士班。學院:限地球科學學院。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。學院:限非地球科學學院。"
+    }
+  ]
+}

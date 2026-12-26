@@ -1,0 +1,22 @@
+{
+  "serial_no": "25001",
+  "objectives": "本課程旨在使學生掌握現代統計推論所需的計算方法與實作能力。修畢本課程後，學生應能：\n1.\t說明浮點數運算與數值誤差的來源，並撰寫數值穩定、向量化的程式。\n2.\t運用逆變換法、接受-拒絕法等方法，從常見及複雜分布生成隨機樣本。\n3.\t使用 Monte Carlo 方法估計積分與期望值，並運用變異數縮減技巧提升效率。\n4.\t運用 bootstrap 與 jackknife 進行標準誤、偏差與信賴區間的估計，並執行排列檢定。\n5.\t實作 Newton–Raphson、BFGS 與 EM 等最佳化演算法，解決最大概似估計問題。\n6.\t設計並實作 Metropolis–Hastings 與 Gibbs 等 MCMC 演算法，並進行收斂診斷。\n7.\t理解 Hamiltonian Monte Carlo、變分推論與 Laplace 近似等現代貝氏計算方法的概念與適用時機。\n8.\t使用 R 或 Python 完成完整的模擬研究與計算實驗，並正確呈現結果。",
+  "content": "第 1 週：導論與數值基礎\n統計計算的範疇；浮點數運算、數值誤差與穩定性；R/Python 環境與向量化程式設計、效能分析（profiling）。\n\n第 2 週：隨機數生成（I）\n均勻隨機數、偽隨機數產生器（Mersenne Twister）；逆變換法、接受-拒絕法。\n\n第 3 週：隨機數生成（II）\nBox–Muller 與極座標法生成常態隨機數；多變量常態（Cholesky 分解）；混合分布與複合分布的生成。\n\n第 4 週：Monte Carlo 積分\nMonte Carlo 估計與標準誤；變異數縮減技巧：對偶變量、控制變量、重要性抽樣。\n\n第 5 週：Bootstrap（I）\n非參數 bootstrap 的原理；標準誤與偏差估計；percentile、basic 與 BCa 信賴區間。\n\n第 6 週：Bootstrap（II）與 Jackknife\n參數 bootstrap；jackknife 估計；bootstrap 假設檢定與迴歸模型中的 bootstrap（殘差/配對重抽）。\n\n第 7 週：排列檢定與 Monte Carlo 檢定\nPermutation test 的原理與實作；Monte Carlo p 值；隨機化推論與精確檢定的比較。\n\n第 8 週：期中考\n範圍：第 1–7 週。\n\n第 9 週：最佳化方法（I）\n梯度下降、Newton–Raphson、Fisher scoring；一維最佳化（黃金分割、Brent 法）與收斂判準。\n\n第 10 週：最佳化方法（II）與 EM 演算法\n擬 Newton 法（BFGS）、約束最佳化簡介；EM 演算法的原理、收斂性與混合模型應用。\n\n第 11 週：MCMC（I）：Metropolis–Hastings\n馬可夫鏈基礎、細緻平衡；Metropolis–Hastings 演算法、提案分布的選擇與接受率調校。\n\n第 12 週：MCMC（II）：Gibbs 抽樣\nGibbs sampler 的原理與實作；與 MH 的比較；階層模型範例；收斂診斷（trace plot、\n𝑅\n^\nR\n^\n、有效樣本數）。\n\n第 13 週：現代 MCMC 與貝氏計算\nHamiltonian Monte Carlo 與 NUTS 的概念；Stan/PyMC 實作簡介；變分推論（variational inference）概覽。\n\n第 14 週：數值積分與近似\n數值積分（Gauss–Hermite 求積）；Laplace 近似；INLA 概念簡介。\n\n第 15 週：大規模與現代統計計算\n隨機梯度下降（SGD）與 mini-batch；正則化路徑與交叉驗證的計算；平行與 GPU 計算概念；期末專題報告。\n\n第 16 週：期末考與課程總結\n範圍以第 9–15 週為主，涵蓋全學期核心概念。",
+  "books": "•\tGivens, G. H. & Hoeting, J. A. (2013). Computational Statistics, 2nd ed. Wiley.（主要教材）\n•\tRobert, C. P. & Casella, G. (2004). Monte Carlo Statistical Methods, 2nd ed. Springer.（Monte Carlo 與 MCMC 經典）\n•\tEfron, B. & Tibshirani, R. J. (1993). An Introduction to the Bootstrap. Chapman & Hall.",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "作業 Assignments\t30%\n期中考 Midterm Examination\t25%\n期末專題 Final Project\t20%\n期末考 Final Examination\t25%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "指定課程:必須先修ST6038。且檢定指定課程平均成績達70分以上。"
+    },
+    {
+      "priority": 3,
+      "rule": "身份:限申請校學士。"
+    }
+  ]
+}

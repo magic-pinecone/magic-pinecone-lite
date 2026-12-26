@@ -1,0 +1,26 @@
+{
+  "serial_no": "72004",
+  "objectives": "本課程預計將先介紹「音韻學」（phonology，中國譯做「音系學」）的基本概念，學期後半視進度斟酌介紹1990年代以後的「優選論」 (Optimality Theory = OT)。",
+  "content": "Schane 各章, 較新的理論發展以講義方式補充.\n補充材料主要來自 Kenstowicz 和 OT: an Overview 二書",
+  "books": "*Schane, Sanford. 1973. Generative phonology. Prentice-Hall\n[P217 S16 c.2]\n(*) Archangeli, Diana and D. Terence Langendoen (eds.). 1997. Optimality Theory: an Overview. Blackwell\n(*) Kenstowicz, Michael. 1994. Phonology in Generative Grammar. Blackwell\n[P217.6 K46 1994]\nGussenhoven, Carlos and Haike Jacobs. 2001. Understanding Phonology. 外研社  [客家專區 801 4043 2001]\nKatamba, Francis. 1989. An Introduction to Phonology. Longman\n[P217 K33 1989]\nOdden, David. 2005. Introducing Phonology. CUP\n[P217 O3 2005]\nRoca, Iggy and Wyn Johnson. 1999. A Course in Phonology. Blackwell\n[P217 R58]",
+  "teaching_method": "講授",
+  "grading_policy": "課堂報告或作業（待討論）",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限客家語文暨社會科學學系客家語文碩士班。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限碩士班、博士班。學院:限客家學院。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限客家語文暨社會科學學系客家研究碩士在職專班。"
+    },
+    {
+      "priority": 4,
+      "rule": "學制:限學士班。"
+    }
+  ]
+}

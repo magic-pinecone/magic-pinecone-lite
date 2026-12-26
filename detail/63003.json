@@ -1,0 +1,18 @@
+{
+  "serial_no": "63003",
+  "objectives": "建立學生以向量描述各種物理量的觀念、熟悉向量運算，並了解其物理意義。訓練學生能應用各種定理，以作為日後修習力學、電磁學、電漿物理等重要課程的基礎。",
+  "content": "內積、外積、微分\n梯度、散度、旋度\n極座標、圓柱座標、球座標\n線積分、面積分、體積分\nGreen's定理、Stokes'定理、Gauss's定理\n向量應用",
+  "books": "TBD",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "報告: 50%\n期中考: 20%\n期末考: 20%\n上課表現: 10%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限太空科學與工程學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。學院:限地球科學學院。"
+    }
+  ]
+}

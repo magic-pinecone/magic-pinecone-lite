@@ -1,0 +1,18 @@
+{
+  "serial_no": "26017",
+  "objectives": "教育學生瞭解幾何光學之基礎知識",
+  "content": "1. Gaussian Optics\n\n2. Radiometry of imaging\n\n3. Optical Aberrations\n\n4. Geometrical Point-spread Function\n\n5. Calculation of primary aberrations: Optical systems",
+  "books": "“1. Geometrical Optics and Optical design, Mouroulis\n(The assigned textbook,is required for my class)\n2. Optical Imaging and Aberrations: Part I. Ray Geometrical Optics, Mahajan (Used in the class by Prof Chien and Sun)\n3. Modern optical engineering, Smith\n4. Class notes“",
+  "teaching_method": "講授",
+  "grading_policy": "平時分數(30％)，期中考(30％)，期末考(40％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限光電科學與工程學系碩士班、光電科學與工程學系半導體光電科技碩士班、光電科學與工程學系光電產業碩士專班。年級:限非一年級。"
+    },
+    {
+      "priority": 1,
+      "rule": "系所:限光電科學與工程學系、光電科學與工程學系碩士在職專班、光電科學與工程學系博士班。"
+    }
+  ]
+}

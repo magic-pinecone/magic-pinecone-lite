@@ -1,0 +1,18 @@
+{
+  "serial_no": "63032",
+  "objectives": "本課程旨在建立學生對磁層物理及太空電漿環境的基本與進階認識，著重於太陽風與行星磁層之間的交互作用，以及相關的電漿動力學、能量傳輸與轉換機制。課程將結合理論基礎、衛星觀測及實際科學研究案例，使學生了解磁層的整體結構、形成機制及其動態變化，並培養學生分析與解讀太空電漿觀測資料、閱讀相關科學文獻，以及獨立探討磁層物理問題的能力。透過比較不同類型的行星太空電漿環境，進一步建立學生對太陽系行星磁層及太空天氣現象的整體認識。",
+  "content": "1. 磁層物理概論與太空電漿環境\n2. 太陽風與行星際磁場\n3. 磁流體力學基礎及其在磁層物理中的應用\n4. 太陽風與行星磁層的交互作用\n5. 弓形震波與無碰撞震波物理\n6. 磁鞘結構、電漿動力學與動力學不穩定性\n7. 磁層頂結構與邊界層物理\n8. 磁重聯與能量轉換\n9. 磁層對流與電流系統\n10. 磁尾結構與動力學\n11. 磁層與電離層耦合及極光現象\n12. 太空天氣、磁暴與磁層次暴\n13. 比較行星磁層物理：地球、火星與月球\n14. 太陽風與行星大氣交互作用及大氣離子逃逸\n15. 衛星觀測資料分析與科學研究案例",
+  "books": "- Kivelson, M. G., & Russell, C. T. (Eds.) (1995). Introduction to Space Physics. Cambridge University Press.\n- Baumjohann, W., & Treumann, R. A. (1996). Basic Space Plasma Physics. Imperial College Press.\n- Russell, C. T., Luhmann, J. G., & Strangeway, R. J. (2016). Space Physics: An Introduction. Cambridge University Press.\n- Gombosi, T. I. (1998). Physics of the Space Environment. Cambridge University Press.",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "課堂參與及討論40%\n科學文獻與專題報告60%\n總計\t100%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限學士班。系所:限太空科學與工程學系。年級:限四年級、五年級、六年級、七年級。"
+    },
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。系所:限太空科學與工程學系碩士班、太空科學與工程學系博士班。"
+    }
+  ]
+}

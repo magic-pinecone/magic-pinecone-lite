@@ -1,0 +1,14 @@
+{
+  "serial_no": "34041",
+  "objectives": "\tTo provide students with a solid understanding of widely used machine learning techniques and process data analytics.\n\tTo help students develop problem-solving skills and digital decision-making abilities for complex industrail processes.",
+  "content": "(L)教學大綱\nData analytics and machine learning have become ubiquitous topics, with learning materials available almost everywhere. However, few lectures are designed to be beginner-friendly—especially for students in engineering or those working in operational plant environments. This course adopts a step-by-step approach to help students overcome the confusion often faced by beginners. The emphasis is on practical applications of machine learning and deep neural networks rather than detailed mathematical derivations. The primary goal is to help students understand how to apply problem-solving and digital decision-making methods in complex chemical processes.\n•\tSmart Manufacturing and Machine Learning\n•\tIntensive Python Training\n•\tData Preprocessing\n•\tSupervised Learning for Classification\no\tSimple Linear Classification\no\tSupport Vector Machines\no\tDecision Trees\no\tArtificial Neural Network\no\tApplication Studies\n•\tSupervised Learning for Regression\no\tSupport Vector Regression\no\tArtificial Neural Network\no\tEnsemble Methods\no\tHybrid Modeling Methods\no\tApplication Studies\n•\tUnsupervised Learning for Knowledge Discovery\no\tDimensionality Reduction\no\tClustering\no\tApplication Studies\n•\tDynamic Data Learning\no\tRecurrent Neural Network\no\tLong Short-Term Memory Neural Network\no\tGated Recurrent Unit Neural Network\no\tSequence-to-Sequence Networks\no\tApplication Studies\n•\tGenerative AI\no\tSelf-supervised Learning\no\tVariational Autoencoders\no\tAttention and Transformer\no\tApplication Studies\n•\tReinforcement Learning\no\tActor-Critic (AC) Algorithms\no\tDeep Deterministic Policy Gradient Method Algorithm\no\tProximal Policy Optimization\no\tApplication Studies",
+  "books": "•\tJosé A. Romagnoli, Luis Briceño-Mena, Vidhyadhar Manee, AI in Chemical Engineering – Unlock the Power within Data, CRC Press, 2024\n•\tMagnus Ekman, Learning Deep Learning: Theory and Practice of Neural Networks, Computer Vision, Nlp, and Transformers Using Tensorflow, Addison-Wesley Professional, 2021\n•\tSebastian Raschka and Vahid Mirjalili, Python Machine Learning: Machine Learning and Deep Learning with Python, scikit-learn, and TensorFlow 2 Paperback – 12 December 2019",
+  "teaching_method": "講授",
+  "grading_policy": "■ 口頭報告   10  %\n■ 實作成品  90   % (4~5次)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系、化學工程與材料工程學系碩士班、化學工程與材料工程學系博士班、化學工程與材料工程學系工學博士班。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "serial_no": "34023",
+  "objectives": "本課程旨在介紹工程與科學領域常用的數值方法，協助學生理解並解決無解析解或難以以傳統方式求解的數學問題。課程內容涵蓋數值分析的基礎理論與實務應用，包含捨入與截斷誤差分析、方程式數值求解、最佳化方法、曲線擬合與插值、數值微分與積分等主題。課堂將以 Python 為主要工具，並搭配相關科學運算套件進行練習，以增進學生在資料運算與科學計算方面的能力。此外，本課程強調透過作業與期末專題培養學生實作能力，並訓練其獨立思考、問題分析與撰寫程式解題的能力。",
+  "content": "1. 課程介紹\n2. Python基礎語法教學\n3. 捨入與截斷誤差\n4. 求根方法\n5. 方程式求解\n6. 最佳化\n7. 曲線擬合與插值\n8. 數值微分\n9. 數值積分\n10. 常微分方程——初始值問題與邊界值問題\n11. 偏微分方程",
+  "books": "1. Paul Deitel & Harvey Deitel, Intro to Python for Computer Science and Data Science, Global Edition (2022)\n2. Robert Johansson, Numerical Python - Scientific Computing and Data Science Applications with Numpy, SciPy and Matplotlib, Apress (2024)\n3. Steven C. Chapra, Applied Numerical Methods with MATLAB for Engineers and Scientists. 4th Edition, McGraw-Hill Education (2018)\n4. Amos Gilat & Vish Subramaniam, Numerical Methods for Engineers and Scientists: An Introduction with Applications Using MATLAB, 3rd Edition, Wiley (2014)",
+  "teaching_method": "講授\n研討\n實習/實驗\n個別指導\n其他",
+  "grading_policy": "期中考: 20%、期末考: 20%、期末報告: 20%、作業(與小考): 40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。"
+    }
+  ]
+}

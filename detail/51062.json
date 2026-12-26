@@ -1,0 +1,18 @@
+{
+  "serial_no": "51062",
+  "objectives": "Signal integrity refers to the analysis and design of “chip-to-chip interconnect“. An interconnect consists of driver, channel, and receiver. In particular, the “channel“ includes packaging, printed circuit board (PCB), connectors and cables. The governing physical law in the channel part is Maxwell‘s equations, while transmission lines and S parameters are the essential tools to describe the channel. The primary job of an SI engineer is to ensure the signal going out of the driver can reach the receiver with acceptable quality. To that end, an SI engineer should be equipped with the following knowledge:\n(1) Driver circuit,\n(2) Transmission line and channel issues,\n(3) Receiver circuit,\n(4) Analysis techniques.\n\nIn this course, we will study (2) and (4) in detail, while (1) and (3) will also be discussed briefly. This course will have >=20 small homework. Students are not required to do all these homework to get an A in their final grade. However, if all homework are thoroughly completed, you will have a comprehensive understanding of SI, and will acquire the basic skills for being an SI engineer.",
+  "content": "DSP\n>> FFT/IFFT\n>> Convolution\n>> Signal Spectrum\n\nEye diagram\n>> Basics\n>> PDA\n>> StatEye\n\nEqualizer\n>> CTLE\n>> FFE\n>> DFE\n\nMulti-conductor line\n>> Tline theory\n>> Differential signaling\n>> Crosstalk\n>> Crosstalk reduction\n\nLine code\n>> 8b10b\n>> Scrambler\n\nEMC\n>> Intro (EMI EMS)\n>> RE measurement\n>> SA and QP\n>> Spread spectrum clock",
+  "books": "1. Stephen Hall and Howard Heck, Advanced Signal Integrity for High Speed Digital Designs, Wiley-IEEE Press, 2009. ( https://ieeexplore.ieee.org/book/5361024 )\n2. Clayton Paul, Introduction to Electromagnetic Compatibility, Wiley, 2005. ( https://onlinelibrary.wiley.com/doi/book/10.1002/0471758159 ) Both books can be downloaded if you are within NCU‘s ip.",
+  "teaching_method": "講授",
+  "grading_policy": "Homework 100％, which includes:\n(1) ~15 homework, each accounts for 8％ of final grade.\n(2) homework presentation: each week we will randomly select a few students to briefly describe their homework report in class. The report of the selected students will be displayed to the whole class, and I will ask some questions for the presenters regarding their results. If the selected students are absent, they will get 0 score for that homework.\n\nAlso note that the reports of all students of all homework will be open for every one in class to view, in the eeclass system.",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系、電機工程學系碩士班、電機工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊電機學院學士班。"
+    }
+  ]
+}

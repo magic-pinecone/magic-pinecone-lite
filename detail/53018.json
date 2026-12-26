@@ -1,0 +1,22 @@
+{
+  "serial_no": "53018",
+  "objectives": "使修課同學瞭解並熟悉數位訊號處理之基本原理與應用。",
+  "content": "1 數位訊號處理系統介紹\n2 離散時間訊號與系統\n3 離散時間訊號與系統\n4 連續時間訊號之取樣\n5 連續時間訊號之取樣\n6 離散傅立葉轉換\n7 離散傅立葉轉換\n8 期中考\n9 快速傅立葉轉換\n10 z-轉換\n11 z-轉換\n12 線性非時變系統的轉換分析\n13 線性非時變系統的轉換分析\n14 離散時間系統架構\n15 濾波器設計技巧\n16 期末考",
+  "books": "Discrete-time Signal Processing,” 3-rd Edition, by A.V. Oppenheim and R.W. Schafer, 2010",
+  "teaching_method": "講授",
+  "grading_policy": "Homework & Quizzes: 30%\nMidterm exam: 35%\nFinal exam: 35%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限通訊工程學系碩士班、通訊工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限碩士班、博士班。學院:限資訊電機學院。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限學士班。學院:限資訊電機學院。年級:限四年級。"
+    }
+  ]
+}

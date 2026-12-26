@@ -1,0 +1,14 @@
+{
+  "serial_no": "20003",
+  "objectives": "熟習資料庫之間的連結、資料匯入、彙整分析。",
+  "content": "資料庫簡介。\n資料倉儲簡介\nNCBI databases\nensembl biomart\nintroduction to SQL\nintroductoion to mysql and data import.\n專題實作I\n專題實作II\n專題實作III\n專題演示",
+  "books": "none",
+  "teaching_method": "實習/實驗\n個別指導",
+  "grading_policy": "Final project 100％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系系統生物與生物資訊碩士班、生醫科學與工程學系系統生物與生物資訊博士班。"
+    }
+  ]
+}

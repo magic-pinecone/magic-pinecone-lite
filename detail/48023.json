@@ -1,0 +1,26 @@
+{
+  "serial_no": "48023",
+  "objectives": "課程目標是為您提供（i）瞭解美國和國際證券市場的投資領域；（ii）瞭解各種投資工具的估值，包括普通股、債券、期權和期貨；（iii）證券價格的經驗行為和有效市場假設；（iv）資產定價理論；以及（v）投資組合管理的分析技能。",
+  "content": "課堂上說明",
+  "books": "Investments, 13th Edition\nISBN10: 1264412665 | ISBN13: 9781264412662\nBy Zvi Bodie, Alex Kane and Alan Marcus\n© 2024",
+  "teaching_method": "講授\n研討\n\n個別指導",
+  "grading_policy": "1.\tAttendance and participation (出席及上課發言)\n20％\n2.\tGroup reports and presentations (分組報告)\n30％\n3.\tMid-Term Exam (期中測驗) 25％\n4.\tFinal Exam (期末測驗) 25％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限財務金融學系碩士班。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限數學系碩士班、財務金融學系碩士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限碩士班。學院:限管理學院。"
+    },
+    {
+      "priority": 4,
+      "rule": "學制:限學士班。年級:限四年級。指定課程:必須擋修FM3017。"
+    }
+  ]
+}

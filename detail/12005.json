@@ -1,0 +1,22 @@
+{
+  "serial_no": "12005",
+  "objectives": "這門課程旨在介紹從殖民歷史脈絡探討現代性的批判性研究途徑。課程目標是培養學生具備批判性知識與分析能力：1) 檢視（英美歐）現代性如何被建構為全人類歷史進步的普世目的論（teleology）；2) 培養去殖民視角，透過我們的社會實踐、政治理念、經濟生活與文化表現，重新思考我們在受媒介化的日常生活中，與現代性之殖民形構之間的歷史關係。這門入門課程能讓學生理解非英語社會中「英文系」發展的歷史條件，並為學生在本系從事批判英語系研究，奠定必備的知識與能力基礎。",
+  "content": "在整個學期中，學生將閱讀不同歷史時期、也以不同的社會視角，來探討處理殖民主義的文學與文化文本。學生也將閱讀並審視殖民現代性形構相關的文化理論，並將這些理論應用於文本分析中。學生應在課前完成指定閱讀，以利上課的分組討論。",
+  "books": "A compiled course reader will be available.",
+  "teaching_method": "講授\n研討\n\n其他",
+  "grading_policy": "Attendance and Participation 20 %\nOral Presentation 15%\nMidterm Exam 35%\nFinal Project 30 %",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限英美語文學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限英美語文學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-英美語文學系、雙主修-英美語文學系。"
+    }
+  ]
+}

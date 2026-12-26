@@ -1,0 +1,14 @@
+{
+  "serial_no": "32027",
+  "objectives": "了解水利工程設計所需之水文及水力原理及計算方法",
+  "content": "1. 定量水文學\n2. 工程機率\n3. 水庫及集水區\n4. 大壩及水工結構物\n5. 明渠處\n6. 管流設計",
+  "books": "\"Water Resources Engineering, by Linsley, Franzizi, 4th ed.\"",
+  "teaching_method": "講授",
+  "grading_policy": "作業30%\n期中考30%\n期末報告40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系。年級:限三年級、四年級。"
+    }
+  ]
+}

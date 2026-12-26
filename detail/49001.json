@@ -1,0 +1,14 @@
+{
+  "serial_no": "49001",
+  "objectives": "介紹審計研究的架構與議題，培養學生分析學術論文、發展研究議題與撰寫學術論文之能力",
+  "content": "(暫定，可能依實際進度調整)\n1. 審計實證研究架構\n2. 審計公費\n3. 會計師特性\n4. 會計師個人特質\n5. 非審計服務",
+  "books": "課堂上說明",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "100",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限會計研究所碩士班。年級:限一年級。"
+    }
+  ]
+}

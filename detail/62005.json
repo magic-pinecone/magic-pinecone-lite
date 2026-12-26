@@ -1,0 +1,22 @@
+{
+  "serial_no": "62005",
+  "objectives": "Let students learn the skills of solving PDEs and their physical applications",
+  "content": "“Fourier Series, Integrals, and Transforms\nspecial functions\nPartial Differential Equations“",
+  "books": "“Advanced Engineering Mathematics, by Erwin Kreyszig, 10th edition, 1999, John Wiley ＆ Sons, Inc.“",
+  "teaching_method": "講授",
+  "grading_policy": "Homework: 25％\nQuiz: 25％\nMidterm: 25％\nFinal: 25％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限地球科學學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限地球科學學系。年級:限非二年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限地球科學學院學士班。"
+    }
+  ]
+}

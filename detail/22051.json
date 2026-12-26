@@ -1,0 +1,18 @@
+{
+  "serial_no": "22051",
+  "objectives": "This is a basic graduate course in statistical physics. Emphasis will be placed on the foundational ideas and basic theoretical skills in statistical mechanics.",
+  "content": "•\tReview of Thermodynamics and Applications\n•\tFoundations of Equilibrium Statistical Mechanics\n•\tMicrocanonical Ensemble\n•\tCanonical Ensemble\n•\tGrand Canonical Ensemble\n•\tBasic Principles of Quantum Statistical Mechanics\n•\tTheory of Ideal Gases\n•\tIdeal Fermi system\n•\tIdeal Bose system",
+  "books": "\tStatistical Mechanics (4th Edition) by R. K. Pathria and Paul D. Beale (Academic Press, 2021) https://www.sciencedirect.com/book/9780081026922/statistical-mechanics\n\tStatistical Mechanics (2nd edition) by Kerson Huang (Wiley 1987)\n\tLectures on Statistical Physics by Prof. David Tong (Cambridge U.)\n\tA Modern Course in Statistical Physics (3rd edition) by L.E. Reichl (Wiley-VCH 2009)",
+  "teaching_method": "講授",
+  "grading_policy": "HW: 20% ;   Midterm Exam: 40%;  Final Exam:        40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限物理學系碩士班、物理學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限物理學系、理學院學士班。年級:限四年級。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "serial_no": "22025",
+  "objectives": "了解物理的基本原理和定律\n熟悉理論推導與應⽤計算\n培養學習進階物理的能⼒",
+  "content": "Thermodynamics\nElectromagnetism\nModern physics",
+  "books": "University Physics\nHarris Benson",
+  "teaching_method": "講授",
+  "grading_policy": "to be announced in the class",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系、化學學系。年級:限一年級。"
+    }
+  ]
+}

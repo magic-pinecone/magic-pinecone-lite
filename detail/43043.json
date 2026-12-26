@@ -1,0 +1,18 @@
+{
+  "serial_no": "43043",
+  "objectives": "本課程將介紹人工智慧與機械學習的發展與演進，並完整的介紹目前人工智慧與機械學習的相關技術，內容完整地介紹了訓練模型與演算法，包含了在實際問題的應用，並且深入探討機器學習的深層化和結構化。",
+  "content": "1. Introduction to artificial intelligence\n\n2. What is machine learning\n\n3. Classification (1)\n\n4. Introduction to deep learning\n\n5. Gradient decent and Back propagation\n\n6. Convolution neural network\n\n7. Recurrent neural network\n\n8. Matrix factorization and Autoencoder\n\n9. Introduction to reinforcement learning\n\n10. Actor-, critic-, actor-critic-based learning\n\n11. Introduction to generative adversarial network",
+  "books": "“Artificial Intelligence: Structures and Strategies for Complex Problem Solving,” G. Luger, Addison-Wesley, 2015“",
+  "teaching_method": "講授",
+  "grading_policy": "“出席10％\n期中考30％\n期末考30％\n作業30％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士在職專班。系所:限資訊管理學系碩士在職專班。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限碩士在職專班。系所:限資訊管理學系碩士在職專班。"
+    }
+  ]
+}

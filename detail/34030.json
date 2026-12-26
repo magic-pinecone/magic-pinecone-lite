@@ -1,0 +1,14 @@
+{
+  "serial_no": "34030",
+  "objectives": "統整化材專業能力。",
+  "content": "程序設計與專案管理。",
+  "books": "化工程序設計概論，呂維明等，高立圖書。",
+  "teaching_method": "實習/實驗\n個別指導",
+  "grading_policy": "書面與口頭報告 80％ 團隊合作 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系。"
+    }
+  ]
+}

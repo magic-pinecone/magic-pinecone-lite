@@ -1,0 +1,14 @@
+{
+  "serial_no": "51053",
+  "objectives": "使初學者熟悉微波積體電路基礎理論，包括使用S- parameters與信號流程圖分析電晶體之基本特徵參數如fT與fmax，並延伸至各種元件模型、增益定義、雜訊指數與穩定度分析。接下來以前述基本知識設計低雜訊放大器、振盪器、混頻器與功率放大器之關鍵元件。",
+  "content": "1.\t微波電路簡介 - 包括傳輸線理論\n2.\tS- parameters、電晶體模型與信號流程圖\n3.\t增益定義、雜訊指數、與穩定度分析\n4.\t微波放大器設計\n5.\t振盪器設計\n6.\t混頻器設計\n7.     功率放大器設計",
+  "books": "1.Reinhold Ludwig:  RF Circuit Design: Theory ＆ Applications (2nd Second Edition)\n2. 微波積體電路設計 第9 到12章",
+  "teaching_method": "講授",
+  "grading_policy": "期中考 50％\n期末考 50％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。學院:限資訊電機學院。系所:限電機工程學系碩士班、電機工程學系博士班。"
+    }
+  ]
+}

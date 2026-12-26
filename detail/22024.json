@@ -1,0 +1,18 @@
+{
+  "serial_no": "22024",
+  "objectives": "了解物理的基本原理和定律 熟悉理論推導與應用 培養學習進階物理的能力",
+  "content": "電磁學\n光學\n近代物理",
+  "books": "Essential University Physics Vol. 2，R. Wolfson著 (Pearson Education, Inc.)",
+  "teaching_method": "講授\n研討\n\n個別指導",
+  "grading_policy": "習題繳交佔總成績30%、期中考試30%、期末考試35%，學習態度5%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系、化學學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限數學系、化學學系。年級:限非一年級。"
+    }
+  ]
+}

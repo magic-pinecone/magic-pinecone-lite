@@ -1,0 +1,18 @@
+{
+  "serial_no": "21045",
+  "objectives": "本課程延續「微分幾何 I」，以黎曼幾何為主軸。首先從古典曲線理論出發，引入聯絡與曲率的概念，接著介紹黎曼度量、測地線與完備性，再進一步探討曲率、子流形與曲面。透過變分公式與 Jacobi 場，建立全局比較定理的基礎。課程最後介紹 Hodge 理論，說明如何利用黎曼度量，為每個 de Rham 上同調類選取典範代表元。\n\n學生應具備下列先備知識：切空間與微分、子流形、向量場與流、張量場、微分形式、定向、Stokes 定理，以及 de Rham 上同調。本課程不再重複講授這些主題。熟悉 Lie 群與常微分方程將有助於學習。",
+  "content": "1. 計算空間曲線的曲率與撓率，並說明Frenet方程如何在相差一個剛體運動的意義下唯一決定曲線。\n2. 推導Levi–Civita聯絡，計算平行移動與測地線，並運用Gauss引理與Hopf-Rinow定理。\n3. 利用局部座標或移動標架，計算截面曲率、Ricci曲率與純量曲率。\n4. 區分內在曲率與外在曲率，推導Gauss與Codazzi方程，並應用局部及全局Gauss-Bonnet定理。\n5. 推導變分公式，運用Jacobi場與指標形式，並證明及應用課堂所介紹版本的Rauch比較定理、Bonnet-Myers定理與Cartan-Hadamard定理。\n6. 運用Hodge星算子、形式伴隨算子與Hodge拉普拉斯算子，並在閉定向黎曼流形上應用調和代表元與Poincare對偶。",
+  "books": "教科書: 自製投影片\n參考書: 1. Introduction to Riemannian Manifolds, 2nd ed., GTM 176, Springer, 2018, by John M. Lee\n2. , Differential Geometry: Connections, Curvature, and Characteristic Classes, GTM 275, Springer, 2017, by Loring W. Tu",
+  "teaching_method": "講授",
+  "grading_policy": "作業或小考：20% + 課堂參與：20% + 期中考 : 30% + 期末考或期末報告 : 30%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系碩士班、數學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限數學系。年級:限三年級、四年級。"
+    }
+  ]
+}

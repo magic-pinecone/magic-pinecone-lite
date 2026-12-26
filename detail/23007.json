@@ -1,0 +1,38 @@
+{
+  "serial_no": "23007",
+  "objectives": "建立學生分析化學專業知識，了解分析化學的問題與提出可能的解決方案",
+  "content": "1. 簡介分離技術\n2. 氣象層析\n3. 電化學簡介\n4. 電位測定法\n5. 氧化還原滴定\n6. 電分析技術\n7. 光譜分析簡介\n8. 光譜分析的應用\n9. 原子吸收光譜",
+  "books": "Textbook: “Quantitative Chemical Analysis” by Daniel C. Harris (9th ed.) 2016.“ Reference: “Fundamental Analytical Chemistry” by Skoog, West and Holler, (10th ed.) 2022.“",
+  "teaching_method": "講授",
+  "grading_policy": "1. Term Exams (60％). This class has 3 term exams (20％ for each exam). 2. Final Exam (30％). 3. Attendance (10％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限輔系-化學學系、雙主修-化學學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限理學院學士班。年級:限非一年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限領域專長-永續環境化學。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限學分學程-生科職涯。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限學分學程-前瞻半導體。"
+    }
+  ]
+}

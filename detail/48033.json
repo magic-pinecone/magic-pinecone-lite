@@ -1,0 +1,18 @@
+{
+  "serial_no": "48033",
+  "objectives": "This course covers some time-series econometric topics that have been widely used in applied econometric research, particularly in applied macroeconomics and finance.  It provides students with hands-on necessary tools to read research articles in their fields and to conduct empirical research of their own. These tools include ARMA models, Vector Autoregression (VAR) models, processes with unit roots, and models with nonlinearity. A balance will be maintained between the theoretical analysis and real applications.",
+  "content": "Stationary Time Series Models (ARMA Models)\nNon-Stationary Time Series Models / Unit Roots\nMultivariate Time Series Models (VAR Models)\nGVAR Models\nFactor Models\nCointegration\nVolatility Models (GARCH Models) (optional)",
+  "books": "1) Walter Enders, Applied Economic Time Series, 4th Edition, Wiley, 2014\n2) Hamilton, J.D. (1994). Time Series Analysis, Princeton: Princeton University Press.\n3) Tsay, R.S. (2010). Analysis of Financial Time Series, 3rd edition, Wiley.\n4) Tsay, R.S. (2013). Multivariate Time Series Analysis: With R and Financial Applications, Wiley.\n5) Cochrane, J (2005). Time Series for Macroeconomics and Finance. (Available from Cochrane‘s website at University of Chicago)",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "Problem sets (10％)\nExam (50％) open-book open-note exam\nOral presentation (40％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限財務金融學系博士班。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限財務金融學系博士班。"
+    }
+  ]
+}

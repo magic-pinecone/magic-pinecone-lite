@@ -1,0 +1,22 @@
+{
+  "serial_no": "34006",
+  "objectives": "學員將學習物理化學中量子力學、原子結構及鍵結、光譜學及統計熱力學等題目。",
+  "content": "1) 量子力學\n2) 原子結構\n3) 化學鍵結\n4) 光譜學\n5) 統計熱力學",
+  "books": "N/A",
+  "teaching_method": "講授",
+  "grading_policy": "30％ 隨堂小考\n10％ 作業\n30％ 期中考\n30％ 期末考",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學工程與材料工程學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "serial_no": "53021",
+  "objectives": "本課程之主要目標在於介紹次世代多重輸入多重輸出（MIMO）無線通訊技術，涵蓋其基本概念、核心技術以及 MIMO 系統之收發機訊號處理。此外，課程將結合電腦模擬，協助學生深入理解 MIMO 系統之設計方法與效能評估。完成本課程後，學生應具備處理 MIMO 無線通訊系統設計相關問題之能力。",
+  "content": "週次\t內容\t備註\n1\tIntroduction\n2\tWireless Fading Channels\n3\tDiversity Techniques\n4\tCapacity of Wireless Channels\n5\tCapacity of Wireless Channels\n6\tSpace-Time Coding/ Spatial Multiplexing ＆ Receiver Designs\n7\tSpace-Time Coding/ Spatial Multiplexing ＆ Receiver Designs\n8\tSpace-Time Coding/ Spatial Multiplexing ＆ Receiver Designs\n9\tMultiuser MIMO Communications\n10\tMultiuser MIMO Communications\n11\tMassive MIMO\n12\tMassive MIMO\n13\t期中考\n14\tProject Presentation\n15\tProject Presentation\n16    Special Topics on MIMO Applications",
+  "books": "教科書(英文)：David Tse and Pramod Viswanath, Fundamentals of Wireless Communication, Cambridge University Press, 2005.\n輔助教材：軟體 Powerpoint、Matlab；硬體 Notebook\n上課方式：投影片；板書",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "•\t期中考         40 ％\n•\t作業、小考     30 ％\n•\t專題報告     30 ％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限通訊工程學系碩士班、通訊工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限通訊工程學系。年級:限四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限人工智慧國際碩士學位學程。"
+    }
+  ]
+}

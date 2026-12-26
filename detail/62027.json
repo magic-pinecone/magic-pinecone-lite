@@ -1,0 +1,22 @@
+{
+  "serial_no": "62027",
+  "objectives": "1. 使沒有流體力學背景之同學迅速建立初級至中等之流體力學概念\n2. 以淺顯易懂之教學方式，建立同學對於流體力學基本觀念之直覺",
+  "content": "本課程將從基本流體力學現象開始解起，內容包括流體運動、流體傳輸、不可壓縮效應、動量傳輸、因次分析、基礎流體力學實驗簡介以及基礎計算流體力學簡介",
+  "books": "講義\n環境流體力學\n\n* 作者：朱佳仁/著\n* 出版社：科技圖書\n* 出版日期：2003年06月05日\n* 語言：繁體中文 ISBN：9576553636",
+  "teaching_method": "講授",
+  "grading_policy": "Assignments  10％\nExams  60％\nClass Participation 30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限地球科學學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限地球科學學院學士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限非地球科學學系。"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "serial_no": "51009",
+  "objectives": "於開學第一堂課說明。",
+  "content": "於開學第一堂課說明。",
+  "books": "Fundamentals of Engineering Electromagnetics\n作者：David K. Cheng",
+  "teaching_method": "講授",
+  "grading_policy": "期中考 50%\n期末考 50%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系。年級:限二年級。班別:限B。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限電機工程學系。年級:限三年級、四年級、五年級、六年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "學院:限資訊電機學院。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限輔系-電機工程學系、雙主修-電機工程學系。"
+    },
+    {
+      "priority": 5,
+      "rule": "學院:限非資訊電機學院。"
+    },
+    {
+      "priority": 6,
+      "rule": "身份:限申請校學士。"
+    },
+    {
+      "priority": 6,
+      "rule": "系所:限學分學程-半導體。"
+    }
+  ]
+}

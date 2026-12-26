@@ -1,0 +1,18 @@
+{
+  "serial_no": "39004",
+  "objectives": "本課程目標為介紹X光繞射與結晶學之基本概念，此外並將介紹X光繞射在材料分析上之應用，除了引導同學對X光繞射物理與應用有初步的概念外、亦讓同學對其在產業界的應用有所瞭解。",
+  "content": "1. X光基本物理\n\n2. 結晶學簡介\n\n3. X光繞射基本概念\n\n4. X光繞射之實驗方法\n\n5. X光繞射之基本應用",
+  "books": "Elements of X-ray Diffraction, Cullity ＆ Stock 3rd ed. (Prentice Hall)",
+  "teaching_method": "講授",
+  "grading_policy": "出席/課堂表現: 10％\n期中考1: 30％\n期中考2: 30％\n期末報告: 30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限材料科學與工程研究所碩士班、材料科學與工程研究所博士班、材料科學與工程研究所工學博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限非材料科學與工程研究所碩士班。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "serial_no": "32023",
+  "objectives": "藉由實驗操作瞭解工程量測之理論基礎",
+  "content": "期中考以前：流力實驗\n期中考以後：材料實驗",
+  "books": "自編教材",
+  "teaching_method": "講授",
+  "grading_policy": "\"1. Laboratory Report 50%\n2. Final Exam 50%\"",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系。年級:限二年級。班別:限B。學號:限單號。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。"
+    }
+  ]
+}

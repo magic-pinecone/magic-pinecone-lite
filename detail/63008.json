@@ -1,0 +1,18 @@
+{
+  "serial_no": "63008",
+  "objectives": "此課程講授的是基本的線性代數, 主要目的除了建立必要的基礎外, 重要的是與各種科學應用的連結.",
+  "content": "1. Systems of linear equations and matrices.\n\n2. Determinants.\n\n3. Euclidean vector spaces.\n\n4. General vector spaces.\n\n5. Eigenvalues and Eigenvectors.\n\n6. Inner product spaces.\n\n7. Diagonalization\n\n8. General linear transformations.",
+  "books": "Elementary Linear Algebra\nAuthors: Howard Anton, Chris Rorres, and Anton Kaul\nVerson : Twelfth edition",
+  "teaching_method": "講授",
+  "grading_policy": "考試(100％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "指定課程:必須先修MA1003。"
+    },
+    {
+      "priority": 1,
+      "rule": "指定課程:必須先修MA1004。"
+    }
+  ]
+}

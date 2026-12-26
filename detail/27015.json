@@ -1,0 +1,14 @@
+{
+  "serial_no": "27015",
+  "objectives": "本課程旨在提供關於腦刺激及其在認知神經科學領域應用之進階知識。課程以前備的非侵入式腦刺激技術及其治療應用相關知識為基礎，重點探討腦刺激的當前研究、進階機制、方法學考量，以及在認知領域的應用。",
+  "content": "“The course will focus on advanced theoretical, methodological, and research topics in brain stimulation and cognitive neuroscience.\nTopics include:\n● Advanced mechanisms and principles of brain stimulation\n● TMS, tDCS, tACS, and emerging non-invasive brain stimulation techniques\n● Neural mechanisms, cortical excitability, and neuroplasticity\n● State-dependent and individual-specific effects of brain stimulation\n● Brain stimulation and cognitive functions, including attention, perception, memory, decision-making, and motor control\n● Brain stimulation and neural oscillations\n● Integration of brain stimulation with electrophysiological methods, including EEG\n● Experimental design and methodological considerations in brain stimulation research\n● Sham stimulation, control conditions, randomization, and blinding\n● Behavioral and neurophysiological measures of stimulation effects\n● Critical evaluation of scientific evidence, reproducibility, and limitations in brain stimulation research\n● Ethical considerations in cognitive and clinical brain stimulation research\n● Current developments and future directions in neuromodulation and cognitive neuroscience\n● Independent research topics based on academic interests",
+  "books": "指定閱讀",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "針對上述課程內容相關的研究進行討論與評論，將構成此課程評分的基礎。",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學院:限生醫理工學院。系所:限認知神經科學研究所碩士班、認知神經科學研究所博士班、跨領域神經科學博士學位學程(台灣聯合大學系統)、跨領域神經科學國際研究生博士學位學程。"
+    }
+  ]
+}

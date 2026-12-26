@@ -1,0 +1,18 @@
+{
+  "serial_no": "44016",
+  "objectives": "This course is an advanced introduction to microeconomic theory, split into two distinct modules. The first module covers the foundations of consumer choice and decision-making under uncertainty. The second module provides a comprehensive introduction to game theory, moving from static games of complete information to dynamic games and incomplete information. The course emphasizes intuition and application over abstract proofs, aiming to build a solid toolkit for applied economic research.",
+  "content": "This course introduces students to the fundamentals of microeconomic analysis and enable students’ application of economic tools in understanding and analyzing different economic problems. The slides of the lecture will be provided. The lectures will cover primarily the theoretical material and examples to illustrate key concepts. Participation and questions are encouraged",
+  "books": "1. Jehle, G. A., & Reny, P. J. (2011). Advanced Microeconomic Theory (3rd ed.). Prentice Hall.\n2. Tadelis, S. (2013). Game Theory: An Introduction. Princeton University Press.\n\nWe will study chapter 1 and a small part of chapter 2 from the first book to cover the consumer theory. Then we switch to the second book to study game theory.\n\nOther recommended readings:\n1. Mas-Colell, A., Whinston, M. D., & Green, J. R. (1995). Microeconomic theory. New York: Oxford University Press. Also known as MWG. Very solid.\n2. Rubinstein, A. Lecture notes in microeconomic theory: the economic agent (see the author’s website). Good for the first module.\n3. Levin, J. Lecture notes in microeconomic theory (see the author’s website). There are two parts of the lecture notes. One is good for the first module, and the other is good for the second module. Highly recommend!\n4. Gibbons, R. S. (1992). Game theory for applied economists. Princeton University Press. Good for the examples for our game theory part.",
+  "teaching_method": "講授",
+  "grading_policy": "Quiz: 30%, the best three scores out of four (or five) quizzes will be chosen.\nMidterm Exam (End of Part I): 30%\nFinal Exam (End of Part II): 40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限經濟學系碩士班。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限經濟學系碩士班。"
+    }
+  ]
+}

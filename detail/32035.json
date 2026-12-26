@@ -1,0 +1,26 @@
+{
+  "serial_no": "32035",
+  "objectives": "台灣約有四分之三的國土面積屬於山坡地範圍，由於平原地區開發已達飽和，往山坡地發展已成為不可避免的趨勢。為了讓山坡地的開發利用達到安全及永續利用的目標，做好水土保持的工作是一門重要的課題。本課程提供學習者瞭解水土保持的農藝、植生與工程方法的三大方法，並且瞭解水土保持與生態環境、水土資源的相關性。",
+  "content": "1.水土資源概論\n2.水土保持相關法規介紹\n3.沖蝕概論、流失量估算公式及應用\n4.土石流發生機制及防治工法\n5.邊坡穩定及崩塌地調查與處理\n6.集水區經營與治理\n7.生態工程與水土保持\n8.水土保持技術規範介紹\n8.植生工程概論\n1. Introduction to Soil and Water Resources\n2. Introduction to Soil and Water Conservation Regulations\n3. Introduction to Erosion, Loss Estimation Formulas, and Their Applications\n4. Mechanisms of Debris Flows and Prevention Methods\n5. Slope Stability and Collapse Investigation and Treatment\n6. Watershed Management and Management\n7. Ecological Engineering and Soil and Water Conservation\n8. Introduction to Soil and Water Conservation Technical Specifications\n8. Introduction to Vegetation Engineering",
+  "books": "1. 中華水土保持學會(2006)，“水土保持手冊”，\n2. 行政院農業委員會(2003)，“水土保持技術規範”。\n3. 吳嘉俊、盧光輝、林俐玲編著(1996)，“土壤流失量估算手冊”。\n4. 自編教材",
+  "teaching_method": "講授\n\n其他",
+  "grading_policy": "期中報告，35％\n期末考，35％\n作業，20％\n出席率，10％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系。年級:限四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限土木工程學系。年級:限三年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限碩士班。系所:限土木工程學系。"
+    },
+    {
+      "priority": 5,
+      "rule": "學制:限學士班。學院:限工學院。年級:限三年級、四年級。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "serial_no": "51045",
+  "objectives": "應屆畢業生研究成果發表",
+  "content": "應屆畢業生進行研究成果報告，內容包括研究背景與目的、研究方法、實驗結果與分析、研究貢獻及未來展望，並透過提問與討論，提升學生之學術表達、研究分析及專業溝通能力。",
+  "books": "N/A",
+  "teaching_method": "研討",
+  "grading_policy": "100%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系碩士班、電機工程學系博士班。"
+    }
+  ]
+}

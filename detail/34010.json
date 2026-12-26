@@ -1,0 +1,9 @@
+{
+  "serial_no": "34010",
+  "objectives": "1. 使學生了解X光之性質及其基本儀器構造與應用。\n2. 使學生了解材料基本晶體結構。\n3. 使學生了解X光繞射理論及繞射方法。\n4. 使學生獲得X光結晶繞射分析之技術。",
+  "content": "Properties of X-Rays\nGeometry of Crystals\nX-Ray Diffraction Theory\nReciprocal lattice and diffraction\nDiffraction methods\nApplications of X-Ray Diffraction",
+  "books": "課程用書：\n“Elements of X-Ray Diffraction”, B. D. Cullity and S. R. Stock, (3rd edition, 2001), Prentice-Hall Inc.\n\n參考書籍：\n1. “X光繞射原理與材料結構分析”，(1993)，許樹恩、吳泰伯編著，中國材料科學學會發行。\n2. “晶體之結構與性質”，(1989)，余樹楨著，渤海堂文化公司印行。",
+  "teaching_method": "講授\n研討\n實習/實驗\n\n其他",
+  "grading_policy": "1. X-ray Lab.\n2. 期中考\n3. 出席率\n4. 期末考",
+  "distribution_conditions": []
+}

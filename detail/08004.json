@@ -1,0 +1,18 @@
+{
+  "serial_no": "08004",
+  "objectives": "TBD",
+  "content": "TBD",
+  "books": "TBD",
+  "teaching_method": "其他",
+  "grading_policy": "TBD",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系。年級:限一年級。班別:限B。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限數學系。"
+    }
+  ]
+}

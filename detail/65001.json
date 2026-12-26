@@ -1,0 +1,14 @@
+{
+  "serial_no": "65001",
+  "objectives": "培養學生獨立完成研究計畫書",
+  "content": "研究計畫結構\n確認研究目的\n整理文獻\n研究方法\n結果與討論",
+  "books": "無",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "出席 20％\n作業 20%\n報告 60％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限學士班。學院:限地球科學學院。系所:限地球科學學院學士班。年級:限二年級。"
+    }
+  ]
+}

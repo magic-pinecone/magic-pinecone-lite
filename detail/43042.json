@@ -1,0 +1,18 @@
+{
+  "serial_no": "43042",
+  "objectives": "電子商務資訊管理（IMA019）是一門資訊管理領域重要課程，旨在探討如何運用新型能技術與管理策略於獲取、存儲和傳遞資訊以支持現代組織內部運營和決策制定。",
+  "content": "0",
+  "books": "0",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "課堂參與 (Attendance, Participation)\t40％\n企業經營模擬競賽\n(Decision Making Simulation System)\t15％\n研究報告(Group Case Presentations)\t30％\n期末考(Final Exam)\t15％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊管理學系碩士在職專班。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊管理學系碩士在職專班。"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "serial_no": "25012",
+  "objectives": "This course aims to develop students' skills in R programming, statistical modeling, and data analysis. Through hands-on programming, simulation studies, and real-world data analysis, students will develop the ability to process data, implement statistical methods, evaluate models, and independently conduct statistical research.",
+  "content": "Introduction to R\nData Structures and Programming\nData Manipulation and Visualization\nRandom Number Generation\nMonte Carlo Simulation\nResampling Methods\nNumerical Optimization\nRegression Analysis\nStatistical Learning and Model Evaluation",
+  "books": "Instructor-prepared course materials.\n\nReferences:\n1. Wickham, H., Çetinkaya-Rundel, M. and Grolemund, G. (2023). R for Data Science, 2nd ed., O’Reilly Media.\n2. James, G., Witten, D., Hastie, T. and Tibshirani, R. (2021). An Introduction to Statistical Learning: with Applications in R, 2nd ed., Springer.",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "Midterm programming exam: 30%\nIn-class homework presentations: 30%\nFinal project: 40%",
+  "distribution_conditions": []
+}

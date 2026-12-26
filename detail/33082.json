@@ -1,0 +1,14 @@
+{
+  "serial_no": "33082",
+  "objectives": "I. 基礎知識： 建立對微系統技術的全面認識，並理解其在現代產業中跨領域整合的重要性。\nII. 製造技術： 介紹微機電系統（MEMS）與微流體平台所使用的先進微製造方法及材料。\nIII. 物理原理： 分析微尺度物理現象所特有的尺度律及其理論基礎。\nIV. 設計與應用： 培養微系統設計與整合能力，以應用於工業、生醫及其他新興領域。",
+  "content": "第 1–2 週：課程介紹與基礎知識\n第 3–14 週：矽基與高分子材料微製造技術\n第 6 週：第一次考試\n第 8–14 週：微系統設計理論與應用\n第 14 週：第二次考試\n第 15–16 週：期末報告與口頭簡報",
+  "books": "Lecture notes - Can be download from ee-class\nJournal papers -download from journal website or ee-class\n(Reference) Free e-Textbooks -downloadable from library",
+  "teaching_method": "講授",
+  "grading_policy": "Exam I & II. 50％\nFinal Report and Presentation. 40％\nClass participation: 10％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士在職專班。學院:限工學院。系所:限機械工程學系碩士在職專班。"
+    }
+  ]
+}

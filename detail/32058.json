@@ -1,0 +1,9 @@
+{
+  "serial_no": "32058",
+  "objectives": "學習「有限元素法」之理論及相關電腦程式之執行",
+  "content": "1. 有限元素誤差分析\n2. 結構構件元素\n3. 暫態分析方法\n4. 矩陣系統求解分析",
+  "books": "\"1. An Introduction to the Finite Element Method, J.N. Reddy\n2. The Finite Element Method, Zienkiewicz and Taylor\"",
+  "teaching_method": "講授",
+  "grading_policy": "作業及紙筆測驗(100%)",
+  "distribution_conditions": []
+}

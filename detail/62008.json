@@ -1,0 +1,14 @@
+{
+  "serial_no": "62008",
+  "objectives": "教育學生應用C語言於科學研究，達到能編輯約一百行C語言程式。",
+  "content": "“本課程是針對C的初學者而設計的，從最基本的套裝C語言軟體的配置、操作、C語言入門解說，到基本C語言的詳解，包含C的資料、變數型別、流程控制、函式與巨集、指位器與陣列等，都一一舉例說明，依序漸進，到掌握C語言的精神，進而發揮出C強大的功能。學生成績計算以隨堂考試與作業為主，預計六至八小主題，無期中、期末考。\n\nC Language Programming\n\nChapter 1:\n\n What is a computer and what is computer organization and architecture?\n\n Why computer can work “computer languages”?\n\n Machine language, assembly language, and high-level languages\n\n A typical C environment\n\n Student’s programming environment (using TC, BC, GC, CC, Microsoft C, Virtual C)“",
+  "books": "“參 考 書：1. C語言實務，施威銘\n2. Turbo C 程式庫參考手冊“",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "“出席率 (20％), 隨堂考試與作業 (80％).“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學院:限地球科學學院。年級:限二年級、三年級、四年級。"
+    }
+  ]
+}

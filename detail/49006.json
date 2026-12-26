@@ -1,0 +1,14 @@
+{
+  "serial_no": "49006",
+  "objectives": "SAP 成本控制模組/ 專案管理WBS\n對SAP 成本控制模組及專案管理的WBS能了解其功能與應用",
+  "content": "Day 1 : SAP 成本控制模組(CO: Controlling)簡介\nDay 2 : SAP CO 成本中心功能介紹\nDay 3 : SAP CO 利潤中心功能介紹\nDay 4 : SAP CO 內部訂單(預算控管)功能介紹\nDay 5: SAP CO 產品成本規劃功能介紹\nDay 6. 工單管理及生產成本功能介紹\nDay 7. 物料帳(月加權實際成本) ＆ 專案管理的 WBS 功能介紹\nDay 8. SAP CO 獲利分析功能介紹\nDay 9 月結作業",
+  "books": "自編教材",
+  "teaching_method": "講授",
+  "grading_policy": "Class Participation (出席率) : 30％\nHands-on practice (上機練習):40％\nFinal Test (期末考): 30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限會計研究所企業資源規劃會計碩士在職專班。"
+    }
+  ]
+}

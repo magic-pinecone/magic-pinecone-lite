@@ -1,0 +1,14 @@
+{
+  "serial_no": "62015",
+  "objectives": "使同學具備獨立於野外現地觀察取得地質觀測資料與數據的能力，室內課程進行相關調查所需的理論基礎，搭配實習課程進行實地演練操作。",
+  "content": "野外地質基礎、基本設備操作\n野外岩石觀察\n野外構造觀察\n地下地質資料收集分析\n遙測應用\n綜合解釋與地質圖製作",
+  "books": "Coe, A.L., Argles, T.W., Rothery, D.A., Spicer, R.A. (2010) Geological Field Techniques. Wiley-Blackwell, 232 pp\nMcClay, K. (1987) The Mapping of Geological Structures. John Wiley & Sons, 161 pp.\nThorpe, R. & Brown, G. (1985) The Field Description of Igneous Rocks. John Wiley & Sons, 154 pp.\nTucker, M. E, (2003) Sedimentary Rocks in the Field (3rd edition). John Wiley & Sons, 234 pp.",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "期中考40 %\n期末考40 %\n作業20 % (預計)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "指定課程:必須同修(含先修)GP3015。"
+    }
+  ]
+}

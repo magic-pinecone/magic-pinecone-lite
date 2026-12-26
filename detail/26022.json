@@ -1,0 +1,22 @@
+{
+  "serial_no": "26022",
+  "objectives": "了解光與物質的交互作用、雷射發展史、共振腔、高斯光束、模態、雷射的應用。",
+  "content": "課程大綱\n1.雷射發展史\n2.模態\n3.光與物質的交互作用\n4.雷射特性(巨量反轉、臨界值)\n5.共振腔\n6.不同種類的雷射\n7.雷射的應用",
+  "books": "Marc Eichhorn, Laser Physics-From Principles to Practical Work in the Lab, eBook ISBN: 978-3-319-05128-4, Springer Cham, 2014. https://doi.org/10.1007/978-3-319-05128-4",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "考試(50%)、出席 (20%)、作業(共20分，遲交一天扣該作業1分) (20%)、課堂表現與整體表現(10%)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限光電科學與工程學系、光電科學與工程學系碩士班、光電科學與工程學系半導體光電科技碩士班、光電科學與工程學系碩士在職專班、光電科學與工程學系博士班、光電博士學位學程(台灣聯合大學系統)、光電科學與工程學系光電產業碩士專班。"
+    },
+    {
+      "priority": 1,
+      "rule": "系所:限光電科學與工程學系光電產業碩士專班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班、碩士班、博士班。"
+    }
+  ]
+}

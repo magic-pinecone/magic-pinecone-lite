@@ -1,0 +1,14 @@
+{
+  "serial_no": "52030",
+  "objectives": "學習多媒體壓縮之理論與實務暨訊號處理",
+  "content": "“1. Introduction: lossless and lossy data compression; modelling and coding; entropy and source coding theorem",
+  "books": "“1. Thomas M. Cover and Joy A. Thomas, ““Elements of Information Theory,““ 2nd Edition, Wiley-Interscience Publication, John Wiley ＆ Sons, Inc., 2006.\n\n2. Timothy Bell, John Cleary, Ian Witten, ““Text Compression,““ 1990.\n\n3. William B. Pennebaker, Joan L. Mitchell, ““JPEG: Still Image Data Compression Standard““, 1992.\n\n4. Iain E.G. Richardson, ““H.264 and MPEG-4,““ Wiley, 2003.\n\n5. David Taubman, Michael Marcellin, ““JPEG2000: Image Compression Fundamentals, Standards and Practice““, 2001.\n\n6. Allen Gersho, R. and Robert M. Gray, ““Vector Quantization and Signal Compression,““ Klumer Acad. Pub. 1992.\n\n7. David Salomon, ““Handbook of Data Compression,““ 5th Edi. Springer, 2010.\n\n8. J. Arnold, M. Frater and M. Pickering, ““Digital Television – Technology and Standards,““ Wiley-Interscience Publication, John Wiley ＆ Sons, Inc., 2007.\n“",
+  "teaching_method": "講授",
+  "grading_policy": "“1. Homework: 40％\n\n2. Final exam: 30％\n\n3. Term report 30％\n“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系碩士班、資訊工程學系軟體工程碩士班、資訊工程學系AI碩士班、資訊工程學系博士班。"
+    }
+  ]
+}

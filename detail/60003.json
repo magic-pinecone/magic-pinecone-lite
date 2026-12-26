@@ -1,0 +1,14 @@
+{
+  "serial_no": "60003",
+  "objectives": "The objective of this course is to provide a comprehensive overview of atmospheric chemistry, including the formation, growth, dynamics, and properties of aerosols; the meteorology of air pollution; and the transport, diffusion, and removal of species in the atmosphere.",
+  "content": "Properties of atmospheric aerosol, Ozone chemistry, air pollution meteorology and air pollution modeling",
+  "books": "Atmospheric Chemistry and Physics",
+  "teaching_method": "講授",
+  "grading_policy": "作業、實做 70%，口頭報告 30%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限博士班。學院:限地球科學學院。系所:限地球系統科學國際研究生博士學位學程。"
+    }
+  ]
+}

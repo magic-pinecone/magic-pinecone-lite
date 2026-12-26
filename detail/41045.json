@@ -1,0 +1,22 @@
+{
+  "serial_no": "41045",
+  "objectives": "本課程以 AI 程式開發教學 為主軸，結合 Python 實作與大型語言模型（LLMs）應用開發。學生將學習如何使用 Python、PyTorch、Transformers、LangChain 等工具進行生成式 AI 專案設計，涵蓋 Prompt 工程、檢索增強生成（RAG）、智能代理（Agents）、以及雲端部署與評測實務。\n同時，本課程輔以 NVIDIA Deep Learning Institute（DLI）官方授權教材《Rapid Application Development Using Large Language Models (LLMs)》，作為國際標準學習框架，讓學生在理論與實作之間建立橋樑，並能延伸至企業級 AI 系統開發與研究應用。",
+  "content": "模組一｜Web 基礎：從 HTML 到 JavaScript\n模組二｜現代前端開發：React.js 實務\n模組三｜Vibe Coding：AI 輔助的快速前端開發\n模組四｜大型語言模型應用開發（NVIDIA 授權教材）",
+  "books": "1. NVIDIA DLI《Rapid Application Development Using LLMs》講師授課內容（校園/學術用途）\n2. 自編教材",
+  "teaching_method": "講授\n研討\n實習/實驗\n個別指導",
+  "grading_policy": "報告20%\nDLI認證20%\n實作20%\n互評20%\n課堂表現20%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系碩士班、企業管理學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。系所:限企業管理學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限學士班、碩士班、博士班。"
+    }
+  ]
+}

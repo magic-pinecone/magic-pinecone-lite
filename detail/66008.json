@@ -1,0 +1,9 @@
+{
+  "serial_no": "66008",
+  "objectives": "本課程涵蓋面對工程或科學問題所需之入門與進階之常用數值方法與技巧。基本之數值計算、有限差分與有限元素法等皆會有深入淺出之講解，並透過作業練習提升學生程式語言編寫能力與對所講授方法之深入了解。透過此全面性課程，學生將可精進程式語言能力與數值計算技巧，以利後續進階研究所需。",
+  "content": "0. 數值計算與計算機\n1. 求解非線性方程式\n2. 求解聯立方程組\n3. 數據內插與曲線擬合\n4. 數值微分與數值積分\n5. 求解初始值問題\n6. 求解邊界值問題",
+  "books": "“1.“Applied Numerical Analysis” by C. F. Gerald and P. O. Wheatley, 7th ed., Addison Wesley Longman, 2003.\n2.  ““Applied Numerical Methods for Engineers and Scientists” by S. S. Rao, Prentice Hall, 2002.\n3. “Numerical Analysis” by R. L. Burden and J. D. Faires, 7th ed., Watworth, 2001.\n4.“Numerical Solution of Partial Differential Equations: Finite Difference Methods” by G.D. Smith, 3rd ed., Oxford University Press, 1985.\n5.“Applied Finite Element Analysis” by L. J. Segerlind, 2nd ed., John Wiley and Sons, 1984.“",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "作業 與小考40％; 期中考與期末考 60％",
+  "distribution_conditions": []
+}

@@ -1,0 +1,14 @@
+{
+  "serial_no": "85020",
+  "objectives": "介紹人工智慧在自然語言處理和機器視覺兩個領域的應用",
+  "content": "第01週　人工智慧簡介\n第02週 Python程式語言\n第03週 網頁程式設計簡介\n第04週 自然語言處理基礎簡介\n第05週 Transformers and BERT\n第06週 詞分類\n第07週 情感分析\n第08週 期中學生口頭報告\n第09週 翻譯\n第10週 聊天機器人\n第11週 影像分類\n第12週 影像分割\n第13週 物件偵測\n第14週 醫學影像處理\n第15週 醫學資料視覺化\n第16週 期末專題報告",
+  "books": "Hands-on machine learning with scikit-learn, keras ＆amp; tensorflow, 第三\n版, Aurelien Geron",
+  "teaching_method": "講授\n\n實習/實驗\n個別指導",
+  "grading_policy": "程式作業40％, 期中報告30％, 期末報告 30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系人工智慧精準醫療碩士在職專班。"
+    }
+  ]
+}

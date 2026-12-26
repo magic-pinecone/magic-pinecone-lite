@@ -1,0 +1,22 @@
+{
+  "serial_no": "87002",
+  "objectives": "本課程目標在使學生了解太陽熱能、太陽光能之基本原理與應用，以培養國內太陽能領域相關人才。",
+  "content": "1 The characteristics of solar radiation\n2 The characteristics of Semiconductors\n3 The characteristics of P-n junctions\n4 The theory of solar cells\n5 Applications of photovoltaic systems\n6 Introduction to solar thermal engineering\n7 Performance Analysis of Solar Thermal system\n8 Advanced Collectors --- Concentrating Collector\n9 Thermal Energy Storage\n10 Application of Solar Thermal Systems",
+  "books": "1. Solar Photovoltaics: Fundamentals Technologies and Applications, Chetan Singh Solanki, PHI Learning Private Limited\n2. Solar engineering of thermal processes, Duffie, John A and William A. Beckman, 2nd Ed., Wiley",
+  "teaching_method": "講授",
+  "grading_policy": "1. Homework 30％\n2. Midterm exam 30％\n3. Final exam 40％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限永續綠能科技博士學位學程。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限永續綠能科技碩士學位學程。"
+    },
+    {
+      "priority": 3,
+      "rule": "學院:限永續與綠能科技研究學院。"
+    }
+  ]
+}

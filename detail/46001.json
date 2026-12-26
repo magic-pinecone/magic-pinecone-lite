@@ -1,0 +1,14 @@
+{
+  "serial_no": "46001",
+  "objectives": "This course introduces fundamental topics in stochastic processes. These topics include renewal theory, Poisson processes, discrete time Markov chains, and continuous time Markov chains.",
+  "content": "“課程簡介：以機率數量之方法描述與評估具有隨機性之系統〈如生產，製造，服務，通訊系統〉進而可設計系統與最佳化地運作該系統。\n先修課程：工程統計或統計或機率論\n課程內容：\n1 Review: probability\n2 Conditional probability and expectation\n3 Conditional probability and expectation\n4 Exponential distribution\n5 Exponential distribution\n6 Poisson process: introduction and examples\n7 Poisson process: further properties and generalizations\n8 Mid term\n9 Continuous time Markov Chain: introduction and examples\n10 Continuous time Markov Chain: birth and death process\n11 Continuous time Markov Chain: limiting probabilities\n12 Renewal theory: introduction and examples\n13 Renewal theory: regenerative processes\n14 Renewal theory: semi-Markov process\n15 Queueing theory\n16 Final exam",
+  "books": "“教科書：\nIntroduction to Probability Models sixth edition. Sheldon M. Ross\n\n參考資料：\nAn Introduction to Stochastic Modeling  third edition,  Howard M. Taylor ＆ S. Karlin“",
+  "teaching_method": "講授",
+  "grading_policy": "“期中考試+期末考試 70％\n作業、小考 30％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "serial_no": "24012",
+  "objectives": "“The word ““physiology““ is derived from the Greek words physis (nature) and logos (discourse). Therefore, plant physiology is a discourse about the nature of plants. The topic it contains include how plants use energy of the sun, how they grow and develop, how they respond to their environment, how they react to stress and how they reporduce. In short, plant physiology is to understand how plants function.“",
+  "content": "週次  授課主題\t授課老師\n1\t\tPlant Cells, tissues, organs; Water and Plants\t吳少傑\n2\t\tWater and Plants\t吳少傑\n3\t\tInorganic nutrients\t吳少傑\n4\t\tPhotosynthesis: Pigments and light reaction\t吳少傑\n5\t\tPhotosynthesis: Dark reaction\t吳少傑\n6\t\tSignals form sunlight (phytochrom) \t吳少傑\n7\t\tThe control of flowering\t吳少傑\n8\t\tMid-term exam\t吳少傑\n9\t\tSignals and signal transduction\t葉靖輝\n10\t\tEmbryogenesis\t葉靖輝\n11\t\tVegetative growth (Auxin)\t葉靖輝\n12\t\tOrgananogenesis (Cytokinin)\t葉靖輝\n13\t\tSeed dormancy (ABA)\t葉靖輝\n14\t\tPlant Senescence (Ethylene)\t葉靖輝\n15\t\tBiotic interactions (Brassinosterooids, Salicylic acid)\t葉靖輝\n16\t\tResponses and adaptations to abiotic stress\t葉靖輝\n17\t\tHome work\t葉靖輝 吳少傑\n18\t\tHome work\t葉靖輝 吳少傑",
+  "books": "Plant Physiology and Development, 6th Edition. Taiz L and Zeiger E. Eds., Sinauer Associates.",
+  "teaching_method": "講授\n\n其他",
+  "grading_policy": "筆試: 期中考(佔45％)，期末考(45％)，課堂問答與討論(10％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限理學院學士班。年級:限二年級、三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-生命科學系、雙主修-生命科學系、學分學程-生科職涯。"
+    }
+  ]
+}

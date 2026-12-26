@@ -1,0 +1,18 @@
+{
+  "serial_no": "51024",
+  "objectives": "隨著AI、5G-6G、量子計算到量子通訊等新興應用如火如荼地迅速發展，對資料傳輸量與傳輸速度的要求也一日千里。矽光子技術可利用矽半導體製造技術在矽晶圓上建構大規模光子電路，該技術充分利用光的特性，可實現並滿足高速、大容量、低延遲與低功耗的資料傳輸需求，使得晶片開發者獲得更多通訊頻寬，而且讓傳輸資料時所消耗的電力也大幅減少，符合現今全球低碳節能的訴求。本課程提供電子電機領域學生於矽光子技術之基礎專業知識，首先由複習電磁學與積體光學出發，進而介紹矽光子晶片材料、介電質平板波導、波耦合理論、光耦合器、多模干涉元件、繞射光柵、濾波器與光電調變器等重要矽光子系統組成模組。",
+  "content": "由複習電磁學與積體光學出發，進而介紹矽光子晶片材料、介電質平板波導、波耦合理論、光耦合器、多模干涉元件、繞射光柵、濾波器與光電調變器等重要矽光子系統組成模組。",
+  "books": "\"Principles of Photonic Integrated Circuits, Materials, Device Physics, Guided Wave Design”,by Richard Osgood Jr. and Xiang Meng, 2021, Springer電子書\n\n\"Silicon Photonics, An Introduction\", by Graham T. Reed and Andrew P. Knights 2004, John Wiley & Sons 電子書",
+  "teaching_method": "講授",
+  "grading_policy": "期中考\t45%\n期末考\t50%\n平時成績\t5%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學院:限資訊電機學院。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "學院:限理學院、工學院、生醫理工學院。年級:限三年級、四年級。"
+    }
+  ]
+}

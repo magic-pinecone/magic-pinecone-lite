@@ -1,0 +1,14 @@
+{
+  "serial_no": "35009",
+  "objectives": "提供同學各種有關溝通之理論與實務概念，透過個案研討讓同學領略溝通之方法與技巧。",
+  "content": "1. Introduction ＆ 人際溝通\n2. 人際與組織溝通(1)\n3.  個人時間管理\n4. 專案溝通管理\n5. 電腦發展與Web 應用\n6. 管理資訊系統MIS\n7. ERP簡介\n8. BIM\n9. RFID ＆ WSN",
+  "books": "無",
+  "teaching_method": "講授",
+  "grading_policy": "1. Narration: 20％\n2. Clerking: 15％\n3. Final Exam: 20％\n4. Term Report: 15％\n5. Participation: 10％\n6. Quiz: 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系營建管理碩士在職專班。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "serial_no": "43037",
+  "objectives": "培養學生掌握電子商務安全管理相關的基本知識、技術及應用能力，以為進一步從事電子商務的系統開發、安全管理政策的制訂或學術研究奠定基礎。",
+  "content": "1.Basic Information Security Concepts and Technologies Applied in the EC Environment\n2.Infrastructure for EC Security\n3.Technology Trends for Information Security\n4.E-Payment\n5.Management of EC Security\n6.Legal, Ethical and Privacy\n7. AI and Information Security",
+  "books": "由授課老師自編講義",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "作業：1個作業\t\t\t\t\t\t30％\n期中考：\t\t\t\t\t\t\t\t30％\n期末考：\t\t\t\t\t\t\t\t30％\n上課表現：\t\t\t\t\t\t\t10％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊管理學系碩士在職專班。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊管理學系碩士在職專班。"
+    }
+  ]
+}

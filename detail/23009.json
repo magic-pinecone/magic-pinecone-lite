@@ -1,0 +1,22 @@
+{
+  "serial_no": "23009",
+  "objectives": "學習基礎的有機實驗與基礎的分析實驗",
+  "content": "本課程將應用python、Excel等程式語言製圖，\n學習基礎的有機實驗與基礎的分析實驗\n請參考有機分析化學實驗教材",
+  "books": "請參考有機分析化學實驗教材",
+  "teaching_method": "實習/實驗",
+  "grading_policy": "助教將於課堂上宣布",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限理學院學士班。年級:限非一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學學系。年級:限三年級、四年級。"
+    }
+  ]
+}

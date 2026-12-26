@@ -1,0 +1,18 @@
+{
+  "serial_no": "41030",
+  "objectives": "This course is designed for new and beginner Salesforce System Administrators looking to increase their skills around the configuration, maintenance, and automation of a Salesforce org. This is also a great opportunity for anyone looking to earn their Salesforce Administrator/Associates credential.",
+  "content": "Module 1: Salesforce Fundamentals\n\nModule 2: An Admin’s Job\n\nModule 3: The Big Picture: All Users\n\nModule 4: Feature ＆ Object Access\n\nModule 5: Record Access\n\nModule 6: Customize Standard Functionality\n\nModule 7: Customize the Existing UI\n\nModule 8: Create New With Clicks\n\nModule 9: Declarative Automation",
+  "books": "Essentials for New Lightning Experience Administrators (ADX201)",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "Midterm Exam: 20％\nFinal Exam: 20％\nParticipation, and Attendance: 20％\nHomework, Exercise: 40％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系碩士班。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限企業管理學系碩士班。"
+    }
+  ]
+}

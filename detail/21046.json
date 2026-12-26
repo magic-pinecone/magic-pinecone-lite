@@ -1,0 +1,14 @@
+{
+  "serial_no": "21046",
+  "objectives": "In this class, I will offer several mathematical methods used to solve the problems in sciences and engineering. The methods include the techniques of mathematical modeling, analytic and numerical methods for the problems modeled by the ordinary and partial differential equations. The models include the ones from fluid dynamics, population dynamics and climate.",
+  "content": "1. Introduction\n2. Mathematical modeling by ODEs and PDEs.\n3. Analytic methods for ODEs and PDEs.\n4. Perturbation Methods\n5. Integral Transformations\n6. Sturm–Liouville Theory, Green functions.",
+  "books": "David Logan, Applied Mathematics, 4th",
+  "teaching_method": "講授",
+  "grading_policy": "期中 40%\n期末 60%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系碩士班、數學系博士班。"
+    }
+  ]
+}

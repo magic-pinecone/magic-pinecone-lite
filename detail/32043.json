@@ -1,0 +1,18 @@
+{
+  "serial_no": "32043",
+  "objectives": "This course focuses on BIM concepts, BIM/Revit parametric design, plug-in programming, and deep learning methods, enabling students to integrate these methods to develop applications for nearly zero-energy buildings or disaster prevention and mitigation. This course has three main goals: the first is to teach traditional BIM concepts (40%), the second is to introduce students to BIM/Revit parametric design (45%), and the third is to teach students how to develop AI and BIM plug-ins (15%).",
+  "content": "Key topics include:\n\tBIM concepts (more)\n\tBIM/Revit parametric design (more)\n\tBIM plugin programming and deep learning methods (less)\n\tIntegrated design and approach for the building industry",
+  "books": "[1] Rafael Sacks, Chuck Eastman, Ghang Lee, Paul Teicholz. (2018) BIM Handbook: A Guide to Building Information Modeling for Owners, Designers, Engineers, Contractors, and Facility Managers, 3rd Edition, Wiley.\n[2] Ian Goodfellow, Yoshua Bengio, Aaron Courville (2016) Deep Learning (Adaptive Computation and Machine Learning series), The MIT Press.\n[3] Selected case reports.",
+  "teaching_method": "講授",
+  "grading_policy": "Practices/Experiments: 30％\nMidterm: 30％\nFinal project report and presentation: 40％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系碩士班、土木工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限土木工程學系。年級:限三年級、四年級。"
+    }
+  ]
+}

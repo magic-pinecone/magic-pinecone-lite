@@ -1,0 +1,22 @@
+{
+  "serial_no": "85014",
+  "objectives": "“Intended for use in an introductory course on biomaterials, taught primarily in departments of biomedical engineering. The book covers classes of materials commonly used in biomedical applications, followed by coverage of the biocompatibility of those materials with the biological environment. Finally, it covers some in-depth applications of biomaterials. It does all of this with an overall emphasis on tissue engineering.“",
+  "content": "1\t02/27\tOFF\n2\t03/06\tIntroduction / Structure and Properties of Materials\n3\t03/13\tBiomaterials-Metals/Ceramics/Polymers (I)\n4\t03/20\tBiomaterials-Metals/Ceramics/Polymers (II)\n5\t03/27\tComposites (Ch 15)\n6\t04/03\tOFF\n7\t04/10\tDiffusion (Ch 6)\n8\t04/17\tMidterm Exam\n9\t04/24\tMechanical Properties (Ch 7)\n10\t05/01\tOFF\n11\t05/08\tElectrical Properties (Ch 12) & Thermal Properties (Ch 17)\n12\t05/15\tPhase Diagram (Ch 10)\n13\t05/22\tPhase Transformations (Ch 11)\n14\t05/29\tTypes and Applications of Materials (Ch 13)\n15\t06/05\tSynthesis, Fabrication, and Processing of Materials (Ch 14)\n16\t06/12\tFinal Exam",
+  "books": "W. D. Callister and D. G. Rethwisch. Fundamentals of Materials Science and Engineering. Fifth Edition, 2016, Wiley.",
+  "teaching_method": "講授",
+  "grading_policy": "期中考 40％\n期末考 40％\n出席率 20％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生醫科學與工程學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限理學院學士班、輔系-生醫科學與工程學系、雙主修-生醫科學與工程學系。"
+    }
+  ]
+}

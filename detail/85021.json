@@ -1,0 +1,14 @@
+{
+  "serial_no": "85021",
+  "objectives": "本課程目的在於介紹數據科學，教導學生如何從資料收集、管理、統整分析至最終的圖表呈現。課程除了基礎統計分析說明之外，亦會介紹多種機器學習演算法，並且帶領學生使用 R 與 Python 分析生醫資料。",
+  "content": "1.\t課程介紹\n2.\t用R language繪圖I\n3.\t用R language繪圖II\n4.\t數據科學介紹\n5.\t認識你的資料\n6.\t資料前處理\n7.\t頻繁資料探勘方法\n8.\t進階頻繁資料探勘方法\n9.\t期中報告\n10.\t分類: 基本概念\n11.\t分類: 結果評估\n12.\t分類: 進階概念\n13.\t分群: 基本概念\n14.\t分群: 進階概念\n15.\t集成學習\n16.\t期末專題報告",
+  "books": "R for Data Science\nby Garrett Grolemund, Hadley Wickham\nReleased December 2016\nPublisher(s): O‘Reilly Media, Inc.\nISBN: 9781491910399\n\nIntroduction to Machine Learning with Python\nby Andreas C. Müller, Sarah Guido\nReleased October 2016\nPublisher(s): O‘Reilly Media, Inc.\nISBN: 9781449369415",
+  "teaching_method": "講授",
+  "grading_policy": "期中報告：50％\n期末報告：50％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系人工智慧精準醫療碩士在職專班。"
+    }
+  ]
+}
