@@ -1,0 +1,26 @@
+{
+  "serial_no": "52040",
+  "objectives": "學員能了解資料庫整體概念，以及資料庫設計與維護需求。熟悉基本查詢操作，並學習正規化與效率優化等相關基本方法。",
+  "content": "資料庫概念; 資料模型; 資料庫完整性和管理; 關聯式代數與計算; SQL語法; 資料庫正規化; 資料庫最佳化查詢。",
+  "books": "“Fundamentals of Database Systems, 7th Edition,Ramez Elmasri, Shamkant B. Navathe.“",
+  "teaching_method": "講授\n研討\n實習/實驗",
+  "grading_policy": "“期中考試：30％\n專案實作：30％\n課程作業：10％\n期末考試：30％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系碩士班、資訊工程學系軟體工程碩士班、資訊工程學系AI碩士班、資訊工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊工程學系。年級:限四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限學分學程-巨量資料分析。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限資訊電機學院學士班。年級:限四年級。"
+    }
+  ]
+}

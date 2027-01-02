@@ -1,0 +1,14 @@
+{
+  "serial_no": "43033",
+  "objectives": "組織管理者面對瞬息變遷與競爭激烈的營運環境，非常重視資源取得及應用，尤其是財務資源是組織營運與成長的重要資源，財務相關的資訊對管理者而言，管理會計專業知識與技能可以提高決策品質，提升組織績效。因此管理會計課程協助研究生學習組織管理者對管理會計資訊的需求及演進趨勢，並探討未來精進範疇。本課程內容設計旨在幫助研究生學習實務環境中的管理會計理論與模式，為會計資訊的應用分析或蒐集規劃打下優良基礎，提升學習成效且奠定未來相關領域之研究基礎。",
+  "content": "1. (02/17) Basic concepts in accounting and managerial accounting\n2. (02/24) Cost concept and cost behavior\n3. (03/03) Managerial Accounting Applications in Real World Cases for ethical issues\n4. (03/10) Product costing and cost accumulation in a batch production environment\n5. (03/17) Industrial accounting reports for managerial accounting\n6. (03/24) Process costing and hybrid product-costing systems\n7. (03/31) Activity-based costing concepts, systems and management\n8. (04/07) Midterm exam\n9. (04/14) Cost-volume-profit analysis\n10. (04/21)  Absorption and variable costing,\n11. (04/28)  Profit planning and financial planning\n12. (05/05) Standard costing and analysis of direct costs activity-based budgeting\n13. (05/12) Flexible budgeting & analysis of overhead costs and BSC\n14. (05/19) Responsibility accounting, operational performance measures\n15. (05/26) Reflection of managerial accounting\n16. (06/02) Final Term Report",
+  "books": "1.\tManagerial Accounting, 15th ed., by Garrison, Noreen and Brewer, ISBN 9780078025631\n2.\tManagerial Accounting, 18th ed., by Garrison, Noreen and Brewer, e-Book at NCU library",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "1.\tProjects and Participation (30%)\n2.\tMidterm Exam (35%)\n3.\tFinal Exam (35%)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊管理學系碩士班、資訊管理學系博士班。"
+    }
+  ]
+}

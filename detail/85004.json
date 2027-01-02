@@ -1,0 +1,26 @@
+{
+  "serial_no": "85004",
+  "objectives": "內容將專注於生物醫學以及生物應用工程等領域之理論，包括：生物數學模型之建立、微分方程及動態系統之討論，以及非線性方法等。因此，理論教授與傳統工程數學章節之安排略有不同。實作方面將配合以程式語言針對各種基礎科學或是工程個案，提出適當之數值分析。本門課程將以深入淺出方式引導學生先行體驗工程數學問題、理解問題，而後思考解決問題之方法與手段。",
+  "content": "“第01-02週 線性微分方程系統\n\n第03-08週 非線性微分方程系統\n\n第09週  期中考\n第10-12週 正交函數與傅立葉級數\n\n第13-17週 邊界值問題\n\n第18週 期末考",
+  "books": "“1. Advanced Engineering Mathematics, W. S. Wright, 4th\n\n2. Mathematical Models in Biology by J. Muller, TUM, Centre for Mathematical Sciences, 2004“",
+  "teaching_method": "講授",
+  "grading_policy": "作業30％、期中考 30％、期末考 40％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生醫科學與工程學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-生醫科學與工程學系、雙主修-生醫科學與工程學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限理學院學士班。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "serial_no": "62024",
+  "objectives": "討論統計的基本觀念及統計方法的應用，以作為研究、分析的工具",
+  "content": "“1. Nature of probability and statistics;\n2. Frequency distributions and graphs;\n3. Data description;\n4. Probability and counting rules;\n5. Discrete probability distributions;\n6.The normal distribution;\n7. Confidence interval and sample size;\n8. Hypothesis testing;\n9. Testing the difference between means, variances and proportions;\n10. Correlation and regression;\n11. Other Chi-square tests;\n12. Analysis of variance;\n13. Nonparametric statistics;\n14. Sampling and simulation.“",
+  "books": "“A. G. Bluman, Elementary Statistics, McGraw Hill, New York.“",
+  "teaching_method": "講授",
+  "grading_policy": "“Teach mode: Presentation of the material on the blackboard\nEvaluation mode:  Homework (25％), mid-term exams (25％), final exams (50％)“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限地球科學學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限非地球科學學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限地球科學學院學士班。"
+    }
+  ]
+}

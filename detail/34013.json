@@ -1,0 +1,26 @@
+{
+  "serial_no": "34013",
+  "objectives": "“Chemical reaction engineering is one of the fundamental courses for chemical engineers. The goal of this course is to develop an understanding of reaction engineering, including chemical kinetics (chemical reaction rates and reaction mechanism) and reactor design.“",
+  "content": "Introduction\n\nMole balances\n\nConversion and reactor sizing\n\nRate laws\n\nStoichiometry\n\nIsothermal reactor design: Conversion\n\nIsothermal reactor design: Molar flow rates\n\nCollection and analysis of rate data\n\nMultiple reactions\n\nCatalysis and catalytic reactors“",
+  "books": "“Textbook\nEssentials of Chemical Reaction Engineering, H. Scott Fogler, 高立書局\nReference book\nElements of Chemical Reaction Engineering, H. Scott Fogler, 歐亞書局“",
+  "teaching_method": "講授",
+  "grading_policy": "小考 50％\n期中考 25％\n期末考 25％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學工程與材料工程學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "身份:限申請校學士。"
+    }
+  ]
+}

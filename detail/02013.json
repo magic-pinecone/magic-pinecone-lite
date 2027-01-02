@@ -1,0 +1,9 @@
+{
+  "serial_no": "02013",
+  "objectives": "“1. 瞭解合成孔徑雷達基礎\n2. 合成孔徑雷達訊號特性\n3. 合成孔徑雷達影像成像“",
+  "content": "“1. 訊號處理基礎\n2. 線性調頻訊號之脈衝壓縮\n3. 合成孔徑概念\n4. 合成孔徑雷達訊號特性\n5. 合成孔徑雷達處理演算法\n6. 都普勒參數估計“",
+  "books": "“Digital Processing of Synthetic Aperture Radar Data - Algorithms and Implementation\nBy Ian G. Cumming and Frank H. Wong“",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "作業(50％)及報告(50％)",
+  "distribution_conditions": []
+}

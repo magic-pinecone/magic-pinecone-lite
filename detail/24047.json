@@ -1,0 +1,18 @@
+{
+  "serial_no": "24047",
+  "objectives": "電腦已與人類的生活息息相關，密不可分。電腦的功能也是日新月異，一躍千里。然而，當碰上某些組合性問題時，即令是超級電腦，有著極快速的運算能力，也得耗時經年，方能解出答案。在尋找替代運算方法的努力過程中，DNA 序列的多樣性和專一性，以及其相關之分子生物技術，已被展現出具有解決該困境的潛力。本課程即在介紹此一新領域的發展起由，已知成果，還有未來方向。",
+  "content": "1.\tWhat is computing? What is an algorithm?\n2.\tHow algorithm affects computing time\n3.\tQuestions without efficient computing time\n4.\tHamiltonian path and the first DNA computing\n5.\tTraveling sale’s path and DNA computing\n6.\tTraveling sale’s cycle and DAN computing – weighted cycle problem\n7.\tDNA turing machines\n8.\tProgrammable molecular computing machine\n9.\tDNA computer machine with input and output\n10.\tDNA computer for diagnosing cancer\n11.\tEnzyme-based AND/OR logic gate\n12.\tDNA simulates AND/OR/NOT logic system\n13.\tDNA arithmetic machine\n14.\tDNAzymes\n15.\tToehold exchange\n16.\tAlgorithmic self-assembly",
+  "books": "自編教材比例  100 %",
+  "teaching_method": "講授\n研討\n\n個別指導",
+  "grading_policy": "Take home works (50％) and in class presentation (50％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系碩士班、生命科學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    }
+  ]
+}

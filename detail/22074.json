@@ -1,0 +1,14 @@
+{
+  "serial_no": "22074",
+  "objectives": "Provide students scientific knowledge to do the research work.",
+  "content": "\"(1) Basic Concepts\nAtomic Structure\nChemical Bonds\nLewis Structure\nMolecular Orbital Theory\nSpecial Topic: Metal-Metal Bonding\n(2) Sensors\nPrinciple of Sensing\nMolecular Design for Recognition and Sensing\nDdendrimers and Polymers for Sensing\nApplication includeing Biosensors\n(3) Supramolecular Materials Chemistry\nIntroduction to supramolecular chemistry-molecular interactions and basic concepts\nTechniques for studying supramolecular materials chemistry\nIntroduction to molecular photochemistry\nSoft materials\nSupramolecular Catalysis\n(4) Self-assembly of functional materials\nSelf-assembly and supramolecular chemistry\nSupramolecular host-guest interactions\nMetallacyclic compounds\nMolecular devices and sensors\nCrystal engineering: Self-assembly, structures, and applications of metal-organic frameworks\nSelf-assembly of biomimetic materials\n(5) Organic Light-Emitting Diode (OLED) Materials\nDevelopment of OLED/LED\nComparison of OLED and Liquid Crystal Display (LCD)\nPhysical Principle of Devices\nProperties of Light-Emitting Materials\nDecaying issue of OLED\nEfficiency of OLED, Fluorescence and Phosphorescence\nFull Color OLED\n(6) Organic Thin Films by self-assembly-Structure and applications\nLangmuir Monolayers and Langmuir-Blodgett Multilayers\nSelf-Assembled Monolayers (SAMS)：\n->Carboxylic acids on oxide surfaces\n->Alkylsilanes on hydroxylated surfaces\n->Organothiol on coinage metals\nMixed monolayers\nMultilayers\nMonolayer-protected clusters(MPCs)\nPatterning of surfaces\n->Soft lithography\n->Dip-pen nanolithography\nSensor applications\nMolecular electronics\nOthers\"",
+  "books": "Course notes",
+  "teaching_method": "講授",
+  "grading_policy": "100% examination",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限物理學系碩士班、物理學系博士班。"
+    }
+  ]
+}

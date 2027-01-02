@@ -1,0 +1,22 @@
+{
+  "serial_no": "24033",
+  "objectives": "簡介鳥類學，結合鳥類實地攝影、鳥類影片觀賞及望遠鏡之使用，以認識鳥類及了解鳥類行為模式與其棲地環境生態。",
+  "content": "授課週數為16週\nWeek 1  鳥類學簡介\nWeek 2  鳥類外部型態\nWeek 3  鳥類內部結構\nWeek 4  鳥類標本認識與製作\nWeek 5  鳥類調查技術和方法\nWeek 6  台灣特有種鳥類介紹\nWeek 7  認識台灣陸鳥\nWeek 8  認識台灣水鳥及溼地\nWeek 9  認識候鳥\nWeek 10 鳥類生態攝影介紹\nWeek 11 校園鳥類認識與實地攝影\nWeek 12 大溪瑞興濕地與三坑自然生態公園鳥類認識與實地攝影\nWeek 13 大園許厝港國家重要溼地與李厝濕地鳥類認識與實地攝影\nWeek 14 中大松雀鷹與領角鴞\nWeek 15 台灣與世界鳥類影片介紹與觀賞\nWeek 16 口頭報告(鳥類映像攝影作品展演)",
+  "books": "Introduction to Ornithology (John Faaborg, Texas A＆M University Press, 2020)\n台灣野鳥圖鑑[陸鳥篇]增訂版(晨星出版社; 作者: 廖本興, 2021)\n台灣野鳥圖鑑[水鳥篇]增訂版(晨星出版社; 作者: 廖本興, 2022)",
+  "teaching_method": "講授",
+  "grading_policy": "口頭報告(30％)、書面報告(30％)、鳥類攝影作品創作(30％)、出席與課堂表現(10％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系碩士班、生命科學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限學士班、碩士班、博士班。"
+    }
+  ]
+}

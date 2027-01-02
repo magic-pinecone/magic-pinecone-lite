@@ -1,0 +1,14 @@
+{
+  "serial_no": "52069",
+  "objectives": "讓學生具備物件導向基本概念，然後可以在實作的過程中可以精進程式碼的撰寫，進而寫出具備可維護性之高品質程式碼",
+  "content": "1. 軟體工程問題簡介\n2. 物件導向技術發展的歷史與緣由\n3. 物件導向程式設計語言C++簡介\n4. 繼承\n5. 多型\n6. 封裝\n7. 塑模(modeling)概念簡介\n8. 資料庫系統分析正規化與 ERD diagram\n9. UML Class Diagram\n10. UML sequence Diagram\n11. Design Patterns",
+  "books": "“1. An Introduction to Object-Oriented Analysis (objects and UML in plain English) by David William Brown.\n2. UML Distilled, A brief guide to the standard object modeling language -  Martin Fowler\n3. Design Patterns\n4. Head First Design Pattern“",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "1. 程式作業 60％\n2.  Case Study 10％\n3. 期中期末考 30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系碩士班、資訊工程學系軟體工程碩士班、資訊工程學系AI碩士班、資訊工程學系博士班。"
+    }
+  ]
+}

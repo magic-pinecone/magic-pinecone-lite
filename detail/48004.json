@@ -1,0 +1,30 @@
+{
+  "serial_no": "48004",
+  "objectives": "本課程主要接續FM2031",
+  "content": "本課程主要接續FM2031",
+  "books": "沿用FM2031之指定教科書",
+  "teaching_method": "講授",
+  "grading_policy": "Attitude and Participation               10%\nQuizzes     \t\t\t\t\t\t\t50%\nFinal Exam \t\t\t\t\t\t\t40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限財務金融學系。年級:限二年級。指定課程:必須先修FM2031。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限財務金融學系。指定課程:必須先修FM2031。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限雙主修-財務金融學系。指定課程:必須先修FM2031。"
+    },
+    {
+      "priority": 4,
+      "rule": "學院:限管理學院。指定課程:必須先修FM2031。"
+    },
+    {
+      "priority": 5,
+      "rule": "指定課程:必須先修FM2031。"
+    }
+  ]
+}

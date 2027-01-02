@@ -1,0 +1,30 @@
+{
+  "serial_no": "85018",
+  "objectives": "建立對於邏輯、集合、函數、數列、矩陣與數論的背景知識，並應用於歸納與回歸問題解析、離散機率的建構與拓譜圖論以及數論在演算法方面的理論與實踐。",
+  "content": "1.\t邏輯與命題\n2.\t集合、函數與數列\n3.\t演算法與矩陣\n4.\t歸納與回歸\n5.\t排列組合\n6.\t離散機率\n7.\t分解與遞推\n8.\t等價原則\n9.\t圖論基礎\n10.\t樹狀結構基礎\n11.\t布林邏輯\n12.\t計算模型",
+  "books": "1.\tK. H. Rosen, Discrete Mathematics and Its Applications, 6th Ed.\n2.\tYao Ma and Jiliang Tang, Deep Learning on Graphs",
+  "teaching_method": "講授",
+  "grading_policy": "Assignment 30％\nMidterm exam 30％\nFinal exam 40％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生醫科學與工程學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-生醫科學與工程學系、雙主修-生醫科學與工程學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限理學院學士班。"
+    },
+    {
+      "priority": 5,
+      "rule": "學制:限學士班。"
+    }
+  ]
+}

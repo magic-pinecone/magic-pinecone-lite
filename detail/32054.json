@@ -1,0 +1,18 @@
+{
+  "serial_no": "32054",
+  "objectives": "本課程旨在使學生理解水資源系統之整體規劃與管理方法，包含系統分析概念、模擬與最佳化技術、不確定性分析、多目標決策與流域整合管理等核心能力。透過操作練習與模型建構，學生將能培養跨領域整合、量化分析以及面對複雜水資源議題時之決策能力。",
+  "content": "1.水資源系統與規劃管理概論\n2.水資源系統模型之角色與系統分析方法\n3.模擬與最佳化之基礎概念\n4.最佳化技術：非線性規劃、線性規劃、動態規劃\n5.模糊最佳化與資料導向模型\n6.概率、統計與隨機水文生成\n7.蒙地卡羅模擬、不確定性與敏感度分析\n8.多目標決策與績效指標\n9.流域規劃模型",
+  "books": "Loucks, D.P. & van Beek, E. (2005). Water Resources Systems Planning and Management: An Introduction to Methods, Models and Applications. UNESCO Publishing.",
+  "teaching_method": "講授\n研討\n\n其他",
+  "grading_policy": "出席10%、作業與課堂練習40%、考試50%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系碩士班、土木工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限土木工程學系。年級:限四年級。"
+    }
+  ]
+}

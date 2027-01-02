@@ -1,0 +1,18 @@
+{
+  "serial_no": "33072",
+  "objectives": "了解最佳化控制的源起/動機、分析、設計、和跨領域應用；並學習相關軟體的使用，包含MATLAB、Simulink、LaTeX等。",
+  "content": "- 導論與背景\n- 線性非時變系統\n- 非線性時變系統\n- linear quadratic regulator\n- 狀態相關(微分型式)Riccati方程式\n- 工數基礎\n- 整合型非線性最佳化控制\n- 應用: 飛彈導引\n- 應用: 電路設計\n- 應用: 機器人\n- 應用: 生物科技(癌症治療)\n- 更多應用...\n- 軟體: MATLAB、Simulink、LaTeX等",
+  "books": "- Optimal Control Theory An Introduction_Kirk_1970\n- Linear Optimal Control - Anderson and Moore - 1971\n- Optimal Control_Frank L. Lewis, Vassilis L. Syrmos_2nd_1995\n- Robust and optimal control - Tsai and Gu - 2014",
+  "teaching_method": "講授\n\n實習/實驗\n\n其他",
+  "grading_policy": "MATLAB 實驗課/作業: 10％ x 4=40%;\n期中考: 30％ x 1;\n期末報告: 30％ x 1",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系碩士班、機械工程學系光機電工程碩士班、能源工程研究所碩士班、機械工程學系博士班、機械工程學系光機電工程博士班、機械工程學系工學博士班。"
+    },
+    {
+      "priority": 1,
+      "rule": "學制:限學士班、碩士班。"
+    }
+  ]
+}

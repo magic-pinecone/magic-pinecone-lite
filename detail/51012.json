@@ -1,0 +1,26 @@
+{
+  "serial_no": "51012",
+  "objectives": "學習使用基本的電子電路儀器，培養對電子電路分析和偵錯的基本能力。",
+  "content": "\"課程概述：學習P-Spice 電路模擬軟體,場效電晶體基板效應量測, CMOS負載電路和特性曲線量測,BJT 單級放大器,BJT差動放大器,CMOS 轉移曲線和放大電路, Class B輸出級與線性直流電源穩壓器。\n課程目標：培養學生實作與解決問題之能力\nP-Spice\nDiscussions on Ethics for Engineers.\n1. P-Spice circuit simulator\nMOSFET\n2. Measurement of MOSFET\n3. CMOS circuit and characteristic waveform\n4. CMOS amplifier and transfer curve\nBJT\n5. BJT single-stage amplifier\n6. BJT differential amplifier\n7. Class B output driver\n8. Linear power regulator\"",
+  "books": "講義",
+  "teaching_method": "實習/實驗",
+  "grading_policy": "Exams (midterm and final exams) 80%\nProject (oral presentation and written report)  20%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系。年級:限二年級。班別:限B。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限電機工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限資訊電機學院學士班、輔系-電機工程學系、雙主修-電機工程學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "身份:限申請校學士。"
+    }
+  ]
+}

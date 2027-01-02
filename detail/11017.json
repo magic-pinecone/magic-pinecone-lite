@@ -1,0 +1,26 @@
+{
+  "serial_no": "11017",
+  "objectives": "NA",
+  "content": "NA",
+  "books": "NA",
+  "teaching_method": "講授",
+  "grading_policy": "NA",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限學士班。系所:限中國文學系。年級:限一年級。學號:限單號。身份:限非僑生/交換生。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。系所:限中國文學系。年級:限四年級。身份:限非僑生/交換生。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限學士班。系所:限中國文學系。年級:限三年級。身份:限非僑生/交換生。"
+    },
+    {
+      "priority": 4,
+      "rule": "學制:限學士班。系所:限中國文學系。年級:限二年級。身份:限非僑生/交換生。"
+    }
+  ]
+}

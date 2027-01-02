@@ -1,0 +1,22 @@
+{
+  "serial_no": "32004",
+  "objectives": "瞭解土木相關材料的物理和化學性質及其工程應用",
+  "content": "1.材料力學性簡介\n2.金屬材料之力學行為與腐蝕防治\n3.粒料\n4.瀝青材料與瀝青混凝土\n5.水泥材料與水泥混凝土",
+  "books": "No textbook",
+  "teaching_method": "講授",
+  "grading_policy": "“50％ exam, 50％ homeworks“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系。年級:限一年級。班別:限A。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限土木工程學系。年級:限非一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。"
+    }
+  ]
+}

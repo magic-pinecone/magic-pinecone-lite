@@ -1,0 +1,26 @@
+{
+  "serial_no": "43005",
+  "objectives": "介紹以計算機解問題的技巧，使學生學習演算法的分析方法，以增進其設計兼具效率和實用性的計算機演算法。",
+  "content": "Introduction\nFundamentals of the Analysis of Algorithm Efficiency\nBrute Force\nDivide-and-Conquer\nDecrease-and-Conquer\nTransform-and-Conquer\nSpace and Time Tradeoff\nDynamic Programming\nGreedy Technique\nLimitations of Algorithm Power\nCoping with the Limitations of Algorithm Power",
+  "books": "“教科書\nAnany Levitin, “Introduction to Design and Analysis of Algorithms ”, Addison Wesley\n\n參考書\n1. T.H. Cormen, C.E. Leiserson, R.L. Rivest, C. Stein, “Introduction to Algorithms ”, 2nd Edition, 2001, MIT Press, McGraw- Hill\n2. Richard Neapolitan, Kumarss Naimipour, “Foundations of Algorithms using C++ Pseudo Code ”, Jones ＆ Bartle Publishers,\n3. Robert Sedgewick, “Algorithms in C ”, 3rd Edition, 1998, Addison- Wesley\n4. R.T.C. Lee, R.C. Chang, S.S. Tseng, Y.T. Tsai, “Introduction to the Design and Analysis of Algorithms ”, Flag“",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "期中考 40％\n期末考 40％\n平時成績 20％ (含出席、作業、小考、上課參與)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊管理學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊管理學系。年級:限四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-資訊管理學系、雙主修-資訊管理學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限非資訊管理學系。年級:限二年級、三年級、四年級。"
+    }
+  ]
+}

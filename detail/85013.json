@@ -1,0 +1,26 @@
+{
+  "serial_no": "85013",
+  "objectives": "本課程講授現代細胞分子生物學知識, 包含哺乳類細胞分子結構、細胞實驗原理與醫學應用及基礎分子基因學, 增強學生對基礎醫學領域的了解。",
+  "content": "1. Overview of cell and molecular biology/Anatomy of a cell\n2. Cellular compartmentalization (I)\n3. Cellular compartmentalization (II)\n4. Experimental biology (I)\n5. Experimental biology (II)\n6. The cytoskeleton and extracellular matrix\n7. Cell cycle regulation\n8. Principles of cell signaling\n9. Midterm\n10. Genome evolution\n11. DNA, chromosomes and chromatin\n12. DNA replication\n13. Transport of ions and small molecules\n14  Protein targeting and protein trafficking\n15. Eukaryotic gene regulation and Translation\n16. Final exam",
+  "books": "1. Molecular Cell Biology (Lodish, Molecular Cell Biology), 8th Edition (2016). ISBN-13: 978-1464183393.\n2. The Cell: A Molecular Approach, 8th Edition (2018), by Geoffrey Cooper. ISBN-13: 978-1605357072.",
+  "teaching_method": "講授\n\n個別指導",
+  "grading_policy": "期中考:40％, 期末考: 40％, 出席率:20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生醫科學與工程學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-生醫科學與工程學系、雙主修-生醫科學與工程學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限理學院學士班。"
+    }
+  ]
+}

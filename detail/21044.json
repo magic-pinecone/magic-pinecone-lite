@@ -1,0 +1,22 @@
+{
+  "serial_no": "21044",
+  "objectives": "本課程旨在培養學生理解廣義相對論所需的微分幾何與數學基礎，並使學生掌握時空的幾何結構、愛因斯坦方程、黑洞及奇點定理等核心概念，進而認識現代微分幾何與理論物理之間的密切關聯。",
+  "content": "本課程旨在介紹廣義相對論的數學基礎與核心理論，從狹義相對論出發，建立勞倫茲幾何的基本架構，進而探討時空的幾何性質、愛因斯坦方程、黑洞時空以及奇點形成的數學理論。預計涵蓋以下主題：\n\n1. 狹義相對論與閔可夫斯基空間\n2. 四維流形與流形上的張量\n3. 流形的曲率與愛因斯坦方程\n4. 史瓦西解與球對稱黑洞\n5. 霍金--彭羅斯奇點定理",
+  "books": "1. Robert M. Wald, General Relativity, University of Chicago Press, 1984.\n2. Stephen W. Hawking and George F. R. Ellis, The Large Scale Structure of Space-Time, Cambridge University Press, 1973.",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "期末報告 100%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系碩士班、數學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限數學系。年級:限四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限數學系。年級:限三年級。"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "serial_no": "26030",
+  "objectives": "講授機率與統計之各種基本觀念，並介紹其在光學中之應用，以期建立學生對機率與統計相關問題之分析能力。課程內容包括機率定理、機率密度函數、蒙第卡羅計算、統計估算、假設檢驗、以及變異數分析。",
+  "content": "(1) Foundations of Probability Theory\n(2) Random Variables and Probability Distributions\n(3) Fourier Methods in Probability\n(4) Transformation of Random Variables\n(5) Bernoulli Trials and Monte-Carlo Calculations\n(6) Statistical Estimation\n(7) Hypothesis Testing\n(8) Analysis of Variance, ANOVA",
+  "books": "References:\n(1) B. R. Frieden, Probability, Statistical Optics, and Data Testing: A Problem Solving Approach, 3rd edition, Springer-Verlag (2001).\n(2) S. M. Ross, Introduction to Probability and Statistics for Engineers and Scientists, 3rd edition, Elsevier Academic Press (2004).",
+  "teaching_method": "講授",
+  "grading_policy": "Homework, Midterm & Final Exams",
+  "distribution_conditions": []
+}

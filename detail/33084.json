@@ -1,0 +1,26 @@
+{
+  "serial_no": "33084",
+  "objectives": "“自動化光學檢測（Automatic Optical Inspection: AOI）是一種以光學原理為基礎，並配合機電控制技術的檢測系統，可以改良傳統人力檢測的缺點，已廣泛應用於製造品管、環保監控、生物醫學、國防軍事、宇宙探測等領域。\n本課程目標在使同學熟悉自動光學檢測系統與現代光學量測及檢測原理，並透過開源軟體程式（python 與ITOM）的編寫，實現簡易的自動光學檢測系統，培養自我學習成長的能力。“",
+  "content": "“自動光學檢測簡介\n\n光學量測原理\n\n基礎光學設計\n\n形貌量測技術\n\n自動對焦技術\n\n定位技術\n\n影像處理技術簡介\n\n機器視覺軟體“",
+  "books": "“參考書：\n1. Understanding optics with Python / Vasudevan Lakshminarayanan, Hassen Ghalila, L. Srinivasa Varadharajan, Ahmed Ammar.\n2. 影像處理與電腦視覺(第六版) 作者：鍾國亮教授, 台灣東華書局股份有限公司\n3. AOI軟體: ITOM,  https://itom.bitbucket.io/latest/docs/index.html#“",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "“作業：30％\n期中考： 30％\n期末考： 40％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限機械工程學系碩士班、機械工程學系光機電工程碩士班、能源工程研究所碩士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限機械工程學系博士班、機械工程學系光機電工程博士班、能源工程研究所博士班、機械工程學系工學博士班。"
+    }
+  ]
+}

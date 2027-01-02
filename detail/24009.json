@@ -1,0 +1,18 @@
+{
+  "serial_no": "24009",
+  "objectives": "1. 讓學生有更多的時間親自觀察與操作，印證課堂上的理論，以期對所得的知識獲得更明確深刻與具體的理解。\n2. 加強同學對植物生理學的瞭解。\n3. 藉由學習基本植物生理學的實驗技術，幫助同學建立最基本的認知，有助於未來的研究工作。",
+  "content": "Week 1. Introduction\nWeek 2. Chemical and medium preparation I\nWeek 3. Separation of chloroplasts and Hill reaction\nWeek 4. Detection of products of photosynthesis\nWeek 5. Protoplast preparation and gene transformation\nWeek 6. Activity and effects of plant catalase\nWeek 7. Chemical and medium preparation II\nWeek 8. Detection of sugar types\nWeek 9. Mid-term exam\nWeek 10. Measurement of sugar content\nWeek 11. GA induce alpha amylase\nWeek 12. Effects of GA in seed germination\nWeek 13. Effects of Abscisic acid (ABA) in seed germination\nWeek 14. Effects of ethylene in seed germination\nWeek 15. Salinity and plant growth\nWeek 16. Detection of seed viability by TTC assay\nWeek 17. Chlorophyll and lipid peroxide contents in plants under heat stressWeek 18. Final exam",
+  "books": "實驗講義",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "1. 出席 (10％)\n2. 課堂表現 (10％)\n3. 作業與報告 (80％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限非二年級。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "serial_no": "26003",
+  "objectives": "在19世紀末，物理學在牛頓力學、電磁學與熱力學的堅定基礎下，幾乎所有物理現象都能在上述三個強大的理論中找到滿意的答案。當時的物理學家認為這棟名為＂物理＂的大廈已經建成，剩餘的工作就像是對大廈中的房間內作上精美的裝飾，使之變得更加華麗。正當物理學家認為人類對物理學的認識已到了盡頭，只剩下最後兩個被稱為物理界的兩多烏雲（乙太以及黑體輻射）尚未被解決時，這兩朵微不足道的問題被進一步挖掘後卻越長越大，最終顛覆了整個古典物理，並形成了近代物理學，進一步誕生了支撐現代科技的兩大理論：相對論與量子物理。\n在本課程中，我們將著重在量子物理學的發展，探討其理論架構、物理意義與相關的實作問題。依照授課情況，我們也將簡介相對論之理論原理。最終使學生對近代物理學有一個大致的認識。",
+  "content": "1. Introduction: From Classical to Modern Physics\n\n2. The Experimental Basis of Quantum Physics\n\n3. Introduction to Quantum Mechanics\n\n4. The Hydrogen Atom",
+  "books": "近代物理 第五版\n\nStephen T. Thornton, Andrew Rex, Carol. E. Hood 編輯\n\nEisberg, R. M., and R. Resnick. “Quantum Physics of Atoms, Molecules. Solids.“ Nuclei and Particles, (1986): 466.",
+  "teaching_method": "講授",
+  "grading_policy": "作業 30％\n期中考 35％\n期末考 35％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限學士班。系所:限光電科學與工程學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限光電科學與工程學系、理學院學士班。"
+    }
+  ]
+}

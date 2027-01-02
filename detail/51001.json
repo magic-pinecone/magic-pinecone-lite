@@ -1,0 +1,22 @@
+{
+  "serial_no": "51001",
+  "objectives": "培養學生具備一定程度知識與儀器使用能力，可以成功地設計實驗，驗證基礎數位邏輯電路的功能。",
+  "content": "課程概述：此為先修課，是學習數位積體電路的重要基礎課程，本課程主要是學習數位系統及電路設計的基本知識，藉由數位邏輯電路實驗加以印證，提昇學習效果。\n課程目標：培養學生具備一定程度知識與儀器使用能力，可以成功地設計實驗，驗證基礎數位邏輯電路的功能。\n◎基礎儀器使用與元件量測\n1. 電阻、電錶的基本認識與使用\n2. 示波器、信號產生器認識與使用\n◎基本數位邏輯電路實驗\n1. SSI之基本邏輯閘及布林代數與定理\n2. MSI之基本正反器及同步計數器\n◎Combinational邏輯電路實驗\n1. FPGA簡介\n2. 二進制加法電路\n3. 多工器電路\n4. 解碼器(Decoder)\n◎Sequential邏輯電路實驗\n1. State machine (狀態機)\n2. 計數器設計",
+  "books": "\"教科書 自編實驗教材\n參考書 1.M. Morris Mano and Michael D. Ciletti, Digital Design, 4th  Edition, Prentice Hall Inc., 2007. ISBN 0-13-234043-7.\n2.M. Morris Mano, Digital Design, 3  Edition, Prentice Hall Inc., 2002. ISBN 0-13-062121-8.\"",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "成績計算：實驗報告 60%、上機期中考20%、上機期末考20%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系。年級:限一年級。班別:限A。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限電機工程學系。年級:限二年級、三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限資訊電機學院學士班、輔系-電機工程學系、雙主修-電機工程學系。"
+    }
+  ]
+}

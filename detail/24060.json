@@ -1,0 +1,18 @@
+{
+  "serial_no": "24060",
+  "objectives": "本課程的目標是教導學生實際操作與運用人工智慧分析生物學與醫學領域的大數據。學生將學習大數據分析與人工智慧之基本理論、所需的統計概念以及電腦程式的編寫（R 與 MatLab）。並運用所學之理論與實作技巧，分析不同種類的高通量基因體及生醫數據。",
+  "content": "模組一：基因體注解與微陣列數據\nModule I – Genome Annotation and Microarray Data\n第一週\t基因體注解概述\nWeek 1\tIntroduction to genome annotation files & Basic of R/MatLab\n第二週\t基因體數據概述\nWeek 2\tIntroduction to genomic scale data.\n第三週\t數據去背景與正常化\nWeek 3\tNormalization, Background subtraction and Visualization of Data\n第四週\t全基因體瓦片陣列數據\nWeek 4\tUsing Genome Annotation to summarize the tilling array data.\n第五週\t差異性表現分析\nWeek 5\tDifferential expression\n第六週\t主成分分析\nWeek 6\tPrincipal Components Analysis\n模組二：次世代定序數據\nModule II – High Throughput Sequencing Data\n第七週\t次世代定序數據與品質控制\nWeek 7\tHigh Throughput Sequencing Data & Quality control.\n第八週\t次世代定序數據之基因體定位\nWeek 8\tMap High Throughput Sequencing data\n第九週\t期中考\nWeek 9\tMidterm Exam\n第十週\tRNA-seq 之數據分析\nWeek 10\tRNA-seq analysis: Normolization and vizulization.\n第十一週\t差異性表現分析\nWeek 11\tDifferential expression analysis.\n第十二週\t基因本體分析\nWeek 12\tGO term analysis.\n第十三週\t染色質免疫沈澱概述\nWeek 13 \tIntroduce ChIP-Seq experiment\n第十四週\t轉錄因子結合區域分析\nWeek 14\tthe closest transcription start site of TF enriched regions.\n第十五週\t轉錄因子結合區域整合分析\nWeek 15\tMeta-analysis of bound regions and enriched motifs.\n第十六週\t全基因组聯分析\nWeek 16 \tIntegrated whole-genome analysis\n彈性授課\n1.自主學習大數據組分析I\nIndependent Study in Large Dataset Analysis I\n2.自主學習大數據組分析II\nIndependent Study in Large Dataset Analysis II",
+  "books": "R Programming Manual\nhttp://manuals.bioinformatics.ucr.edu/home/programming-in-r\nMatLab Programming Manual\nMACS manual\nSamtools manual\nBowtie manual",
+  "teaching_method": "講授\n\n個別指導",
+  "grading_policy": "期中考 Midterm 1: 25%\n期末報告 Final Project Presentations: 40%\n作業 Homework: 10%\n參與度 Participation: 25%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系碩士班、生命科學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    }
+  ]
+}

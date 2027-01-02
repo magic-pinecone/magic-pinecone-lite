@@ -1,0 +1,14 @@
+{
+  "serial_no": "49010",
+  "objectives": "\"本課程旨於介紹及討論與會計領域相關之資訊管理議題，以期學生了解會計資訊系統在學術上的相關議題及其與其他領域的討論。\"",
+  "content": "\"(暫定，依授課進度調整)1. 關聯性資料庫與SQL, 2. 流程自動化簡介",
+  "books": "課堂指定之文獻及教材",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "Attendance & participation 60%\nPresentation 40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限會計研究所企業資源規劃會計碩士在職專班。"
+    }
+  ]
+}

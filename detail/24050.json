@@ -1,0 +1,18 @@
+{
+  "serial_no": "24050",
+  "objectives": "癌症為當前威脅人類生命的最主要之疾病, 希望藉由此課程增進學生對於當代癌症科學進展之了解, 以啟發學生對於癌症研究之興趣, 並透過相關文獻之探討, 讓學生從中學習現代癌症生物學之研究概念與方法, 期待創新思維的產生。",
+  "content": "1  Introduction\n2  The Nature of Cancer\n3\tOncogenes\n4\tOncogenes - Paper discussion\n5\tTumor Suppressor Genes\n6\tTumor Suppressor Genes - Paper discussion\n7\tGrowth Factors and Their Receptors\n8\tGrowth Factors and Their Receptors - Paper discussion\n9\tpRb and Control of the Cell Cycle Clock\n10\tpRb and Control of the Cell Cycle Clock - Paper discussion\n11\tp53 and Apoptosis\n12\tp53 and Apoptosis - Paper discussion\n13\tBiology of Angiogenesis\n14\tBiology of Angiogenesis - Paper discussion\n15\tMoving Out : Invasion and Metastasis\n16\tMoving Out : Invasion and Metastasis - Paper discussion\n17 Self-learning\n18 Self-learning",
+  "books": "1.\tThe Biology of Cancer, 2nd edition, by Robert A. Weinberg, Robert A Weinberg\n\n2.\tScientific papers",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "1. 期中報告: 30%\n2. 期末報告: 30%\n3. 口頭報告與討論: 40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系碩士班、生命科學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    }
+  ]
+}

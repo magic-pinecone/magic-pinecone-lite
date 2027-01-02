@@ -1,0 +1,18 @@
+{
+  "serial_no": "32061",
+  "objectives": "1. 介紹與風相關的工程問題。\n2. 綜合分析工具以解決現實世界中的風工程問題。",
+  "content": "第1章  Introduction\n第2章  Atmospheric Boundary Layer\n第3章  Probability of Wind Speed\n第4章  Wind Loads on Structures\n第5章  Atmospheric Diffusion\n第6章  Building Ventilation\n第7章  Wind Energy\n第8章  Wind Tunnel Experiments\n第9章  Computational Wind Engineering",
+  "books": "1. Liu, H. (1991) Wind Engineering, Prentice Hall, Inc.\n2. Simiu, E., and Scanlan, R.H. (1996) Wind Effects on Structure: Fundamentals and Applications to Design, John Wiley Inc.\n3. 朱佳仁 (2006) 風工程，科技圖書公司",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "Mid-term: 40％, Term paper: 40％, Homework: 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。系所:限土木工程學系碩士班、土木工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。系所:限土木工程學系。年級:限四年級。"
+    }
+  ]
+}

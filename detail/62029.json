@@ -1,0 +1,18 @@
+{
+  "serial_no": "62029",
+  "objectives": "1) Regression ＆ Analysis of Variance 2) Trend Surface Analysis ＆ Kriging 3) Analysis of Spatial Patterns ＆ Fractal Dimension 4) Principal Components Analysis 5) Non-Parametric Statistics 6) Nonlinear Time Series Analysis",
+  "content": "1) Regression ＆ Analysis of Variance 2) Trend Surface Analysis ＆ Kriging 3) Analysis of Spatial Patterns ＆ Fractal Dimension 4) Principal Components Analysis 5) Non-Parametric Statistics 6) Nonlinear Time Series Analysis",
+  "books": "“1) Introduction to Geological Data Analysis by A.R.H. Swan ＆ M. Sandilands 2) Geomathematics by F.P. Agterberg 3) Practical Geostatistics by S.W. Houlding 4) Statistics: Concepts and Controversies by D.S. Moore（中譯本：統計，讓?字 ?話！墨爾著，鄭惟厚譯；統計學的世界。墨爾著，鄭惟厚譯。） 5) Statistics Toolbox by The MathWorks, Inc. 6) 地質趨勢面分析。張啟銳編著。 7) 統計，改變?世界。薩爾斯伯格著，?偉文譯。“",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "Computer Projects",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限地球科學學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限地球科學學院學士班。"
+    }
+  ]
+}

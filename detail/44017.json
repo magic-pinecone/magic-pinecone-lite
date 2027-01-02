@@ -1,0 +1,18 @@
+{
+  "serial_no": "44017",
+  "objectives": "This course is aimed at master’s students interested in environmental economics. It will be taught in English. The first half of the course will equip students with the tools needed to analyze environmental economics using a modern approach. In the second half, students will read recent papers in the field and develop their own projects. Upper-division undergraduate students are also welcome to enroll, provided they have completed intermediate microeconomics and econometrics.",
+  "content": "第1週：Course introduction\n第2週：Sustainability vs. economic growth\n第3週：Benefit-cost analysis\n第4週：Market efficiency\n第5週：Market failures\n第6週：Market-based policies (1)\n第7週：Market-based policies (2)\n第8週：Natural resources\n第9週：Renewable resources\n第10週：Midterm\n第11週：Paper reading – Causal health impacts of pollution and urban heat\n第12週：Paper reading – ESG and green finance\n第13週：Paper reading – Climate economics under game theory\n第14週：Paper reading – Real-world resource management\n第15週：Student presentation (1)\n第16週：Student presentation (2)",
+  "books": "1.\tLecture notes\n2.\tKeohane, Nathaniel O., and Sheila M. Olmstead. Markets and the Environment. Island Press. 2016.",
+  "teaching_method": "講授\n研討\n\n個別指導",
+  "grading_policy": "Midterm 30%, Presentation 50%, Term paper 20%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限經濟學系碩士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限經濟學系。年級:限三年級、四年級。"
+    }
+  ]
+}

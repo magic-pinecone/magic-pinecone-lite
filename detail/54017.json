@@ -1,0 +1,14 @@
+{
+  "serial_no": "54017",
+  "objectives": "本課程以「學習理論為骨幹、AI 輔助開發（Vibe Coding）為工具」為核心主軸，旨在培養在職研究生擔任「教育系統架構師」的能力，透過三次迭代（Three-Iteration）分層驗證模式，將學習機制轉化為可實際運作且具教學價值的互動原型。修畢本課程後，學生應能具備以下能力：\n\n界定人機協作教學定位：辨別「學習增能」與「認知外包」之差異，並將自我調節學習（SRL）、鷹架理論或探究式學習等原理轉譯為具體的系統互動機制。\n\n撰寫規格與防代勞互動邏輯：產出結構化微型需求規格書（PRD）、任務流程與線框稿，並設計可抵禦「直接要答案」誘導的分層引導規則與教材知識庫（RAG）約束。\n\n運用 AI 輔助工具建置可用原型：透過 Vibe Coding 迭代開發與除錯策略，獨立打造具備互動介面、AI 對話回饋與學習歷程（Log）紀錄功能的網頁原型。\n\n執行三輪螺旋式驗證與證據導向迭代：依序執行校內紅隊測試（迭代一）、首次真實場域試用診斷（迭代二）與改版後二次複測驗證（迭代三），從互動紀錄（CSV／雲端試算表）與觀察資料中對照成效並提煉設計原則。\n\n落實 AI 教育倫理與資料保護：在原型開發與兩次場域試用中落實未成年學習者個資去識別化、API 金鑰安全管理（Secrets）與知情同意規範。",
+  "content": "第 1 週 (02/16)：課程導論與人機協作光譜（「學習增能 vs. 認知外包」與案例剖析）\n第 2 週 (02/23)：痛點界定與學習理論轉譯（目標學習者畫像 Persona、SRL 與鷹架對應）\n第 3 週 (03/02)：專題構想提案說明（Pitch）與 1 頁微型 PRD（M1）\n第 4 週 (03/09)：工作坊：Vibe Coding 原型開發入門（Google AI Studio Build 模式，完成 Prototype 1.0）\n第 5 週 (03/16)：校內紅隊測試與問題診斷（扮演「懶惰學生」對抗測試，確立 v2.0 修正清單）\n第 6 週 (03/23)：防代勞強化與學習歷程（Log）植入（匿名代號、localStorage 與 UTF-8 CSV 匯出）\n第 7 週 (03/30)：v2.0 驗收、倫理檢核與試用規劃（M2：Prototype 2.0 完稿＋試用計畫）\n第 8 週 (04/06)：兒童節補假停課 1 日（首次場域試用窗口：3/31–4/12 收集 3–5 人 CSV Log 與觀察紀錄）\n第 9 週 (04/13)：期中審查：v2.0 試用診斷與改版藍圖（M3：期中試用診斷報告＋v3.0 規格）\n第 10 週 (04/20)：機制重構與雲端日誌升級（Google Sheets Apps Script 或 Firebase 雲端資料庫）\n第 11 週 (04/27)：教師儀表板、AI 倫理與系統安全（Secrets 金鑰管理與幻覺防呆檢核）\n第 12 週 (05/04)：實作診所：v3.0 整合與壓力測試（Prototype 3.0 Beta 上線）\n第 13 週 (05/11)：第二次場域複測週（預約制系統諮詢與除錯；進行 3–5 人驗證試用）\n第 14 週 (05/18)：三代演進對照分析與最終收斂（v1.0→v2.0→v3.0 數據與回饋比對）\n第 15 週 (05/25)：設計原則提煉與研究架構銜接（Design Principles 與期末報告草稿）\n第 16 週 (06/01)：期末原型發表會（Demo Day / Gallery Walk，M4：最終系統＋三輪迭代測試報告）",
+  "books": "Barab, S., & Squire, K. (2004). Design-based research: Putting a stake in the ground. The Journal of the Learning Sciences, 13(1), 1–14.\n\nHolmes, W., Bialik, M., & Fadel, C. (2019). Artificial Intelligence in Education: Promises and Implications for Teaching and Learning. Center for Curriculum Redesign.\n\nNorman, D. (2013). The Design of Everyday Things (Revised and Expanded Edition). Basic Books.\n\nWood, D., Bruner, J. S., & Ross, G. (1976). The role of tutoring in problem solving. Journal of Child Psychology and Psychiatry, 17(2), 89–100.\n\nZimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. Theory Into Practice, 41(2), 64–70.\n數位教材與技術文件：Google AI Studio 官方文件、Dify 官方操作指南，以及每週精選之 AIED、學習科技與人機互動最新期刊文獻（開學前統一公告於課程平台）。",
+  "teaching_method": "講授\n研討\n實習/實驗\n個別指導",
+  "grading_policy": "課堂參與、工作坊演練與同儕審查：10%（每週實作進度完成度、W5 紅隊踢館測試投入度與同儕建議品質）\n\n迭代一：專題提案（W3）與 v1.0 紅隊診斷（W5）：15%（M1 提案口頭說明、1 頁微型 PRD、v1.0 核心原型與紅隊破防診斷表）\n\n迭代二：v2.0 完稿（W7）與期中首次場域試用診斷（W9）：25%（具防代勞與 CSV 匯出之 Prototype 2.0、首次場域試用 Log 與觀察紀錄、M3 期中診斷報告與 v3.0 改版規格）\n\n迭代三：v3.0 最終原型、複測報告與 Demo Day（W16）：35%（依期中證據改版之 Prototype 3.0（含雲端 Log 與教師檢視）、三代演進對照分析、設計原則提煉與 M4 期末發表）\n\nAI 協作歷程與三輪設計反思日誌：15%（關鍵 Prompt 修正、除錯決策、版本演進與避免認知外包之個人反思）",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限網路學習科技研究所碩士在職專班。"
+    }
+  ]
+}

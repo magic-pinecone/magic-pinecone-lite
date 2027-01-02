@@ -1,0 +1,22 @@
+{
+  "serial_no": "63001",
+  "objectives": "課程結束後，能以Matlab進行簡單的資料處理、彙整及視覺化。",
+  "content": "1.\t認識Matlab\n\n2.\tMatlab 基本運算\n\n3.\t資料型態與輸出控制\n\n4.\t陣列的基本操作與運算\n\n5.\t二維平面繪圖\n\n6.\t三維空間繪圖\n\n7.\t特殊圖形的繪製\n\n8.\t使用M檔案與函數\n\n9.\t程式控制流程\n\n10.\t字串的處理\n\n11.\t其它的資料型態\n\n12.\t基礎數值分析\n\n13.\t曲線擬合與插值法\n\n14.\t微積分與常微分方程式\n\n15.\tMatlab的符號運算\n\n16.\t進階符號運算\n\n17.\t檔案的處理\n\n(提供延伸學習)\n\n18.\tGUI程式設計\n\n19.\t進階GUI程式設計\n\n20.\t使用SIMULINK\n\n21.\t數位影像處理\n\n22.\t使用Matlab呼叫C函數",
+  "books": "Matlab 程式設計(第2版), 洪維恩, ISBN：9789863121404\nOnline material",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "作業: 50％\n小組合作: 15％\n期中考: 15％\n期末考: 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限太空科學與工程學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限太空科學與工程學系。年級:限二年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "身份:限申請校學士。"
+    }
+  ]
+}

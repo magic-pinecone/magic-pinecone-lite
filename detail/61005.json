@@ -1,0 +1,18 @@
+{
+  "serial_no": "61005",
+  "objectives": "本課程訓練大氣科學系學生用 Python 處理觀測與網格資料、繪圖及製作動畫，並學習運用 AI agent 完成任務。\n修畢後，學生能：\n(1) 讀取測站與 NetCDF 網格資料，繪製時間序列圖與地圖；\n(2) 自行下載觀測資料，處理缺測、時區與單位；\n(3) 將簡單的方程式寫成程式、做成動畫，並檢查結果是否合理；\n(4) 將氣象問題寫成 AI agent 可執行的任務說明，驗證其結果，並能說明每一段程式。",
+  "content": "本課程以課堂示範與實作並行，各週主題如下：\n1.  環境檢查、從 Fortran 到 Python\n2.  Python 函數、Git 與 AI agent 入門\n3.  NumPy 與 Matplotlib\n4.  下載測站資料與 pandas\n5.  撰寫任務說明：以 API 取得觀測資料\n6.  NetCDF 與 xarray\n7.  Cartopy 地圖與風場\n8.  期中考\n9.  方程式變成程式：時間步進\n10.  MetPy 與探空分析\n11.  氣候平均與距平：海冰與 ONI\n12.  將計算結果做成動畫\n13.  隨空間變化的方程式：平流（專題）\n14.  計算結果的檢查（專題）\n15.  讀懂並檢查 AI 寫的程式（專題）\n16.  期末考",
+  "books": "不指定教科書，使用自編講義與程式。參考書：\n1.  Project Pythia Foundations：第 2–4、6、7、11 週（Git、NumPy、Matplotlib、pandas、xarray、Cartopy）\n2.  MetPy 高空探空教學：第 10 週\n3.  Matplotlib 動畫教學：第 12–13 週",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "每週程式作業 25%、專題作業 20%、期中考（紙筆）25%、期末考（紙筆）30%。",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限大氣科學學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限大氣科學學系、輔系-大氣科學系、雙主修-大氣科學系。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "serial_no": "93001",
+  "objectives": "本課程為一學期, 目標為針對化材系大一學生教授基本且必要之普通化學概念",
+  "content": "1. 基礎化學\n2. 氣體、液體、固體\n3. 原子結構與化學鍵\n4. 化學動力學與平衡\n5. 酸和鹼\n6. 熱化學與熱力學",
+  "books": "Chemistry 11e AE\nSteven S. Zumdahl, Susan A. Zumdahl, Donald J. DeCoste\n(滄海圖書代理)",
+  "teaching_method": "講授",
+  "grading_policy": "期中考 45％; 期末考 45％; 出席 10％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學工程與材料工程學系。"
+    }
+  ]
+}

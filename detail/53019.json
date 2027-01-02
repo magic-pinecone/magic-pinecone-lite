@@ -1,0 +1,14 @@
+{
+  "serial_no": "53019",
+  "objectives": "本課程主要目標為介紹凸最佳化基本理論、方法，包含凸集合、凸函式、各式凸最佳化問題、K.K.T.定理、對偶問題等及其於無線通訊與訊號處理領域之應用，學生修習完本課程後將具備處理最佳化問題能力。",
+  "content": "週次\t內容\t備註\n\n1\t最佳化方法與問題簡介\n\n2\t矩陣代數\n\n3\t矩陣代數\n\n4\t凸集合\n\n5\t凸集合\n\n6\t凸函式\n\n7\t凸函式\n\n8\t凸最佳化問題\n\n9\t期中考\n\n10\t凸最佳化問題\n\n11\t凸最佳化軟體介紹與實作\n\n12\t對偶問題\n\n13\t對偶問題\n\n14\tKarash-Kuhn-Tucker (KKT) 條件\n\n15\tKarash-Kuhn-Tucker (KKT) 條件\n\n16\t內點方法\n\n17\t其他最佳化方法及無線通訊與訊號處理應用\n\n18\t期末專題",
+  "books": "1.\t教科書(中文)：\n教科書(英文)：Boyd and Vandenberghe, Convex Optimization, Cambridge University Press, Cambridge, 2004. Available online: http://www.stanford.edu/~boyd/cvxbook/\n2.\t參考書(中文)：\n參考書(英文)：E. K. P. Chong and S. H. Zak, An Introduction to Optimization, 2nd, John Wiley and Sons, Inc., 2001.",
+  "teaching_method": "講授\n\n實習/實驗\n\n其他",
+  "grading_policy": "the homework (exercise, exam, paper study)\t40％\nthe midterm exam\t                    35％\nthe final project report\t                25％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限通訊工程學系碩士班、通訊工程學系博士班。"
+    }
+  ]
+}

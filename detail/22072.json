@@ -1,0 +1,14 @@
+{
+  "serial_no": "22072",
+  "objectives": "\"The goal of this class is to understand what kind of calculation is done in quantum chemistry, molecular dynamics and plane-wave based DFT package programs and to learn which method to use for the problems you want to solve!\"",
+  "content": "\"We will first learn the mathematical basics behind quantum chemistry calculations, the calculation on energies of electrons. Then we will study how these energies affect the motion of the nucleus, ie, understanding molecular structure and reaction. Next we will survey the methods used to simulate various spectra that the experimentalists take. Lastly to practice the calculation methods that was learned in class, each student will decide on a research project and perform calculation. On the final day the students will present an oral presentation on their calculation results.\"",
+  "books": "\"(1) Modern Quantum Chemistry, Attila Szabo and Neil S. Ostlund\n(2) Computational Physics, J. M. Thijssen\"",
+  "teaching_method": "講授",
+  "grading_policy": "100% Examination",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限物理學系碩士班、物理學系博士班。"
+    }
+  ]
+}

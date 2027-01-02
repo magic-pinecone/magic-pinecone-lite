@@ -1,0 +1,18 @@
+{
+  "serial_no": "32031",
+  "objectives": "本課程的主要目標為介紹雲端地理資訊系統之背景、設計與建造時所需瞭解的必要知識、及相關應用。本課程亦將引導學生使用網際網路程式設計實作雲端地理資訊系統。",
+  "content": "(1) 雲端地理資訊系統之簡介\n(2) 雲端地理資訊系統架構\n(3) 資料庫管理系統基本觀念\n(4) 地理空間網路\n(5) 地理資訊混搭\n(6) 行動式地理資訊系統\n(7) 志願式地理資訊\n(8) 感測物聯網",
+  "books": "授課教師準備之上課講義。\n參考書：\n• Fu, P. and Sun, J., 2010. Web GIS: Principles and Applications. 1st edition, ESRI Press: Redlands, USA. ISBN 978-1-58948-245-6.\n• Worboys, M. and Duckham, M., 2004. GIS: A Computing Perspective. 2nd edition, CRC Press: Boca Raton, USA. ISBN 0-415-28375-2.\n• Rigaux, P., Scholl, M., and Voisard, A., 2002. Spatial Databases: With Application to GIS. 1st edition, Morgan Kaufmann Publishers: San Francisco, USA. ISBN 978-1-55860-588-6.",
+  "teaching_method": "講授\n\n其他",
+  "grading_policy": "• 實作成績（30％）\n• 學期專案（30％）\n• 期末考試（25％）\n• 課程參與（15％）",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系。年級:限二年級、三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限土木工程學系。年級:限四年級。"
+    }
+  ]
+}

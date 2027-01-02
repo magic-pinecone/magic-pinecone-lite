@@ -1,0 +1,9 @@
+{
+  "serial_no": "66013",
+  "objectives": "本課程之目標為使修課學生(1)具備環境系統分析基本概念、(2)具備轉換環境管理問題為數理規劃模式之能力、(3)能應用不同優化方法求解數理規劃模式、(4)能分析求解結果並提供作為協助決策之資訊",
+  "content": "本課程首先介紹環境系統分析於環境管理之概念與問題應用，接著分別介紹最佳化方法(optimization)與模擬優選方法(simulation)；其中最佳化方法包含線性規劃、敏感度分析與對偶理論、整數規劃、動態規劃，模擬優選方法包含禁忌演算法、模擬退火演算法、遺傳演算法。",
+  "books": "“童慶斌，「環境系統分析」講義，台灣大學，生物環境系統工程學系。\nHaith, D.A., Environmental System Analysis.\nChang, Ni-bin, Systems Analysis for Sustainable Engineering: Theory and Applications\nGlover, F. and M. Laguna, 1997. Tabu Search. Kluwer Academic Publishers, Boston, MA, USA.\nGoldberg, D. E. 1989. Genetic Algorithms in Search, Optimization, and Machine Learning. Addison-Wesley Publishing Company, Inc, Reading, MA, USA.\nLoucks, Daniel P. and van Beek, Eelco, ““Water Resource Systems Planning and Management: An Introduction to Methods, Models, and Applications““.“",
+  "teaching_method": "講授",
+  "grading_policy": "“作  業   (35％)\n期中考  (30％)\n期末考  (30％)\n平時評量 (  5％)“",
+  "distribution_conditions": []
+}

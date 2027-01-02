@@ -1,0 +1,30 @@
+{
+  "serial_no": "22036",
+  "objectives": "建立學生基本現代天文學知識",
+  "content": "本課程將延續普通天文學I，繼續介紹現代天文學相關知識，包括:、太陽、恆星形成、恆星演化、緻密天體、雙星系統、銀河系、星系、宇宙論等",
+  "books": "Astronomy by Fraknoi, Morrison, Wolff 本書可以合法免費下載\n\nAstronomy Today, 9th edition, by Chaisson and McMillan",
+  "teaching_method": "講授",
+  "grading_policy": "期中考(35％)\n期末考(35％)\n口頭報告(20％)\n課堂表現(10％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限物理學系、理學院學士班。年級:限二年級。指定課程:必須先修PH2033。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限物理學系、理學院學士班。年級:限非二年級。指定課程:必須先修PH2033。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限學分學程-天文。指定課程:必須先修PH2033。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限學分學程-太空科技與工程。指定課程:必須先修PH2033。"
+    },
+    {
+      "priority": 4,
+      "rule": "學制:限學士班。指定課程:必須先修PH2033。"
+    }
+  ]
+}

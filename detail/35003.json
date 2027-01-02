@@ -1,0 +1,18 @@
+{
+  "serial_no": "35003",
+  "objectives": "“The objectives of this course are:\n(1) help equip students with basic concepts of quality management in construction, and\n(2) familiarize students with common statistical and analytical approachs and tools for quality management.“",
+  "content": "1. Introduction to quality management\n2. Quality planning\n3. Statistical methods and applications.\n4. Quality analytical methods and applications.\n5. Quality House\n6. Failoure Mode and Effect Analysis (FMEA)\n7. Quality assurance and audit",
+  "books": "No textbook",
+  "teaching_method": "講授\n研討\n\n其他",
+  "grading_policy": "Homework assignments (individual and group): 50％\nExam (including quizzes): 40％\nClass participation: 5％\nAttendance: 5％ (One absence is permitted for any reason. Each additional absence will result in a 1% grade deduction. Accumulating two instances of tardiness will be considered equivalent to one absence)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系營建管理碩士班。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限土木工程學系營建管理博士班。"
+    }
+  ]
+}

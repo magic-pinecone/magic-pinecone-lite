@@ -1,0 +1,18 @@
+{
+  "serial_no": "34040",
+  "objectives": "Through class lectures and real-design oriented assignment, instruct students how to practice a real process design work. Students will learn how to apply the basic chemical engineering knowledge to design a real operation unit or a chemical plant and how to be a good engineer in the future career.",
+  "content": "1.電子精密化學品之產業應用\n2.陶瓷與金、銀等金屬複合材料系統製程之探討\n3.製程設計流程\n4.微、奈米粒子及三滾筒機分散特論\n5.精密化學品材料工程設計\n6.法規與實務",
+  "books": "呂維明、錢義隆、黃孝平、余政靖, 化工程序設計概論, 高立 (2011).\n教材及講義(自編)；相關網站網頁資料",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "作業：50%\n口頭報告：50%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系碩士班、化學工程與材料工程學系博士班、化學工程與材料工程學系工學博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學工程與材料工程學系。年級:限四年級。"
+    }
+  ]
+}

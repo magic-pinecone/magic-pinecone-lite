@@ -1,0 +1,22 @@
+{
+  "serial_no": "33033",
+  "objectives": "流體力學課程旨在引導學生建立對流場之基本概念與流體運動相關物理現象的系統性理解。透過本課程的學習，學生將能了解流體的基本性質，並運用數學與物理的方法闡述質量與動量守恆定律以及因次分析等核心觀念，從而奠定分析與理解流體力學工程問題所需的理論基礎。期望學生完成本課程後，不僅具備嚴謹的流體力學思維能力，亦能將所學知識靈活應用於各類與流體力學相關之工程與跨領域應用中。",
+  "content": "(1) 簡介\n(2) 流體靜力學\n(3) 流體動力學\n(4) 白努力方程式\n(5) 控制體積分析\n(6) 流場微分分析\n(7) 因次分析",
+  "books": "Gerhart, P. M., Gerhart, A. L., ＆ Hochstein, J. I. (2016). Munson, Young and Okiishi‘s fundamentals of fluid mechanics. John Wiley ＆ Sons.",
+  "teaching_method": "講授\n研討\n\n個別指導",
+  "grading_policy": "(1) 課堂出席 : 5％\n(2) 課後作業及小考 : 30％\n(3) 期中考 : 30％\n(4) 期末考 : 35％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系。年級:限二年級。班別:限B。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限機械工程學系。年級:限三年級、四年級。班別:限B。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限機械工程學系。"
+    }
+  ]
+}

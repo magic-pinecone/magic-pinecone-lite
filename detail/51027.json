@@ -1,0 +1,18 @@
+{
+  "serial_no": "51027",
+  "objectives": "了解數位通訊系統的調變、解調變、來源編碼和通道編碼等，和雜訊及衰退對數位通訊所造成的影響。",
+  "content": "1 Baseband Binary Data Transmission\n2 Coherent Binary Digital Communication Systems\n3 Coherent Binary Digital Communication Systems\n4 Noncoherent Binary Digital Communication Systems\n5 ISI and Equalization\n6 PAM and Fading Channels\n7 QPSK, OQPSK, MSK\n8 MSK\n9 Midterm Examination\n10 Signal Space Analysis\n11 Signal Space Analysis and MPSK\n12 QAM and FSK\n13 Moncoherent M-ary Modulation, Spread Spectrum and Multicarrier Modulation\n14 Information Theory\n15 Source Coding\n16 Channel Coding and Block Codes\n17 Block Codes and Convolutional Codes\n18 Final Examination“",
+  "books": "教科書: Principles of Communications: Systems, Modulation, and Noise, 7th edition -Authors: Rodger E. Ziemer and William H. Tranter -Publisher: Wiley; 7th edition, 2014\n參考書:S. Haykin, Communication Systems, 4th edition“",
+  "teaching_method": "講授",
+  "grading_policy": "期中考 40％\n期末考40％\n作業20％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限雙主修-電機工程學系。"
+    }
+  ]
+}

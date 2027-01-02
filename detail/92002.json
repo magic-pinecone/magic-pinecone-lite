@@ -1,0 +1,14 @@
+{
+  "serial_no": "92002",
+  "objectives": "講授量子科技基本知識，解釋量子基本原理與理論，介紹量子物理的數學工具，加強學生對於量子物理現象及其理論的了解，建立學生獨立思考與基本概念，藉由量子物理的了解以增強學生邏輯觀念，進而培養學生自然觀與世界觀，使學生具備未來量子科技應用所需之知識，提供學生追求高深學術研究的基礎，兼顧應用與學術研究之知識，帶動國家與社會之科技發展。",
+  "content": "1.\t古典計算原理\n\n2.\t可逆計算原理\n\n3.\t可逆線路合成\n\n4.\t量子代數I\n\n5.\t量子代數II\n\n6.\t量子位元控制\n\n7.\t量子閘\n\n8.\t量子線路設計\n\n9.\t糾纏與量子傳輸\n\n10.\t期中考.\n\n11.\t量子平行化運算\n\n12.\tDeutsch-Jozsa 演算法\n\n13.\t尋找週期演算法與量子相位計算\n\n14.\t振幅放大演算法\n\n15.\t搜尋演算法\n\n16.\t期末考\n\n17.\t量子程式寫作I\n\n18.\t量子程式寫作II",
+  "books": "教科書: Quantum  Computing: A Gentle Introduction、Eleanor Rieffel and Wolfgang Polak、The MIT Press、2011\n\n參考書:\n\n(1)\t Principles of Quantum Computation and Information 、 Giuliano Benenti, Giulio Casati and Giuliano Strini、World Scientific、2019\n(2)\tQuantum Computer Science: An Introduction、N. David Mermin、Cambridge University Press、2007",
+  "teaching_method": "講授",
+  "grading_policy": "課堂參與 : 40％\n期中考：30％\n期末考：30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限學分學程-量子技術。"
+    }
+  ]
+}

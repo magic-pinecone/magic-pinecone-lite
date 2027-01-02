@@ -1,0 +1,14 @@
+{
+  "serial_no": "49005",
+  "objectives": "學習操作實證研究方法所需的迴歸分析",
+  "content": "資料處理\n敘述統計：單變數，與多變數之相關\n檢定統計：簡單迴歸分析\n檢定統計：複迴歸分析與控制變數",
+  "books": "1. Assigned papers and related empirical data.\n2. 愛上統計學第4版\n3. SAS EG OnDemand SAS OnDemand for Academics",
+  "teaching_method": "講授\n研討\n實習/實驗",
+  "grading_policy": "課前準備 25%\n課堂參與 50%\n課後作業 25%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限會計研究所企業資源規劃會計碩士在職專班。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "serial_no": "61006",
+  "objectives": "近年來，全球暖化已對地球造成顯著衝擊 ，包含重大洪水事件、野火與熱帶氣旋等災害。此外，部分過去少見的極端事件 ，例如今年尼泊爾發生的山洪暴發，亦被認為與全球氣溫上升有關。氣候調適 (adaptation) 與減緩 (mitigation) 雖為降低全球暖化的長期途徑，但成效緩慢。氣候干預 (climate intervention)，特別是太陽輻射管理 (solar radiation management, SRM) ，已成為可快速減輕全球暖化衝擊的候選方案。\n目前已被研究的 SRM 主要有三種途徑：平流層氣膠注入 (Stratospheric Aerosol Injection, SAI)、海洋雲增亮 (Marine Cloud Brightening, MCB) 與卷雲薄化 (Cirrus Cloud Thinning, CCT)。",
+  "content": "本課程第一部分將先以講授方式介紹 何謂太陽輻射管理 (SRM) 及上述三種主要途徑，並探討各途徑的優缺點，以及治理與倫理層面的考量。\n第二部分則由學生進行資料分析，透過數項指定的小型作業及專題，進一步了解SRM對氣候的反應及影響。",
+  "books": "Optional textbook: Pandora’s Toolbox: The Hopes and Hazards of Climate Intervention, by Wake Smith",
+  "teaching_method": "講授\n研討\n實習/實驗\n個別指導",
+  "grading_policy": "Class/meeting participation and reflection: 30%\nClass projects (a final project that each student will present to the class): 70%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限學士班。年級:限二年級、三年級、四年級。"
+    }
+  ]
+}

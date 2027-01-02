@@ -1,0 +1,9 @@
+{
+  "serial_no": "26038",
+  "objectives": "以物理光學、電磁學的角度切入超穎光學系統設計\n建立微光學與超穎光學系統觀念\n以商用軟體設計超穎光學系統",
+  "content": "1. review of geometric optics\n2. aplanatic condition and equal path theory\n3. single metalens (aberration)\n4. single metalens (oblique incidence)\n5. Telecentric / nontelecentric system (single metalens)\n6. Large FoV metaoptics system\n7. multi-metalens system\n8. refractive-meta-hybrid metaoptics system\n9. Zoom metaoptics",
+  "books": "無",
+  "teaching_method": "講授",
+  "grading_policy": "midterm exam (30%), homework (30%)\nfinal oral report (40%)",
+  "distribution_conditions": []
+}

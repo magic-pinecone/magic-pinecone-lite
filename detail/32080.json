@@ -1,0 +1,14 @@
+{
+  "serial_no": "32080",
+  "objectives": "培養學生應用最佳化模式於各類土木工程實務問題之能力。",
+  "content": "1.數學規劃基本理論\n2.最佳化軟體介紹\n3.航空營運管理應用分析\n4.公共工程營建管理應用分析\n5.大眾運輸規劃管理應用分析\n6.最佳化財務規劃應用分析\n7.結構設計應用分析\n8.大地工程設計應用分析\n9.海運管理塵用分析\n10.個案研究",
+  "books": "上課講義",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "Class paticipation( 20 ％)\nTerm project( 80 ％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系碩士在職專班。"
+    }
+  ]
+}

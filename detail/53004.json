@@ -1,0 +1,30 @@
+{
+  "serial_no": "53004",
+  "objectives": "學生須學會電晶體電路分析, 頻率響應, 運算放大器電路, 電流源與差分放大器。",
+  "content": "1\tIntrod. to Frequency Response (FR)\n2\tBipolar Transistor FR I\n3\tBipolar Transistor FR II\n4\tMOS FR I\n5\tMOS FR II\n6\tAMP FR\n7\tOutput Stage and Power Amplifiers\n8\tPA Circuits\n9\tThe Ideal Operational Amplifier\n10\tOP Circuits\n11\tIntegrated Circuit Biasing and Active Loads\n12\tBiasing Circuits I\n13\tBias Circuits II\n14\tActive load Circuits\n15\tDifferential and Multistage Amplifiers\n16\tDifferential Circuits\n17\tMultistage OP\n18\tFinal Exam",
+  "books": "教科書：D. A. Nearmen, Microelectronics, 4th ed. 2010. Ch 7-11\n參考書：S. Smith, Microelectronic Circuits, Oxford University Press, 7th ed., 2016.",
+  "teaching_method": "講授\n\n其他",
+  "grading_policy": "考試 80％\n作業 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限通訊工程學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限通訊工程學系、資訊電機學院學士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-通訊工程學系、雙主修-通訊工程學系、第二專長-通訊工程。"
+    },
+    {
+      "priority": 4,
+      "rule": "學制:限學士班。指定課程:必須先修CO2005。"
+    },
+    {
+      "priority": 4,
+      "rule": "學制:限學士班。指定課程:必須先修EE2001。"
+    }
+  ]
+}

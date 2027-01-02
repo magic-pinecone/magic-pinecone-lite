@@ -1,0 +1,18 @@
+{
+  "serial_no": "62064",
+  "objectives": "讓學生理解逆推問題的數學理論，並利用電腦程式將逆推方法應用於不同的地球物理問題。",
+  "content": "“本課程將系列介紹各種線性逆推方法，並藉由例題演算及電腦程式(主要用Matlab)來探討逆推方法在地球物理問題上的應用。主要的課程內容包含“線性逆推”的四大主題：(1)線性迴歸的統計意義—最大概似法(2)逆推結果的解析度分析(3)不適定問題的正規化與穩定性分析(4)疊代法“",
+  "books": "“教科書: Aster, R. C., B. Borchers, and C. H. Thurber (2013), Parameter Estimation and Inverse Problems, 2nd ed., Academic Press, 360pp.參考書: Menke, W. (2012), Geophysical Data Analysis: Discrete Inverse Theory, 3rd ed., Academic Press, 293pp.“",
+  "teaching_method": "講授",
+  "grading_policy": "作業：80％,  研究計畫口頭報告： 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限地球科學學系地球物理碩士班、地球科學學系地球物理博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限地球科學學系。年級:限四年級。"
+    }
+  ]
+}

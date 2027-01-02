@@ -1,0 +1,14 @@
+{
+  "serial_no": "40004",
+  "objectives": "由指導教授進行論文指導",
+  "content": "由指導教授進行論文指導",
+  "books": "自行編列",
+  "teaching_method": "個別指導",
+  "grading_policy": "論文撰寫100%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限管理學院高階主管企管碩士班。"
+    }
+  ]
+}

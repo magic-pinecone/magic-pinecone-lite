@@ -1,0 +1,14 @@
+{
+  "serial_no": "32076",
+  "objectives": "Research assistant training",
+  "content": "Training for research assistants",
+  "books": "No textbook",
+  "teaching_method": "實習/實驗",
+  "grading_policy": "100% research",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    }
+  ]
+}

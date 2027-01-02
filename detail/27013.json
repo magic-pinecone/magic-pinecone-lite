@@ -1,0 +1,14 @@
+{
+  "serial_no": "27013",
+  "objectives": "本課程旨在建立學生對靜息態與認知作業腦訊號的非線性資料分析能力。讓學生了解靜息態與認知作業腦訊號的不同之處，以及如何採取適當的策略進行資料分析。",
+  "content": "The course focuses on the following topics, each will be discussed throughout the entire semester\n1. Brain waves from resting states and from cognitive tasks\n2. Methods of Adaptive Data Analysis\n3. How to measure and quantify nonlinearity and complexity\n4. Brain connectivity\n5. ICA and Source Localization",
+  "books": "自編教材",
+  "teaching_method": "講授\n研討\n實習/實驗",
+  "grading_policy": "出席：20%; 文獻探討：40% ; 報告：40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限認知神經科學研究所碩士班、認知神經科學研究所博士班、跨領域神經科學博士學位學程(台灣聯合大學系統)、跨領域神經科學國際研究生博士學位學程。"
+    }
+  ]
+}

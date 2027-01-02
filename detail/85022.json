@@ -1,0 +1,14 @@
+{
+  "serial_no": "85022",
+  "objectives": "1\t     Biochip application\n2\t     Transformation\n3\t     Introduction of microarray I\n4\t     Workshop I: microarray analysis\n5\t     Introduction of real-time PCR\n6\t     Introduction of flow cytometry\n7\t     Introduction of western blotting, protein array and tissue array\n8\t     Introduction of bioinformatics\n9\t     Introduction of next generation sequencing\n10\t     Workshop II: RNseq analysis\n11\t     Workshop III: SNP array analysis\n12\t     Workshop IV: PGS/PGD analysis\n13\t     Student report I (1-4)\n14\t     Student report II (5-8)\n15\t     Student report III (9-12)\n16\t     Student report IV (13-14)",
+  "content": "1\t     Biochip application\n\n2\t     Transformation\n\n3\t     Introduction of microarray I\n\n4\t     Workshop I: microarray analysis\n\n5\t     Introduction of real-time PCR\n\n6\t     Introduction of flow cytometry\n\n7\t     Introduction of western blotting, protein array and tissue array\n\n8\t     Introduction of bioinformatics\n\n9\t     Introduction of next generation sequencing\n\n10\t     Workshop II: RNseq analysis\n\n11\t     Workshop III: SNP array analysis\n\n12\t     Workshop IV: PGS/PGD analysis\n\n13\t     Student report I (1-4)\n\n14\t     Student report II (5-8)\n\n15\t     Student report III (9-12)\n\n16\t     Student report IV (13-14)",
+  "books": "無",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "報告100％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系人工智慧精準醫療碩士在職專班。"
+    }
+  ]
+}

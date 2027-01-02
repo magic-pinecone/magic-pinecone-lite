@@ -1,0 +1,14 @@
+{
+  "serial_no": "52053",
+  "objectives": "建立學生物聯網與非地面網路理論基礎並培養學生實作經驗。",
+  "content": "1。無線網路定位技術\n2。3GPP LTE 中的OTDOA 定位協議\n3。時間同步\n4。無線感測網路之拓撲控制\n5。非地面網路",
+  "books": "無線感測網路之架構與協定",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "期中考30%\n實驗30%\n3GPP Spec 報告30%\n出席10%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系碩士班、資訊工程學系軟體工程碩士班、資訊工程學系AI碩士班、資訊工程學系博士班。"
+    }
+  ]
+}

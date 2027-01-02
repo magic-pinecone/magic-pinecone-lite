@@ -1,0 +1,26 @@
+{
+  "serial_no": "61013",
+  "objectives": "天氣學要綜合的觀察並了解天氣系統的結構、動力之來源、及運動過程。\n1.會從各個角度（1-D, 2-D, 3-D, 4-D, 至 5-D）去看一個系統，及系統間之交互作用---所以叫做「綜觀」\n2.要了解系統運動的原因，就要找出其作用力為何？包括熱力與動力（即牛頓運動定律 F = ma…）。（波動之恢復力）\n3.熱力上，熱空氣上升，冷空氣下降，就會造成天氣現象（雲騰致雨、露結為霜）---潛熱釋放及靜力不穩定。造成空氣上升的因素有那些？\n4.動力上，能量的轉換，動能或可用位能的釋放，藉由動力不穩定度的作用。（正壓、斜壓、慣性不穩定等）所以，要有天氣系統（有雲有雨有風等），就要有能量的來源及水氣的供應（含潛熱釋放）\n目標：\n1.強化動力學之概念。從動力及熱力學，了解大氣之「穩定、平衡」狀態（條件）為何。--- 大氣的平衡狀態。\n2.找出什麼因素（動力或熱力條件）破壞了大氣的平衡（穩定）狀態。其能量的來源及物理過程為何？位置？\n3.了解天氣系統的結構、特性、及變化過程。\n4.子曰：「易者，易也，不易也」。易之三義：簡易、變易、不易。與物理學及天氣學之關係。“",
+  "content": "（一） 天氣學簡介\n（二）天氣圖與熱力圖\n（三） 大氣的熱力過程與斜溫圖的應用\n（四）純量分析的原理與應用\n（五）地面天氣圖的分析\n（六）高空等壓面天氣圖分析\n（七）剖面圖的分析\n（八）大氣的平均結構",
+  "books": "1.「天氣學」,1991, 林元弼、湯明敏、包澄瀾及陳森娥。明文書局，412P.\n2. Palmen, E. and C.W. Newton, 1969: Atmospheric Circulation Systems. 603pp.\n3. Bluestein, H.B., 1992: Synoptic-Dynamic Meteorology in Midlatitudes. QC874  B68\nVol.I: Principles of Kinematics and Dynamics.  431 pp.\nVol.II: Observations and Theory of Weather Systems. 594 pp.  Oxford U. Press.\n4. Petterssen, S., 1956: Weather Analysis and Forecasting. Vol.I (428pp) and Vol.II (266pp)\n5. Saucier, W.J., 1965: Principles of Meteorological Analysis. 438pp.\n6. 江火明老師及曾仁佑老師之講義。",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "平時評量 10 ％ 期中評量 30 ％ 期末評量 30 ％ 實習作業 30 ％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限大氣科學學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限大氣科學學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-大氣科學系、雙主修-大氣科學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限大氣科學學系大氣物理碩士班。"
+    }
+  ]
+}

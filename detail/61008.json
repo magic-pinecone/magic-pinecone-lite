@@ -1,0 +1,14 @@
+{
+  "serial_no": "61008",
+  "objectives": "透過基本的數學方程式推導過程，了解成雲降雨的物理機制與過程。",
+  "content": "“1.  Thermodynamics of Dry Air\n\n2.  Water Vapor and its Thermodynamic Effects\n\n3.  Parcel Buoyancy and Atmospheric Stability\n\n4.  Mixing and Convection\n\n5.  Formation of Cloud Droplets\n\n6.  Droplet Growth by Condensation\n\n7.  Initiation of Rain in Nonfreezing Clouds\n\n8.  Formation and Growth of Ice Crystals\n\n9.  Rain and Snow\n\n10. Precipitation Processes“",
+  "books": "“A Short Course in Cloud Physics, 3rd Edition” by Rogers, R.R., and M.K. Yau,, Pergamon Press, 293 pp“",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "“作業:15％\n上台報告:15％\n期中考:30％\n期末考:40％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限學士班。年級:限二年級、三年級、四年級。"
+    }
+  ]
+}

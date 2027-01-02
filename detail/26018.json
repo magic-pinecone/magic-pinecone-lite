@@ -1,0 +1,18 @@
+{
+  "serial_no": "26018",
+  "objectives": "本課程在介紹波動光學中的干涉特性與原理，在應用上將干涉現象運用在薄膜光學與干涉儀上。",
+  "content": "“OS6016 Syllabus\n\nLecture Section Covered\n\nLecture 1 Introduction\n\nLecture 2 Maxwell’s Eq., Wave Eq.\n\nLecture 3 Wave Eq.(con’t), Polarization\n\nLecture 4 Polarization(con’t), Retarder, Compensator\n\nLecture 5 Basic interference, Beam division\n\nLecture 6 Coherence\n\nLecture 7 Coherence (con’t)\n\nMidterm Exam Test 1~7 lectures\n\nLecture 8 Two-beam interference\n\nLecture 9 Two-beam interference(con’t)\n\nLecture 10 Multi-beam interference\n\nLecture 11 Multi-beam interference(con’t)\n\nLecture 12 Thin films\n\nLecture 13 Multilayer films\n\nLecture 14 Interferometry\n\nLecture 15 Interferometry (con’t)\n\nFinal Exam Test all lectures“",
+  "books": "“Primary References\n陳昇暉:    干涉光學講義(2022)\nE. Hecht:    Optics 5th Ed 2016\n\nSecondary references\nM. Born and E. Wolf:    Principles of Optics 7th Ed 2002\nD.G. Smith:     Field Guide to Physical Optics 2013\nE. Goodwin ＆ J. Wyant:  Field Guide to Interferometric Optical Testing 2006\nMalacara:     Optical shop Testing 3rd Ed 2007\nhttps://onlinelibrary.wiley.com/doi/book/10.1002/9780470135976\nF. Tr?ger:     Handbook of lasers and optics 2nd Ed 2012\nhttps://link.springer.com/book/10.1007/978-3-642-19409-2\nP. Hariharan:     Optical Interferometry“",
+  "teaching_method": "講授",
+  "grading_policy": "“學期成績包含期中考與期末考。 期末成績分配如下:\n期中考 40％\n期末考 60％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限光電科學與工程學系、光電科學與工程學系碩士班、光電科學與工程學系半導體光電科技碩士班、光電科學與工程學系碩士在職專班、光電科學與工程學系博士班、光電博士學位學程(台灣聯合大學系統)。"
+    },
+    {
+      "priority": 1,
+      "rule": "系所:限理學院學士班。"
+    }
+  ]
+}

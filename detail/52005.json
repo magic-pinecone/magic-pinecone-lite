@@ -1,0 +1,26 @@
+{
+  "serial_no": "52005",
+  "objectives": "學習微分方程，訓練數理邏輯能力以及訊號處理基礎",
+  "content": "“綱要：學習常微分方程的格式、來源、理論、及其解法\n課程內容：\n1. First-Order Differential Equations\n2. Second-Order Differential Equations\n3. The Laplace Transform\n4. Series Solutions of Differential Equations, Special Functions\n5. Systems of Differential Equations\n6. Fourier Analysis“",
+  "books": "\"教科書：Erwin Kreyszig, Advanced Engineering Mathematics (International Adaptation) Version, 11th Edition, John Wiley & Sons, Inc., 2025.\"",
+  "teaching_method": "講授",
+  "grading_policy": "期中考一 25％\n期中考二 25％\n期末考     25％\n作業、課堂參與暨習題演習 25％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系。年級:限一年級。班別:限B。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊工程學系。年級:限二年級、三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊電機學院學士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限雙主修-資訊工程學系。"
+    }
+  ]
+}

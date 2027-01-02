@@ -1,0 +1,34 @@
+{
+  "serial_no": "21025",
+  "objectives": "本課程將介紹統計方法的理論與應用，特別著重於機率模型、現代統計概念，以及在數學架構下所發展的統計方法。課程內容包含隨機變數及其各種性質、點估計、區間估計與假設檢定等主題。目標讓學生具備基本統計知識並運用統計思維處理問題。",
+  "content": "1.機率論\n2.隨機變數\n3.聯合分布\n4.期望值\n5.極限理論\n6.抽樣分配\n7.點估計\n8.假設檢定與區間估計",
+  "books": "1. Rice, John A. (2007), Mathematical Statistics and Data Analysis, 3rd Edition. Duxbury Press.\n2. Roussas, G. G. (1997), A Course in Mathematical Statistics, 2nd Edition. Academic Press.\n3. Hogg, R. V., McKean, J. W., and Craig, A. T. (2018), Introduction to Mathematical Statistics, 8th Edition. Pearson Prentice Hall.",
+  "teaching_method": "講授",
+  "grading_policy": "作業 & 小考 40% 期中考 30% 期末考 30%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系。年級:限二年級。班別:限B。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限理學院學士班。年級:限二年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限數學系。年級:限三年級、四年級。班別:限B。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限理學院學士班。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 6,
+      "rule": "系所:限學分學程-人工智慧工業應用。"
+    },
+    {
+      "priority": 7,
+      "rule": "系所:限領域專長-金融數學。"
+    }
+  ]
+}

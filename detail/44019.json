@@ -1,0 +1,22 @@
+{
+  "serial_no": "44019",
+  "objectives": "促進學生接觸更多經濟相關領域的最新研究課題。",
+  "content": "各領域學者的最新研究議題",
+  "books": "自編",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "依出席與提問次數計分\n詳細計分方式於課堂公告",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限經濟學系碩士班。年級:限一年級、二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限經濟學系博士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限經濟學系碩士班。"
+    }
+  ]
+}

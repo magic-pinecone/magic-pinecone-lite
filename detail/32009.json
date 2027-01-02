@@ -1,0 +1,22 @@
+{
+  "serial_no": "32009",
+  "objectives": "學習工程分析所需要的基本數學原理與分析方法。",
+  "content": "1. 向量微分\n2. 向量積分\n3. 向量空間\n4. 矩陣與線性系統\n5. 特徵值與特徵向量",
+  "books": "“Advanced Engineering Mathematics, 10/e by Erwin Kreyszig, John Wiley ＆ Sons.“",
+  "teaching_method": "講授",
+  "grading_policy": "課堂參與20％\n期中考: 40％\n期末考: 40％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系。年級:限二年級。指定課程:必須先修MA1004。且檢定指定課程平均成績達50分以上。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限土木工程學系。年級:限三年級、四年級。指定課程:必須先修MA1004。且檢定指定課程平均成績達50分以上。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。指定課程:必須先修MA1004。且檢定指定課程平均成績達50分以上。"
+    }
+  ]
+}

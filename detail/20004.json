@@ -1,0 +1,14 @@
+{
+  "serial_no": "20004",
+  "objectives": "將邀請不同生物領域的學者至系所演講，讓學生能快速了解各領域的研究重點。",
+  "content": "我們將邀請每周講者，將於開學第一周公告。",
+  "books": "無",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "課堂表現/出席率   100％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系系統生物與生物資訊碩士班、生醫科學與工程學系系統生物與生物資訊博士班。"
+    }
+  ]
+}

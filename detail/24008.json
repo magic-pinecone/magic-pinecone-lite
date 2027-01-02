@@ -1,0 +1,22 @@
+{
+  "serial_no": "24008",
+  "objectives": "基礎有機化學的學習",
+  "content": "Chapter 12  Organohalides: Nucleophilic Substitutions and Eliminations\n\nChapter 13  Alcohols, Phenols, and Thiols; Ethers and Sulfides\n\nChapter 14   Aldehydes and Ketones: Nucleophilic Addition Reactions\n\nChapter 15  Carboxylic Acids and Nitriles\n\nChapter 16  Carboxylic Acid Derivatives: Nucleophilic Acyl Substitution Reactions\n\nChapter 17  Carbonyl Alpha-Substitution and Condensation Reactions\n\nChapter 18  Amines and Heterocycles\n\nChapter 10  Structure Determination: Mass Spectrometry, Infrared Spectroscopy, and Ultraviolet Spectroscopy\n\nChapter 11  Structure Determination: Nuclear Magnetic Resonance Spectroscopy",
+  "books": "Organic Chemistry with Biological Approach, Taiwan Ed, 2nd Print in 2019, by John McMurry",
+  "teaching_method": "講授",
+  "grading_policy": "點名 10％\n小考 9％\n期中考 1 30％\n期中考 2 33％\n期末考 33％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限雙主修-生命科學系、學分學程-生科職涯、第二專長-生物多樣性、第二專長-生物科技。"
+    }
+  ]
+}

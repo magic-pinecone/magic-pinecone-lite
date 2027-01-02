@@ -1,0 +1,9 @@
+{
+  "serial_no": "26006",
+  "objectives": "這門課的目標是讓學生對於量子力學的基本內容有初步的掌握，使他們能了解與量子力學有關的當代研究工作。",
+  "content": "1. Review of the historical developments of some basic concepts in quantum physics\n2. Wave-particle duality and uncertainty principle\n3. Eigenvalues, eigenfunctions, eigenstates, and measurement\n4. Schrodinger equation, scattering problems, and bound states in 1D systems\n5. Operators and symmetries\n6. Harmonic oscillators and angular momentum\n7. Schrodinger equation in 3D, and ideal hydrogen atom\n8. Spin",
+  "books": "\"Quantum Physics, 3rd Edition by Stephen Gasiorowicz\"",
+  "teaching_method": "講授",
+  "grading_policy": "\"作業 30%, 期中考 35%, 期末考 35%\"",
+  "distribution_conditions": []
+}

@@ -1,0 +1,18 @@
+{
+  "serial_no": "10004",
+  "objectives": "115學年度下學期開設課程清單",
+  "content": "115學年度下學期開設課程清單",
+  "books": "115學年度下學期開設課程清單",
+  "teaching_method": "講授",
+  "grading_policy": "115學年度下學期開設課程清單",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。"
+    }
+  ]
+}

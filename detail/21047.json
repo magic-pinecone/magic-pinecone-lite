@@ -1,0 +1,22 @@
+{
+  "serial_no": "21047",
+  "objectives": "過去20年，人工智慧已經成功用於解決日常生活中的問題。本課程將介紹正在改變世界的AI技術，課程包含幾個部分:\n(1) 以搜尋來解決問題(e.g., Google map 怎麼算出最短路徑);\n(2) 決策 (e.g., 機器人怎麼做決定);\n(3) 深度學習 (e.g., CNN, GAN, Transformer, LLM, ChatGPT)\n(4) 深度強化學習 (e.g., DQN)\n(5) 大語言模型與機器人\n學生將受到密集的動手實作訓練與AI演算法解決問題的訓練。\n課程最後，每位同學都必須分組做期末計畫，本課程的主要目標是你必須\n”訓練你的機器人學會一件事情”。\n\n注意事項:\n1. 在期中競賽與期末計畫中，學生可分組，兩人一組。\n2. 本課程的作業、期中競賽、期末計畫都需要寫程式。\n3. 本課程使用“數學機器人實驗室“的機器人。\nhttp://w2.math.ncu.edu.tw/about/aimakerlab\n4. 本課程需要的基礎(a)線性代數; (b)機率; (c)程式 (C or python)",
+  "content": "During this course the following topics will be covered:\nIntroduction to Artificial Intelligence\n\tProblem Solving by Search\n- BFS, DFS and A*\n- Adversarial Search (games)\n\tDecision-making\n- MDP and POMDP\n\tDeep learning\n- FCN, CNN\n- GAN\n- Transformer ＆ LLM ＆ ChatGPT\n- Adversarial attack\n\tReinforcement Learning\n- Q-learning\n- Deep reinforcement learning\n- LLM ＆ robotics\n\nThe final project video:\n•\thttps://youtu.be/VKDlYkQPL2A\n•\thttps://youtu.be/U6wQOqiuYWM\n•\thttps://youtu.be/2duQhF7f-pU\n•\thttps://youtu.be/uJT7rW52cCM",
+  "books": "Prof. Kuo-Shih Tseng’s slides.\nOptional textbook:\n[1] Stuart Russell and Peter Norvig,“Artificial intelligence: a modern approach,” Pearson Education, 4th edition, 2020.\n[2] Richard S. Sutton and Andrew G. Barto, “Reinforcement Learning: An Introduction,“ MIT Press, 2nd edition, 2018.\nhttp://incompleteideas.net/book/the-book.html\n[3] Sebastian Thrun, Wolfram Burgard and Dieter Fox, “Probabilistic Robotics,” MIT Press, 2006.\n[4] Christopher M. Bishop, “Pattern Recognition and Machine Learning,“ Springer, 2013.\n[5] Rafael C. Gonzalez and Richard E. Woods, “Digital Image Processing,“ Pearson, 4th edition, 2018.\n[6] Aurélien Géron, “Hands-On Machine Learning with Scikit-Learn and TensorFlow,“ O‘Reilly Media, 2017.",
+  "teaching_method": "講授",
+  "grading_policy": "The grade for this course will consist of the following components:\nHomework (X3) 30％\nMidterm competition30％\nProject Proposal (1-2 page) 10％\nProject Presentation and Demonstration 10％\nProject Report (4-8 pages) 20％\n\nIn the final project, the students need to propose an interesting AI application, formulate the problem, and implement algorithms on a real robot (e.g., Minibot or Bebop) or simulator (e.g, ROS).“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系碩士班、數學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限數學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "學制:限學士班、碩士班、博士班。"
+    }
+  ]
+}

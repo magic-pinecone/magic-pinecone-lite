@@ -1,0 +1,22 @@
+{
+  "serial_no": "33052",
+  "objectives": "“I.Fundamental MEMS backgrounds\nII.Microfabrication\nIII.Theoretical Background\nIV.MEMS/Microfluidics device ＆ application“",
+  "content": "See course agenda",
+  "books": "Lecture notes\n- Can be download from ee-class\nJournal papers\n-download from website or ee-class\nTextbooks\n-downloadable from library",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "Mid-term Exam.            25％\nFinal Exam.                      25％\nLab Project.                      10% + 2% lab participation\nFinal project               total: 30％ (15％+15％)\n-Power point presentation.\n-Project proposal ＆ writing report.\nClass participation         8％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系。年級:限四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限機械工程學系碩士班、機械工程學系光機電工程碩士班、能源工程研究所碩士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限機械工程學系博士班、機械工程學系光機電工程博士班、能源工程研究所博士班、機械工程學系工學博士班。"
+    }
+  ]
+}

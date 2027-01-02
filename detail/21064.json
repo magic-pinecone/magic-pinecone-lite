@@ -1,0 +1,14 @@
+{
+  "serial_no": "21064",
+  "objectives": "To let the students be familiar with the advanced knowledge of ordinary differential equations and their applications",
+  "content": "Contents:\n4.\tNonlinear Systems of ODEs.\n(a)\tStability of Equilibria\n(b)\tStable Manifold Theorem (for Hyperbolic Systems)\n(c)\tCenter Manifold Theorem (for Non-hyperbolic Systems)*\n5.\tSome Knowledge from Dynamical Systems\n(a)\tLyapunov Theory for the Stability of General Systems\n(b)\tLimit Cycles; Poincare Maps\n(c)\tPoincare-Bendixson Theorem (for 2 by 2 systems)\n6.\tBoundary Value Problems of ODEs.\n(a)\tHomogeneous BVPs\n(b)\tGreen Functions\n(c)\tExistence and Uniqueness of Solutions to General BVPs\n7.\tPerturbation Methods to Ordinary Differential Equations\n(a)\tSome Technique in Perturbation Theory; ODEs with Small Parameters\n(b)\tSingluar Perturbations in Ordinary Differential Equations\n(c)\tGeometric Singular Perturbations to ODEs*\n\nNote:\nThe sub-section marked with “*” means it will be taught if we have free time. The lecture note will still be provided.",
+  "books": "1. Ordinary Differential Equations with Applications (2nd edition) by Sze-Bi Hsu\n2. Differential Equations and Dynamical Systems (3rd Edition) by Lawrence Perko",
+  "teaching_method": "講授",
+  "grading_policy": "Exercise 25％\nMidterm 35％\nFinal 40％\nExtra Credit 10％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系碩士班、數學系博士班。"
+    }
+  ]
+}

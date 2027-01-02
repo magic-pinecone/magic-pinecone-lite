@@ -1,0 +1,14 @@
+{
+  "serial_no": "21036",
+  "objectives": "本課程探討組合學中的進階代數、序理論與計數結構。學生將研習偏序集、Möbius 反演、透過 Burnside 定理與 Pólya 計數公式處理具對稱群的計數問題，以及經典的組合數列，為日後從事組合學與離散數學的進階研究奠定基礎。",
+  "content": "⚬ 偏序集與等價關係（§4.5, §5.6）： Hasse 圖、線性擴張（linear extensions）、鏈與反鏈（chains and antichains），以及 Dilworth 定理。\n⚬ Möbius 反演（§6.6）： 偏序集上的關聯代數（incidence algebra）與卷積（convolution product）、Möbius 函數，以及在棋盤車擺放問題與數論上的應用。\n⚬ Pólya 計數（第 14 章）： 置換群與對稱群、Burnside 定理、循環指標（cycle index），以及 Pólya 計數公式。\n⚬ 特殊計數數列（第 8 章）： Catalan 數、差分序列、第一類與第二類 Stirling 數、分割數（partition numbers），以及 Schröder 數。",
+  "books": "Introductory Combinatorics, Fifth Edition, by Richard A. Brualdi (§4.5, §5.6, §6.6, Chapters 14 and 8)",
+  "teaching_method": "講授",
+  "grading_policy": "•X = Exams ×3: 105% (Each accounts for 35%)\n•Y = Attendance: 10%\n•Final Grade = min{X + Y, 99}",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系。年級:限三年級、四年級。"
+    }
+  ]
+}

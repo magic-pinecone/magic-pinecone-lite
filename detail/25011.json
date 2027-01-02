@@ -1,0 +1,18 @@
+{
+  "serial_no": "25011",
+  "objectives": "訓練學生了解資料搜集之重要性，並熟悉最適設計的理論工具及分析方法。",
+  "content": "1.\t最適設計簡介\n2.\t迴歸分析與最適設計\n3.\t最適設計理論與準則\n4.\t近似設計與正合設計\n5.\t等價定理\n6.\t本質完備類\n7.\t最適設計建構演算法\n8.\t邏輯斯迴歸與其他廣義線性模式之最適設計",
+  "books": "Atkinson, Donev, and Tobias (2007). Optimum experimental designs, with SAS. OUP Oxford.",
+  "teaching_method": "講授\n\n個別指導",
+  "grading_policy": "Homework 40％, Midterm 30％, Final 30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "指定課程:必須先修ST6021、先修ST6038。且檢定指定課程平均成績達70分以上。"
+    }
+  ]
+}

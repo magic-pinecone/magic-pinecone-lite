@@ -1,0 +1,9 @@
+{
+  "serial_no": "22057",
+  "objectives": "“This is a graduate course for the Physics Institute. Nonlinear dynamics s is one of the current frontier fields in science, with immense applications in broad areas. The only way to learn it well is through lots of practicing, both by analysis and through numerical computations. Hard working is a must for this course. You will find that it is worth spending time on this fascinating subject. Emphasis will be on establishing the fundamental concepts and principles as well as training the necessary mathematical/computational tools for research in nonlinear physics. Students should expect to read the lecture notes, reference books and work hand on the homework problems regularly and carefully. Students are expected to present their ideas orally during the lectures. This course will be conducted in English, with possible explanations in Chinese when necessary.“",
+  "content": "0.\tOverview\n1.\tDynamical Systems, Ordinary differential Equations\n2.\tOscillations and Limit cycles\n3.\tBifurcations ＆ Stability analysis\n4.\tNonlinear maps\n5.\tDeterministic Chaos, control of chaos\n6.\tNonlinear waves, Reaction-Diffusion Eq., Solitons\n7.\tPattern formation",
+  "books": "“Lecture Notes will be provided.\nReference Books:  Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering, 2nd edition (2015), by S. Strogatz\nDeterministic Chaos, 4th edition (2005), by H. G. Schuster and W. Just\nFocus issue in Chaos: 25TH ANNIVERSARY OF CHAOS: PERSPECTIVES ON NONLINEAR SCIENCE—PAST, PRESENT, AND FUTURE  https://aip.scitation.org/toc/cha/25/9?expanded=25“",
+  "teaching_method": "講授",
+  "grading_policy": "“Homework, class performance: 30％\nMidterm Exam: 35％\nFinal Exam: 35％“",
+  "distribution_conditions": []
+}

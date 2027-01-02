@@ -1,0 +1,18 @@
+{
+  "serial_no": "52071",
+  "objectives": "本課程的目標於學生實務資料分析能力的培養，課程中會教導各種資料分析的方法，解釋資料能力的訓練。",
+  "content": "W1: 課程介紹 (syllabus、term project說明)    Part I: Data Collection ＆ Pre-processing\nW2: Manual Data Collection: CGI/Automatic data collection: Clock syn.\nW3: Holiday\nW4: Data preprocessing/Data cleansing\nW5: Data Augmentation (GAN)/Demos for Midterm proposal ＆ cross evaluation    Part II: Feature Extraction ＆ Transformation\nW6: Feature data vs. Histogram/KL Divergence (KLD)\nW7: Midterm: proposal reviews\nW8: Holiday\nW9: GMM, HHT ＆ PCA    Part III: Modeling, Experiment design ＆ Results\nW10: t-Test, Wilcoxon Signed Rank test ＆ Chi Square test\nW11: Random sampling, Stratified random sampling (SRS) ＆ cross validation     Part IV: Applications  W12: Smart Factory-CNN\nW13: Smart Factory-EM\nW14: Final Projects Presentation\nW15: Final Projects Presentation\nW16: Final Projects Presentation    Part V: Advanced Topics (彈性授課)",
+  "books": "沒有教科書",
+  "teaching_method": "講授\n\n實習/實驗\n\n其他",
+  "grading_policy": "學期報告 40％、課堂參與 30％、上台報告30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系碩士班、資訊工程學系軟體工程碩士班、資訊工程學系AI碩士班、資訊工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限人工智慧國際碩士學位學程。"
+    }
+  ]
+}

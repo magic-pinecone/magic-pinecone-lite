@@ -1,0 +1,14 @@
+{
+  "serial_no": "46019",
+  "objectives": "Goal: Develop the ability\nTo conduct a complete computer simulation study\nTo construct simulation models via simulation software\nTo analyze and interpret simulation output",
+  "content": "Topics:\n\nSimulation Software\n\nInput Modeling\n\nOutput Analysis\n\nModel Verification and Validation\n\nVariance Reduction Technique\n\nRandom Number Generation\n\nRandom Variate Generation",
+  "books": "Textbook:\nKelton, W. D. , Sadowski, R. P. , and Sturrock, D. T. Simulation with Arena, 4th edition. McGraw-Hill\nReference:\nBanks, J., J.S. Carlson II, B.L. Nelson, and D.M. Nicol. 2005. Discrete-Event Simulation, 4th edition. Prentice Hall, Upper Saddle River, NJ.",
+  "teaching_method": "講授",
+  "grading_policy": "Homeworks 40％\nAttendance 40％\nIn Class Peformance 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限工業管理研究所碩士在職專班。"
+    }
+  ]
+}

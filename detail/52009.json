@@ -1,0 +1,18 @@
+{
+  "serial_no": "52009",
+  "objectives": "1. 作業練習培養數理邏輯能力\n2. 分組實驗實作驗證能力及溝通協調與團隊合作能力\n3. 分析與處理問題的能力",
+  "content": "1. 直流電路:\n\n- 電阻: 歐姆定律\n\n- 串聯電路 (克考夫電壓定律)\n\n- 並聯電路 (克考夫電流定律)\n\n- 串並聯電路 (惠士敦電橋、戴維寧等效)\n\n2. 交流電路:\n\n電阻-電容電路、電阻-電感電路、電阻-電容-電感電路\n\n3. 半導體:\n\n二極體、電晶體、運算放大器",
+  "books": "Electronics Fundamentals: Circuits, Devices, and Applications, 8th edition. By Thomas L. Floyd",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "作業30％、實驗報告30％、考試(期中、期末)40％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系。年級:限二年級、三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。系所:限資訊電機學院學士班。"
+    }
+  ]
+}

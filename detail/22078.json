@@ -1,0 +1,14 @@
+{
+  "serial_no": "22078",
+  "objectives": "Advanced knowledge on nanotechnology in chemistry",
+  "content": "“The topics to be covered:\n1. Societal Implications of Nano\n2. Characterization Methods\n3. Fabrication Methods\n4. Materials, Structure, and the Nanosurface\n5. Energy at the Nanoscale\n6. The Material Continuum\n7. Nanothermodynamics\n8. Carbon-based Nanomaterials\n9. Chemical Interactions at the Nanoscale\n10. Supramolecular Chemistry\n11. Chemical Synthesis and Modification of Nanomaterials\n12. Natural Nanomaterials\n13. Biomolecular Nanoscience“",
+  "books": "Lecture notes",
+  "teaching_method": "講授",
+  "grading_policy": "“midterm\nfinal“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限物理學系碩士班、物理學系博士班。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "serial_no": "24004",
+  "objectives": "生物學基本介紹。",
+  "content": "週次進度任課教師\n1 Animals: Form and FunctionChapter 20 Unifying concepts of aniaml structure and function范世榮老師\n2 Chapter 21 Nutrition and digestion范世榮老師\n3 Chapter 22/23 Gas exchange/ Circulation system范世榮老師\n4 Chapter 24 The immune System范世榮老師\n5 Chapter 25 Control of body temperture and water balance范世榮老師\n6期中考 Chapter 7 Photosynthesis陳宗祺老師\n7 Chapter 7 Photosynthesis / Chapter 31 Plant structure, growth and Reproduction陳宗祺老師\n8 Chapter 31 Plant structure, growth and Reproduction葉陳宗祺老師\n9 Chapter 32 Plant Nutrition and transport陳宗祺老師\n10 Chapter 33 control systems in plants陳宗祺老師\n11 期中考\n12 Evolution ＆ EcologyChapter 13 How Populations Evolve 劉阜果老師\n13 Chapter 34 The biosphere: An introduction to earth‘s diverse environment劉阜果老師\n14 Chapter 35 behavioral adaptations to the environment劉阜果老師\n15 Chapter 36 population ecology劉阜果老師\n16 期末考",
+  "books": "Campbell Biology: Concepts ＆ Connections, Global Edition, By (author) Jane B. Reece , By (author) Jean L. Dickey , By (author) Martha R. Taylor , By (author) Eric J. Simon",
+  "teaching_method": "講授\n\n個別指導",
+  "grading_policy": "第一次考試 (30％)+第二次考試 (30％)+ 第三次考試 (30％) +Attendance/participation (10％) =100％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系、物理學系、理學院學士班。"
+    },
+    {
+      "priority": 1,
+      "rule": "系所:限學分學程-生科職涯、第二專長-生物多樣性、第二專長-生物科技。"
+    }
+  ]
+}

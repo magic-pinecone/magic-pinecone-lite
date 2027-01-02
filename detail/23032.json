@@ -1,0 +1,22 @@
+{
+  "serial_no": "23032",
+  "objectives": "課程目標是了解固態化學的基本概念與原理，研究各種不同的無機結晶性固體材料的合成、結構、化學鍵結、物理性質與應用，企圖了解這些材料的結構與性質的關聯。",
+  "content": "An introduction to simple crystal structures\nPreparative methods\nSome factors that influence crystal structures\nDefects and non-stoichiometry\nInterpretation of phase diagrams\nBonding in solid and electronic properties\nOptical properties of solids\nMagnetism and magnetic materials\nNanostructures",
+  "books": "(1) A. R. West, State Chemistry and Its Applications, John Wiley ＆ Sons, 2014.\n(2) E. A. Moore, J. E. Readman, and L. E. Smart, Solid State Chemistry - An Introduction, CRC Press, 5th Ed. 2025.",
+  "teaching_method": "講授",
+  "grading_policy": "期中考 (50％)\n期末考 (50％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學學系碩士班、化學學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限學分學程-前瞻半導體、學分學程-前瞻PCB材料與製程。"
+    }
+  ]
+}

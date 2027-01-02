@@ -1,0 +1,14 @@
+{
+  "serial_no": "22073",
+  "objectives": "Provide students scientific knowledge to do the research work",
+  "content": "“In this section, we will cover some topics related to electronic, vibronic, photoionization, and photoelectron spectroscopies as well as lasers.\n\n1. The characteristics of electronic transitions\n2. The fates of electronically excited states\n3. Lasers\n4. Electronic spectroscopy\n5. Vibronic spectroscopy\n6. Photoionization spectroscopy\n7. Photoelectron spectroscopy“",
+  "books": "Physical chemistry (P.W. Atkins) + class notes",
+  "teaching_method": "講授",
+  "grading_policy": "“(1) class attendance, (2) quiz“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限物理學系碩士班、物理學系博士班。"
+    }
+  ]
+}

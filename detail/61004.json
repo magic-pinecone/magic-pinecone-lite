@@ -1,0 +1,30 @@
+{
+  "serial_no": "61004",
+  "objectives": "引導學生了解流體的基本性質，學習流體的物理性質、流體的運動學、流體運動的基本定律、無旋性流體之運動 、渦度動力學、動力相似性、及邊界層的流體運動",
+  "content": "1.前言\n2.流體的物理性質\n3.流體的運動學\n4.流體運動的基本定律\n5.無旋性流體之運動\n6.渦度動力學\n7.動力相似性\n8.邊界層的流體運動",
+  "books": "1. Kundu, P. K. and I. M. Cohen 2004: Fluid Mechanics PP.759 Elsevier Academic Press.\n2. Young D. F., B. R. Munson and T. H. Okiishi, 2004: In Brief Introduction To Fluid Mechanics PP.533\nJOHN Wiley＆ Sons, INC.\n\n3. Munson B. R., D. F. Young and T. H. Okiishi, 2006: Fundamentals of fluid mechanics PP.790 John Wile“",
+  "teaching_method": "講授\n研討\n\n個別指導",
+  "grading_policy": "作業(20％),第一次測驗(20％),第二次測驗(20％),第三次測驗(30％),出席與討論(10％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限大氣科學學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限大氣科學學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限輔系-大氣科學系、雙主修-大氣科學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限地球科學學系。年級:限二年級、三年級、四年級。"
+    },
+    {
+      "priority": 5,
+      "rule": "學院:限地球科學學院。年級:限二年級、三年級、四年級。"
+    }
+  ]
+}

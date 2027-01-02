@@ -1,0 +1,18 @@
+{
+  "serial_no": "62004",
+  "objectives": "介紹靜電磁場及時變場基本概念以及電磁場在物質空間之特性、行為與其應用。",
+  "content": "“課程目標：介紹靜電磁場及時變場基本概念以及電磁場在物質空間之特性、行為與其應用。\n\n課程大綱：\n\n1. 靜電之電場、電位\n\n2. 介電質與 導體\n\n3. 靜磁場與向量位場\n\n4. 磁性物質\n\n5. 法拉第定律及馬克士威方程式\n\n6. 電磁波在介質中之傳播及邊界值等問題。“",
+  "books": "“1. Fundamentals of Applied Electromagnetics,F.T. Ulaby, U. Ravaioli, 7th Ed., Pearson Ltd.\n2. Introduction to Electrodynamics, David J. Griffiths\n3. Applied Electromagnetism, Shen/Kong“",
+  "teaching_method": "講授",
+  "grading_policy": "出席表現10％、作業25％、期中考20％、期末考20％、學期計畫報告25％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限地球科學學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限地球科學學院學士班。"
+    }
+  ]
+}

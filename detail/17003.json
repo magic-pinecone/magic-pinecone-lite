@@ -1,0 +1,14 @@
+{
+  "serial_no": "17003",
+  "objectives": "協助學生進行論文初步簡報 (Proposal Hearing)、學生選讀論文報告、學生邀請重要演講者到課堂進行研究分享。",
+  "content": "主要授課內容共計四項：\n1. 協助學生進行 Proposal Hearing 的論文計畫書報告。\n2. 協同學生進行論文選讀及報告\n3. 邀請重要領域演講者到課堂進行專題演講\n4. 配合學校實施相關宣導事物",
+  "books": "期刊論文、學生計畫書、演講者演講資料",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "報告 80% 出席 20%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限學習與教學研究所碩士班、學習與教學研究所博士班。年級:限一年級、二年級。"
+    }
+  ]
+}

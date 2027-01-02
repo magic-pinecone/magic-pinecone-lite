@@ -1,0 +1,30 @@
+{
+  "serial_no": "33046",
+  "objectives": "本課程目標為介紹半導體材料、元件物理與元件製程，並特別納入後段製程與先進封裝技術，涵蓋封裝材料選擇、異質整合架構及封裝製程中之熱機械應力與可靠度基礎概念。課程旨在引導同學串聯半導體前、後段製程的整體視野，理解材料特性與封裝設計之關聯，並對其在現代半導體產業界的應用有所瞭解。",
+  "content": "第 1 週 Week 1\t微電子製程簡介\tIntroduction to Microelectronics Fabrication\n第 2 週 Week 2\t半導體基本物理\tBasic Semiconductor Physics\n第 3 週 Week 3\t熱處理製程\tThermal Processing\n第 4 週 Week 4\t微影製程\tPhotolithography\n第 5 週 Week 5\t薄膜沉積：蒸鍍與濺鍍\tThin Film Deposition: Evaporation and Sputtering\n第 6 週 Week 6\t薄膜沉積：化學氣相沉積\tThin Film Deposition: Chemical Vapor Deposition\n第 7 週 Week 7\t擴散與離子佈植\tDiffusion and Ion Implantation\n第 8 週 Week 8\t濕蝕刻與乾蝕刻\tWet and Dry Etching\n第 9 週 Week 9\t期中考\tMidterm Exam\n第 10 週 Week 10\t後段金屬化製程\tBack-End Metallization\n第 11 週 Week 11\t傳統封裝製程\tConventional Packaging\n第 12 週 Week 12\t覆晶封裝與微凸塊\tFlip-Chip and Micro-Bumping\n第 13 週 Week 13\t先進封裝與異質整合\tAdvanced Packaging and Heterogeneous Integration\n第 14 週 Week 14\t晶圓混合鍵合技術\tWafer Hybrid Bonding\n第 15 週 Week 15\t封裝應力與可靠度分析\tPackaging Stress and Reliability\n第 16 週 Week 16\t期末考\tFinal Exam",
+  "books": "“Textbook: The Science and Engineering of Microelectronic Fabrication, S. A. Campbell (Oxford University Press) References: 1. Introduction to semiconductor manufacturing technology, Hong Xiao (Prentice Hall) 2. VLSI Technology, S. M. Sze (McGraw-Hill)“",
+  "teaching_method": null,
+  "grading_policy": "出席/課堂表現: 10％ 期中考: 45％ 期末考: 45％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限機械工程學系。年級:限三年級。班別:限B、D。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限機械工程學系。年級:限一年級、二年級、四年級。班別:限B、D。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限機械工程學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限非機械工程學系。"
+    },
+    {
+      "priority": 5,
+      "rule": "身份:限申請校學士。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "serial_no": "25004",
+  "objectives": "本課程介紹多變量分析的基本理論、統計方法及實際應用，透過數學推導、範例與 R 語言實作，培養學生統計推論、資料分析及結果解釋的能力，並藉由課堂報告與討論提升獨立思考及口頭表達能力。",
+  "content": "平均向量之統計推論\n共變異數矩陣之統計推論\n多變量變異數分析\n主成分分析\n因素分析\n典型相關分析\n判別分析與分類\n集群分析",
+  "books": "Johnson, R. A. and Wichern, D. W. (2007). Applied multivariate statistical analysis (6th ed.). Pearson Prentice Hall.\n\nMorrison, D. F. (2005). Multivariate statistical methods (4th ed.). Duxbury Press.",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "課堂作業報告：30%\n小考：10%\n期中考：30%\n期末考：30%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "學制:限學士班。指定課程:必須先修ST6021、先修ST6038。且檢定指定課程平均成績達70分以上。"
+    }
+  ]
+}

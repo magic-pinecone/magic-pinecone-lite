@@ -1,0 +1,18 @@
+{
+  "serial_no": "32017",
+  "objectives": "在土木工程範疇，處理與地球相關的工程技術問題，其中土壤力學為材料力學、流體力學及工程地質學之組合，因此本課程教授包含土壤基本物性、水力傳導、壓縮性，以及強度等工程行為，作為實務大地工程基礎學識。",
+  "content": "Chapter 1 Geotechnical Engineering – A Historical Perspective\n\nChapter 2 Origin of Soil and Grain Size\n\nChapter 3 Weight-Volume Relationships\n\nChapter 4 Plasticity and Structure of Soil\n\nChapter 5 Engineering Classification of Soil\n\nChapter 6 Soil Compaction\n\nChapter 7 Permeability Chapter 8 Seepage\n\nChapter 9 In Situ Stresses\n\nChapter 10 Stresses in a Soil Mass\n\nChapter 11 Compressibility of Soil-Elastic Settlement\n\nChapter 12 Consolidation\n\nChapter 13 Shear Strength of Soil",
+  "books": "Braja M. Das, Khaled S., Principles of Geotechnical Engineering, 10th edition, Cengage Learning, Inc., United States. (2022).",
+  "teaching_method": "講授\n\n個別指導",
+  "grading_policy": "1.Mid-term Examination (2022/04/7): 35％\n2.Final Examination (2023/06/2): 35％\n3.Quiz, Note and Home Work: 25％\n4.Present: 5％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限學士班。系所:限土木工程學系。年級:限二年級。指定課程:必須先修CI2004、先修CI2011。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。指定課程:必須先修CI2004、先修CI2011。"
+    }
+  ]
+}

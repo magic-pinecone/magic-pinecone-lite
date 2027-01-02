@@ -1,0 +1,14 @@
+{
+  "serial_no": "63010",
+  "objectives": "This course will give students an introduction to Solar-Terrestrial Physics, a field that mainly studies the Sun-Earth connection. The Sun constantly releases charged particles into the interplanetary space and becomes the solar wind. The solar wind interacts with the Earth’s dipolar magnetosphere. The resulted magnetosphere has a configuration of being compressed on the dayside and stretched on the nightside. The bow shock is formed in front of the magnetosphere. The course will start with an introduction to Space Plasma, which is necessary for understandings of physical mechanism underlying space phenomena. The course covers different areas of Solar-Terrestrial Physics. The knowledge of these areas is necessary for academic research and practical applications.",
+  "content": "History of Solar-Terrestrial Physics\nPhysics of Space Plasma\nSun and Solar Wind\nShocks and Magnetosheath\nMagnetosphere\nPlanetary Magnetospheres",
+  "books": "1.\tCourse Web Site (http://www.ss.ncu.edu.tw/~jhshue/ss3004.html)\n2.\tIntroduction to Space Physics, Edited by M. G. Kivelson and C. T. Russell, Cambridge University Press, 1995.\n3.\tMagnetosphere Online Seminar Series (https://msolss.github.io/MagSeminars/) are available on YouTube.\n4.\tSpace Physics Environment Data Analysis Software (SPEDAS), written in IDL (https://spedas.org/blog)",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "Quiz 25％\nGroup Project 25％\nMid-term and Final Exam 30％\nParticipation 20％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "指定課程:必須先修SS3002。"
+    }
+  ]
+}

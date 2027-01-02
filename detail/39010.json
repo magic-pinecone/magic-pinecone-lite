@@ -1,0 +1,14 @@
+{
+  "serial_no": "39010",
+  "objectives": "依指導教授規定辦理",
+  "content": "依指導教授規定辦理",
+  "books": "依指導教授規定辦理",
+  "teaching_method": "研討\n實習/實驗",
+  "grading_policy": "依指導教授規定辦理",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士班、博士班。"
+    }
+  ]
+}

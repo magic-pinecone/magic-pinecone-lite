@@ -1,0 +1,9 @@
+{
+  "serial_no": "22045",
+  "objectives": "廣泛的介紹近代光學的各領域所需具備的基本知識，以作為學生爾後修習研究所光學相關課程的基礎背景知識。",
+  "content": "傅立葉光學，光的雙折射，非線性光學，高斯光束，雷射原理，連續波雷射與脈衝雷射，近代光學的發展與原子分子光學",
+  "books": "\"教科書\n\nGrant R. Fowles著 Introduction to modern optics, Dover出版\n原因︰ 1.沒有適合物理系大學部的光學\n2. 幫大家省錢\n\n參考書目\n\nEugene Hecht著 Optics, Addison-Wesley 公司出版\n原因︰文字多，圖片多(中央大學光電光學教科書)\nCharles A. Bennett著Principle of Physical Optics . Wiley公司出版\n原因：較多例題(交通大學光電光學教科書)\"",
+  "teaching_method": "講授",
+  "grading_policy": "\"要看修課的人數決定。\n人數少於十五人的時候，期中成績以上課筆記與口試之形式，共佔50%。期末成績為口頭報告，佔50%。\n人數多於三十人的時候，期中成績與期末成績皆為筆試，各佔50%。\n修課人數介於中間時，則二者混用。\"",
+  "distribution_conditions": []
+}

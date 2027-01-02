@@ -1,0 +1,18 @@
+{
+  "serial_no": "44021",
+  "objectives": "本課程旨在培養學生了解並閱讀公共經濟學的當前學術文獻的能力，並評估這些內容可如何應用於政策分析上。我們將討論公共經濟學的關鍵概念和方法，並介紹與政策相關的研究結果。本課程側重於租稅政策分析，並評估各種租稅工具對個人與企業決策的效果。此外，本課程亦會討論租稅效率成本以及租稅帶來的分配影響。",
+  "content": "1. Indirect taxation: Ramsey’s formula\n2. Indirect taxation: Productive efficiency\n3. Direct taxation: Mirrlees model (the Rawlsian case)\n4. Direct taxation: Mirrlees model (the general approach)\n5. The taxation of capital: Overlapping generations model\n6. The taxation of capital: Chamley–Judd zero capital taxation result\n7. Optimal Taxation with Commitment: the primal approach to the Ramsey problem\n8. Optimal Taxation with Commitment: labor tax smoothing\n9. Optimal Taxation with Commitment: optimal policy in a monetary economy\n10. Stiglitz, 1982, Self-selection and efficient taxation, Journal of Public Economics.\n11. Saez, 2001, Using elasticities to derive optimal income tax rates, Review of Economic Studies.\n12. Heathcote, Storesletten and Violante, 2017, Optimal tax progressivity: an analytical framework, Quarterly Journal of Economics.\n13. Chari, Nicolini, and Teles, 2021, Optimal capital taxation revisited, Journal of Monetary Economics.\n14. Angelopoulos, Angelopoulos, Lazarakis and Philippopoulos, 2021, The distributional consequences of rent‐seeking, Economic Inquiry.\n15. Grubert and Mutti, 1991, Taxes, tariffs and transfer pricing in multinational corporate decision making, Review of Economics and Statistics.",
+  "books": "教科書:\n1. Ljungqvist ＆ Sargent, 2018, Recursive macroeconomic theory, 4th edition, Chapter 16.\n2. Salanie, 2011, Economics of Taxation, Chapter 3.\n3. Salanie, 2011, Economics of Taxation, Chapter 4.\n4. Salanie, 2011, Economics of Taxation, Chapter 6.\n文獻:\n1.\tSaez, 2001, Using elasticities to derive optimal income tax rates, Review of Economic Studies.\n2.\tChari, Nicolini, and Teles, 2021, Optimal capital taxation revisited, Journal of Monetary Economics.\n3.\tStiglitz, 1982, Self-selection and efficient taxation, Journal of Public Economics.\n4.\tHeathcote, Storesletten and Violante, 2017, Optimal tax progressivity: an analytical framework, Quarterly Journal of Economics.\n5.\tGrubert and Mutti, 1991, Taxes, tariffs and transfer pricing in multinational corporate decision making, Review of Economics and Statistics.\n6.\tAngelopoulos, Angelopoulos, Lazarakis and Philippopoulos, 2021, The distributional consequences of rent‐seeking, Economic Inquiry.",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "期中考: 50％\n期末考: 50％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限經濟學系碩士班、經濟學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限經濟學系。年級:限四年級。"
+    }
+  ]
+}

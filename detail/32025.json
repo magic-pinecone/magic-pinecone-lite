@@ -1,0 +1,18 @@
+{
+  "serial_no": "32025",
+  "objectives": "孰悉攝影測量之原理",
+  "content": "\"1.簡介\n2.攝影測量\n3.攝影機\n4.攝影機率定\n5.影像量測及校正\n6.物空間坐標系統\n7.垂直攝影\n8.傾斜攝影\n9.航測數學模式\"",
+  "books": "\"Text book:\nWolf , P.R. , and Dewitt , B.A. ,2000 , “Elements of Photogrammetry with Applications in GIS , 3rd edition” , McGraw-Hill .\n\nReferences:\n1. Mikhail , E.M. , Bethel , J.S. ,and McGlone , J.C. , 2001 ,“Introduction to Modern Photogrammetry”, John Wiley & Sons .\n2. Schenk , T. , 1999 , “Digital Photogrammetry, vol.1” , Terrascience.\"",
+  "teaching_method": "講授",
+  "grading_policy": "\"平時考 (20%)\n期中考 (30%)\n期末考 (40%)\n設計問題 (5%)\n課堂互動 (5%)\"",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限土木工程學系。年級:限非一年級。指定課程:必須先修CI1009、先修CI1010。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限土木工程學系。年級:限非一年級。指定課程:必須先修CI1001、先修CI1003。"
+    }
+  ]
+}

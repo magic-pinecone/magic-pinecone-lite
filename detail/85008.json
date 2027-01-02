@@ -1,0 +1,22 @@
+{
+  "serial_no": "85008",
+  "objectives": "此課程授課對象為生醫科學與工程學系大二學生，配合本系專題研究課程，概略性介紹研究常用的儀器，讓學生在進行專題研究過程中，能正確選擇及使用適當科學儀器。",
+  "content": "儀器分析概述\n\n基本檢測概述\n\n原子光譜分析相關儀器 (I)\n\n原子光譜分析相關儀器 (II)\n\n光學檢測分析相關儀器 (I)\n\n光學檢測分析相關儀器 (II)\n\n光學檢測分析相關儀器 (III)\n\n期中考試\n\n細胞檢測分析相關儀器 (I)\n\n細胞檢測分析相關儀器 (II)\n\n細胞檢測分析相關儀器 (III)\n\n分離方法相關儀器 (I)\n\n分離方法相關儀器 (II)\n\n電分析化學相關儀器\n\n電子顯微鏡\n\n期末考試",
+  "books": "Douglas A. Skoog, F. James Holler, Stanley R. Crouch, “Principles of Instrumental Analysis”, Cengage Learning, 2017 (ISBN: 9781305577213)",
+  "teaching_method": "講授\n研討\n\n其他",
+  "grading_policy": "課堂表現    30％\n作業           0％\n課中報告    20％\n考試           40％\n出席率       10％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生醫科學與工程學系。年級:限二年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限生醫科學與工程學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限理學院學士班、輔系-生醫科學與工程學系、雙主修-生醫科學與工程學系。"
+    }
+  ]
+}

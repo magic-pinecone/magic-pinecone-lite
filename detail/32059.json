@@ -1,0 +1,9 @@
+{
+  "serial_no": "32059",
+  "objectives": "訓練學生數學規劃及邏輯能力，以解決實務問題。",
+  "content": "1.線性規劃\n2.敏感度分析\n3.Duality Theory\n4.Convexity and Polyhedron\n5.遊戲原理\n6.Dantzig-Wolf  Decomposition\n7.整數規劃\n8.網路分析\n9.非線性規劃\n10.Lagranrian Relaxation\n11.Cutting Plane\n12.Branch and Bound",
+  "books": "“1.講義\n2.Bradeley, S. P., A. C. Hax, and T. L. Magnant, Applied Mathematical Programming, Addison Wesley, 1977.“",
+  "teaching_method": "講授",
+  "grading_policy": "1. 10％習題\n2. 30％期中考\n3. 30％期末考\n4. 30％期末報告",
+  "distribution_conditions": []
+}

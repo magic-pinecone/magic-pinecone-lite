@@ -1,0 +1,9 @@
+{
+  "serial_no": "24038",
+  "objectives": "本課程旨在介紹半導體材料、載子傳輸、PN 接面、BJT、MOSFET 及 ISFET 等基本原理，並說明半導體製程、微影、摻雜、封裝與清洗等技術；同時引導學生認識光電化學、光伏元件、光偵測器及生物感測器的應用，了解半導體與光電技術在生醫領域中的發展，並培養學生閱讀資料、整理資訊及進行專題報告的能力。",
+  "content": "第 1 週：課程介紹\n第 2 週：能帶概念與半導體材料特性\n第 3 週：能隙物理與載子傳輸機制\n第 4 週：PN 接面二極體、光電探測基礎\n第 5 週：BJT 元件架構與物理特性\n第 6 週：MOSFET 工作原理\n第 7 週：生物感測元件ISFET\n第 8 週：半導體晶圓製程總覽與潔淨室簡介\n第 9 週：真空系統原理與薄膜沉積基礎環境\n第 10 週：晶圓成型製程\n第 11 週：熱氧化層生長動力學與介電薄膜\n第 12 週：熱擴散與離子佈植摻雜技術\n第 13 週：濕蝕刻、乾蝕刻（RIE/ICP）與晶圓洗淨技術\n第 14 週：光刻/微影技術、光阻化學與先進微縮製程\n第 15 週：微流體通道 (Lab-on-a-chip)\n第 16 週：期末口頭報告\n第 17 週：半導體於生醫應用探索(自主學習)\n第 18 週：半導體在光電應用探索(自主學習)",
+  "books": "Fabrication Engineering at the Micro and Nanoscale, Stephen A. Campbell",
+  "teaching_method": "講授",
+  "grading_policy": "出席Attendance                   10%\n期末書面報告Final Written Report    20%\n期末口頭報告Final Oral Presentation  70%",
+  "distribution_conditions": []
+}

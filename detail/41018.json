@@ -1,0 +1,42 @@
+{
+  "serial_no": "41018",
+  "objectives": "本課程旨在向管理相關科系之學生介紹企業資源規劃（Enterprise Resource Planning, ERP）的基本概念。由於 ERP 為支援電子化企業營運及整合各項主要企業功能的核心系統，本課程著重探討企業管理基本概念於電子化企業環境中的應用，內容涵蓋銷售管理、生產規劃、會計、人力資源管理及電子化企業系統架構。\n修習本課程之學生應具備會計與生產規劃之先備知識。",
+  "content": "\tERP introduction\n\tBusiness process modeling introduction\n\tERP in financial modules\n\tERP in logistic modules\n\tERP in HR modules\n\tERP implementation\n\tERP and e-Business & Digital Transformation",
+  "books": "ERP企業資源規劃導論 第六版 (2022/07/27出版) , 碁峰出版, ISBN：9786263242272",
+  "teaching_method": "講授",
+  "grading_policy": "期末考試:60%\n上課出席：40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系碩士班。"
+    },
+    {
+      "priority": 1,
+      "rule": "系所:限企業管理學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限輔系-企業管理學系、雙主修-企業管理學系、學分學程-企業資源規劃、學分學程-電子商務(EC)。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限會計研究所碩士班。"
+    },
+    {
+      "priority": 3,
+      "rule": "學院:限管理學院。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限數學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "學院:限非管理學院。"
+    },
+    {
+      "priority": 5,
+      "rule": "身份:限申請校學士。"
+    }
+  ]
+}

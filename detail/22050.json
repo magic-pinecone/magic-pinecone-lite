@@ -1,0 +1,22 @@
+{
+  "serial_no": "22050",
+  "objectives": "Studies on the foundation of QM and quantum entanglement",
+  "content": "Coherent State Formulation and Deformation Quantization,\nHamiltonian Geometric Formulation and Noncommutative Geometric Picture,\nTo Minkowski and Curved Spacetime,\nQuantum Entanglement (Pure and Mixed States)",
+  "books": "Modern Quantum Mechanics --- Sakurai\nGeometry of Quantum States --- Bengtsson and Zyczkowski",
+  "teaching_method": "講授\n研討\n\n其他",
+  "grading_policy": "exercises, written test/exam. and student presentation (probably 50-50)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限物理學系碩士班、物理學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限物理學系、理學院學士班。年級:限四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限學分學程-前瞻半導體。"
+    }
+  ]
+}

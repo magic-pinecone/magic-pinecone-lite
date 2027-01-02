@@ -1,0 +1,34 @@
+{
+  "serial_no": "51005",
+  "objectives": "本課程旨在奠定學生對電路分析的核心基礎，範疇涵蓋基本電學量定義、集總電路元件模型及克希荷夫定律。教學重點在於訓練學生熟練運用節點分析法與迴路分析法，並能靈活轉換戴維寧與諾頓等效電路。此外，課程將深入探討網路定理（如疊加原理與最大功率轉移），使學生具備解析複雜直流阻抗網路與基礎儲能元件物理特性的專業能力，為後續進階電子電路課程構建嚴謹的邏輯架構。",
+  "content": "本課程聚焦於線性電阻電路的分析實務。教學範圍從電學物理量定義與歐姆定律出發，涵蓋受控源與獨立源之特性，並講授節點分析法（Nodal Analysis）與迴路分析法（Mesh Analysis）。核心課程重點在於網路定理的應用，包括疊加原理（Superposition）、戴維寧與諾頓等效轉換（Thevenin/Norton Equivalents）、以及最大功率轉移定理（Maximum Power Transfer）。課程亦將介紹電感與電容之學理模型，並會提到基礎的簡化運算放大器與部份RC電路，以做為銜接進階電路分析之準備。",
+  "books": "教科書: C. K. Alexander and M. N. O. Sadiku, Fundamentals of Electric Circuits, 5th ed. New York, NY, USA: McGraw-Hill\n或\nFundamentals of Electric Circuits 7/e Annotated Edition\nISBN：9789869614184 ·\nCharles K. Alexander, Matthew N. O. Sadiku\n7th Ed. 2023\nPublisher: McGraw-Hill\n1112 pages\n\n參考書: Electric Circuits, 11/e by James W. Nilsson , Susan Riedel",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "抽點名五次占總成績20分，兩次期中考占總成績50分，一次期末考占總成績30分",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系。年級:限一年級。班別:限A、B。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限電機工程學系。年級:限二年級、三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限資訊電機學院學士班、輔系-電機工程學系、雙主修-電機工程學系。"
+    },
+    {
+      "priority": 4,
+      "rule": "身份:限申請校學士。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限學分學程-半導體。"
+    },
+    {
+      "priority": 4,
+      "rule": "系所:限學分學程-半導體。"
+    }
+  ]
+}

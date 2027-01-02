@@ -1,0 +1,14 @@
+{
+  "serial_no": "52033",
+  "objectives": "1. 理解資料探勘的基本概念、演算法與理論架構。\n2. 掌握從數據預處理到模型評估的完整流程。\n3. 學習使用 Python (R) 或相關工具處理大規模數據集。\n4. 能針對實際問題選擇合適的演算法（如分類、分群、關聯分析）。",
+  "content": "1. 簡介\n2. 機率論背景\n3. 資料清洗（1）\n4  資料清洗（2）\n5. 關聯規則及其生物應用（1）\n6. 關聯規則及其生物應用（2）\n7.模型評估\n8. 決策樹\n9. 樸素貝葉斯分類器\n10. 貝葉斯網絡\n11. 惰性學習器和K近鄰\n12. 神經網路（NN）及其生物應用\n13. 支援向量機（SVM）及其生物應用\n14. 遺傳演算法（GA）及其生物應用\n15. 分群問題\n16. Nvida DLI 介紹\n17. 期末報告展示",
+  "books": "Data mining: Concepts and Techniques, Jiawei Han and Micheline Kamber, 3rd Ed. , The Morgan Kaufmann Series in Data Management Systems, Morgan Kaufmann Publishers, July 2011, ISBN 978-0123814791",
+  "teaching_method": "講授\n研討\n實習/實驗",
+  "grading_policy": "term project 100%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系碩士班、資訊工程學系軟體工程碩士班、資訊工程學系AI碩士班、資訊工程學系博士班。"
+    }
+  ]
+}

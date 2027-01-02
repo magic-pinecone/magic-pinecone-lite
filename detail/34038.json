@@ -1,0 +1,18 @@
+{
+  "serial_no": "34038",
+  "objectives": "半導體-電解質間的界面現象，不僅在基礎研究上具有重要性，在應用上也佔有一定的地位。本門課程希望能連結固態物理的概念(半導體)和電化學的知識(電解質)，讓學生通盤了解在界面上發生的電化學反應與電子轉移，進而深入探討不同元件在照光環境下做動的原理。",
+  "content": "“1. Introduction\n2. Electron Energy Levels in Semiconductors and Energy Band Model\n3. The Semiconductor-Electrolyte Interface at Equilibrium\n4. Charge Transfer Processes in the Dark\n5. Light Absorption by the Semiconductor Electrode and Carrier Collection\n6. Multielectron photoprocesses\n7. Nanocrystalline Semiconductor Films and Size Quantization\n8. Chemically Modified Semiconductor-Electrolyte Interfaces\n9. Types of Photoelectrochemical Devices“",
+  "books": "Fundamentals of Semiconductor Electrochemistry and Photoelectrochemistry",
+  "teaching_method": "講授",
+  "grading_policy": "“口頭報告 50％\n書面報告 50％“",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系碩士班、化學工程與材料工程學系博士班、化學工程與材料工程學系工學博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學工程與材料工程學系。"
+    }
+  ]
+}

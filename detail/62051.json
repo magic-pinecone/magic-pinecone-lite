@@ -1,0 +1,9 @@
+{
+  "serial_no": "62051",
+  "objectives": "本課程將介紹 地球物理儀器 (地震儀, 地電儀, 地磁儀)  的組成原理 ,介紹其中各部門的基本設計, 並且複習再本課程當中所應用到的電路學和電子學知識, 幫助同學們在儀器設計上所必須熟悉的電學基本知識. 動手設計信號調整器和零件選用的常識. 學習 地震感測器, 地磁感測器和地電阻感測器的原理",
+  "content": "預定進度\n\n第1週：地球物理儀器的組成(地震儀, 地電儀, 地磁儀 …)\n\n第2週：資料紀錄器原理及基本設計\n\n第3-7週：電路學觀念及應用\n\n第8週：電子學基礎及應用\n\n第9週：期中考\n\n第10-13週：電子學基礎及應用\n\n第14週：信號調整器設計\n\n第15週：地震感測器原理\n\n第16週：地磁感測器原理\n\n第17週：地電阻儀原理\n\n第18週：期末考",
+  "books": "Reference Books:\n1.電路學(第十二版)(Irwin 12/e) 陳進祥譯2023 年12 版 滄海書局出版\n(Engineering Circuit Analysis, International Adaptation, 12th Edition. J. David Irwin, R. Mark Nelms)\n2. a. s. sedra, and k. c. smith, microelectronic circuits, 5th ed., chapter 6-9, oxford, 2004.",
+  "teaching_method": "講授",
+  "grading_policy": "以教師上課公告為主",
+  "distribution_conditions": []
+}

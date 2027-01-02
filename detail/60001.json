@@ -1,0 +1,14 @@
+{
+  "serial_no": "60001",
+  "objectives": "Understanding solid earth geophysics",
+  "content": "1\tScience of Measurements/Observation\n2\tRecorded Signal and its properties\n3\tSeismic Reflection/Transmission Coef., Fermat principle; Lagrangian and Hamiltonian Dynamics\n4\tSeismic simulation on wave propagation theory I - Ray approach\n5\tSeismic simulation on wave propagation theory II - Wave approach\n6\tComputational seismology, variation method\n\n\"Seismology, Reflection Seismology, Exploration Seismology, Waves in Heterogeneous Media, Scattering and Attenuation, Seismic Modeling, Seismic Imaging and Inversion, Rock Physics, AVO and Wave Field Transformations, History of the Earth, Present-day Earth Structures, Temperature and Heat, Mantle Convection, Lithosphere Deformation, Gravity, Magmatism\"",
+  "books": "\"The Solid Earth: An Introduction to Global Geophysics, by C. M. R. Fowler\nAn Introduction to Seismology, Earthquakes, and Earth Structure, by S. Stein and M. Wysession\"",
+  "teaching_method": "講授",
+  "grading_policy": "\"Homework 60%\nMid-term 20%\nFinal 20%\"",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限博士班。學院:限地球科學學院。系所:限地球系統科學國際研究生博士學位學程。"
+    }
+  ]
+}

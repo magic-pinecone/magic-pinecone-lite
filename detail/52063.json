@@ -1,0 +1,14 @@
+{
+  "serial_no": "52063",
+  "objectives": "To learn to principle of various system attacks and the approaches to protect a system against these attacks.",
+  "content": "“Scanning\nEnumeration\nPort-Scanning\nOS fingerprinting.\nHacking Unix\nBuffer Overflow Attacks/Return Into Libc Attacks\nInternet Worm\nFormat String Attacks\nInput Validation Attacks\nInteger Overflow and Integer Sign Attacks\nTCP session Hijackng\nDenial of Service Attacks/Distributed DoS\nMalware: Virus, Trojan Horse, Spyware, Rootkit, Dialer, Key logger\nCross Site Script (XSS)\nSQL Injection“",
+  "books": "Lectrue Slides",
+  "teaching_method": "講授",
+  "grading_policy": "Midterm 25％\nFinal 40％\nAssignment 30％\nAttendance: 5％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系碩士在職專班。"
+    }
+  ]
+}

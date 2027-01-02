@@ -1,0 +1,22 @@
+{
+  "serial_no": "24021",
+  "objectives": "文獻與專題報告",
+  "content": "1. Introduction2. Seminar-13. Seminar-24. Seminar-35. Seminar-46. Seminar-57. Seminar-68. midterm 9. Seminar-710. Seminar-811. Seminar-912. Seminar-1013. Seminar-1114. Seminar-1215. Seminar-1316. Seminar-1417. self-learning-118. self-learning-2",
+  "books": "根據同學自選文獻",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "出席20％問題20％報告+回答80％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限生命科學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限理學院學士班。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限雙主修-生命科學系。"
+    }
+  ]
+}

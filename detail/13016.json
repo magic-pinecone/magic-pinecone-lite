@@ -1,0 +1,18 @@
+{
+  "serial_no": "13016",
+  "objectives": "持續提升同學法文能力以及對文本的分析能力。",
+  "content": "課程內容主要聚焦於十九世紀和二十世紀法國文學，尤其是短篇小說。",
+  "books": "Aymé, Marcel. Nouvelles complètes. Paris: Gallimard, 2002.\nDaudet, Alphonse. Lettres de mon moulin. Paris: LGF, 1972.\nMaupassant, Guy de. Mademoiselle Fifi. Paris: LGF, 1979.\nPerec, Georges. Voyages d’hiver. Paris: Seuil, 1993.",
+  "teaching_method": "講授\n\n個別指導",
+  "grading_policy": "1.出席率，課堂表現。\n2.平時測驗，期中考，期末考。",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限法國語文學系。年級:限二年級。學號:限雙號。指定課程:必須先修FR1023、先修FR1024。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限領域專長-法語文學。"
+    }
+  ]
+}

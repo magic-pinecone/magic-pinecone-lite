@@ -1,0 +1,18 @@
+{
+  "serial_no": "23028",
+  "objectives": "立體化學  合成化學",
+  "content": "Pericyclic reactions\nSynthesis of carbon chains;\nFunctional groups transformation;\nHeterocycles;\nStereochemistry;\nStereoselective synthesis\nFormation of Carbon-Carbon pi bonds",
+  "books": "1)Organic Synthesis by Michael B. Smith\n2) Stereoselectivity in Organic Synthesis\nby Garry Procter\n3) Asymmetric Synthesis\nby Garry Procter\n4) Organic Synthesis by J.-H. Fuhrhop and G. Li",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "期中考佔50％\n小考 報告 50％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學學系碩士班、化學學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學學系。年級:限三年級、四年級、延修生。"
+    }
+  ]
+}

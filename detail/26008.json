@@ -1,0 +1,14 @@
+{
+  "serial_no": "26008",
+  "objectives": "搭配基礎電學II所學的內容, 透過實驗操作來驗證所學的原理, 並使學生熟悉各種量測儀器的操作, 訓練未來工作或研究上的基礎能力.",
+  "content": "Exp.1 BJT放大器特性量測\nExp.2 放大器頻率響應\nExp.3 電流鏡及其應用\nExp.4 串接及疊接放大器特性量測\nExp.5 基礎邏輯閘及其應用\nExp.6 解碼器、加法器及乘法器\nExp.7 Flip-flop電路及其應用\nExp.8 差動放大器特性量測\nExp.9 回授電路及其應用",
+  "books": "NA",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "預報(30％)\n結報(35％)\n電路專題(35％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限光電科學與工程學系。年級:限二年級。"
+    }
+  ]
+}

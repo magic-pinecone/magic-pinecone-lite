@@ -1,0 +1,14 @@
+{
+  "serial_no": "26033",
+  "objectives": "介紹同步輻射光源的產生的原理、同步輻射光源在科學上的應用、機器學習與深度學習結合VB.NET及Python進行二維影像處理",
+  "content": "“1. 國家同步輻射設施簡介\n2.  同步輻射光束線與實驗站架構\n3.  同步輻射投影式與傳透式 X 光顯微術\n4.  同步輻射奈米穿透式 X 光顯微術（Nano-TXM）與應用\n5. 同步輻射同調X光散射技術與應用\n6. VB.NET介紹\n7. VB.NET 二維紅外高光譜影像處理（I）：資料結構與基礎處理\n8. VB.NET 二維紅外高光譜影像處理（II）：影像與光譜特徵分析\n9. VB.NET 二維紅外高光譜影像處理（III）：實驗流程整合與視覺化\n10.  Python 進行同步輻射 X 光三維斷層重建技術（I）：基礎理論\n11.  Python 進行同步輻射 X 光三維斷層重建技術（II）：影像品質優化\n12.Python 進行同步輻射 X 光三維斷層重建技術（III）：高通量與自動化\n13. 機器學習於同步輻射光譜與影像分析之基礎\n14. 機器學習結合 VB.NET 與 Python 的三維顯微影像分析（I）\n15. 機器學習結合 VB.NET 與 Python 的三維顯微影像分析（II）\n16. 模型評估、泛化與可解釋性：同步輻射光譜/影像之特徵重要性與誤差分析",
+  "books": "“Chemical application of Synchrotron Radiation edited by T.K. Sham, World Scientific (2002)“\n\"精通機器學習使用Scikit-Learn, Keras 與 TensorFlow\"",
+  "teaching_method": "講授\n研討\n\n個別指導",
+  "grading_policy": "每個專題會均有一次作業考(100％)",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限光電科學與工程學系碩士班、光電科學與工程學系半導體光電科技碩士班、光電科學與工程學系碩士在職專班、光電科學與工程學系博士班、光電博士學位學程(台灣聯合大學系統)、光電科學與工程學系光電產業碩士專班。"
+    }
+  ]
+}

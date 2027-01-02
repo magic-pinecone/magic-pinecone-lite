@@ -1,0 +1,18 @@
+{
+  "serial_no": "52051",
+  "objectives": "培養學生智慧型學習系統相關的理論與設計原則",
+  "content": "1. The role and function of theories in AIED\n2. Theories of metacognition and pedagogy applied to AIED systems\n3. Theories of affect, meta-affect, and affective pedagogy\n4, Student modeling in open-ended learning environments\n5. Deeper learning through interactions with students in natural language\n6. Artificial intelligence techniques for supporting face-to-face and online collaborative learning\n7. Theory-driven design of AIED systems for enhanced interaction and problem-solving",
+  "books": "Handbook of Artificial Intelligence in Education\nElgar Handbooks in Education",
+  "teaching_method": "講授\n研討\n\n其他",
+  "grading_policy": "50%\n結合AIED 研討會相關論文，搭配授課內容",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限資訊工程學系碩士班、資訊工程學系軟體工程碩士班、資訊工程學系AI碩士班、資訊工程學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限資訊工程學系。年級:限三年級、四年級。"
+    }
+  ]
+}

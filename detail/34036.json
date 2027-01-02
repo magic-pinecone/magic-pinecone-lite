@@ -1,0 +1,18 @@
+{
+  "serial_no": "34036",
+  "objectives": "本課程主要講解高分子的基本物理特性，內容包括：\n(1)高分子鏈構形統計力學\n(2)高分子溶液熱力學\n(3)高分子玻璃轉化現象\n(4)高分子結晶形態學\n(5)高分子結晶熱力學與動力學\n(6)高分子黏彈性",
+  "content": "(1)高分子鏈構形統計力學\n(2)高分子溶液熱力學\n(3)高分子玻璃轉化現象\n(4)高分子結晶形態學\n(5)高分子結晶熱力學與動力學\n(6)高分子黏彈性",
+  "books": "1.高分子物理講義 (Lecture notes)\n2. Bower D. I., “An introduction of Polymer Physics“ Cambridge University Press, 2002.\n3. M. Rubintein Grand R. H. Colby, Polymer Physics, Oxford.\n\n參考書籍(References)\n1. G Strobl, The Physics of Polymer\n2. Sperling, Introduction to Physical Polymer Science",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "Oral presentation: 50％\nFinal exam: 50％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系碩士班、化學工程與材料工程學系博士班、化學工程與材料工程學系工學博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學工程與材料工程學系。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "serial_no": "51055",
+  "objectives": "培養學生ARM CPU的基本知識，與訓練其相關的SOC系統的設計流程，並配合相關的SOC系統設計的實驗。",
+  "content": "\"◎SOC Overview\n1. Overview of SOC Design\n2. ARM architecture\n3. ARM-based SOC and development tools\n\n◎Code Development and Debugging\n4. Compiler/Assembler and Linker\n5. ARM/Thumb Code interworking\n6. Debugging of single-step and breakpoint\n7. Instruction simulator (ARMulator)\n◎Core Peripherals and On-Chip OS\n8. Software modeling for interrupt controller\n9. counter/timer, reset, and pause controller\n10. AHB, APB, bus bridge, arbiter, and VCI interface\n◎ASIC logic and Standard I/O\n11. Acceleration building blocks\n12. FPGA designs and design reuse\n13. Architecture for generator/configuration\n14. GPIO, UART, USB, 1394, keyboard, mouse\n◎JTAG and multi-ICE\n15. Test access\n16. System debugging\"",
+  "books": "教科書：Handout & Manual",
+  "teaching_method": "講授\n\n實習/實驗",
+  "grading_policy": "Homework & Class Participation 40%\nMidterm exam 20%\nTerm Project and Presentation 40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系博士班、電機工程學系碩士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限電機工程學系。年級:限四年級。"
+    }
+  ]
+}

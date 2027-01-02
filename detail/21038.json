@@ -1,0 +1,14 @@
+{
+  "serial_no": "21038",
+  "objectives": "讓學生認識組合學及其應用",
+  "content": "1. 完美配對\n2. 部分有序集\n3. 排列生成\n4. 基本圖論\n5. 網絡流\n6. 聯通度",
+  "books": "參考書：Richard A. Brualdi. Introductory Combinatorics, 5th edition. 滄海圖書出版",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "課堂參與50%\n考試50%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限數學系。年級:限三年級、四年級。"
+    }
+  ]
+}

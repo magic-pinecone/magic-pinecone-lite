@@ -1,0 +1,14 @@
+{
+  "serial_no": "33077",
+  "objectives": "1.掌握金屬在成形過程中之塑性變形行為與理論模型。\n2.建立材料從凝固階段至成形歷程中微結構演變與機械性質的整合性理解。\n3.引導學生思考金屬成形過程對於結構可靠性、特別是疲勞行為與損傷機制的潛在影響。\n4.培養系統性分析製程設計、材料特性與性能關聯的能力。",
+  "content": "一：材料變形理論 Fundamentals of Metal Deformation\n1.應力–應變行為與塑性理論（Yield criteria, Flow rules）\n2.等向與動態硬化、熱–機耦合變形特徵\n3.成形能耗與損傷初始機制\n二：成形製程與流動行為 Forming Processes and Flow Mechanics\n1.鍛造、擠製、軋製與拉深等典型製程\n2.板材成形行為、成形極限與潤滑控制\n3.有限元素模擬於成形分析之應用（如 DEFORM、Abaqus）\n三：凝固結構與成形效應 Solidification and Its Forming Implications\n1.初始鑄態結構（枝狀晶、縮孔、偏析）對後續成形的影響\n2.凝固速率與晶粒細化技術簡介\n3.熱處理與再結晶在成形行為與疲勞壽命間之橋接\n四：成形誘發損傷與疲勞行為 Damage and Fatigue in Formed Metals\n1.殘留應力與成形歷史在疲勞壽命中的角色\n2.微結構演化與裂縫萌生機構\n3.應力集中區與加工硬化導致的疲勞風險評估\n五：專題與應用整合 Projects and Applications\n1.成形與疲勞跨領域主題研究\n2.工業實例與製程優化分析\n3.學術文獻導讀與評論技巧（涵蓋 Int. J. of Material Forming, Int. J. of Fatigue, CIRP Annals）",
+  "books": "指定用書 Required Textbook\n1.W. F. Hosford, Mechanical Behavior of Materials\n2.Altan, T. et al., Metal Forming: Fundamentals and Applications\n補充資料 Supplementary References\n1.R. Mehrabian et al., Solidification Processing\n2.ASM Handbook Vol. 14A: Metal Casting, Vol. 14B: Forming and Forging\n3.Kobayashi, S. et al., Metal Forming and the Finite-Element Method\n4.Selected journal articles",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "出席與參與 Attendance & Participation\t20%\n期中專題報告 Midterm Project\t40%\n期末專題報告 Final Project (Report + Oral)\t40%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "學制:限碩士在職專班。學院:限工學院。系所:限機械工程學系碩士在職專班。"
+    }
+  ]
+}

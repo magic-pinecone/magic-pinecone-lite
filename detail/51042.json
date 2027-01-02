@@ -1,0 +1,22 @@
+{
+  "serial_no": "51042",
+  "objectives": "智慧系統組書報討論",
+  "content": "智慧系統組書報討論",
+  "books": "NA",
+  "teaching_method": "其他",
+  "grading_policy": "NA",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系碩士班。年級:限一年級、二年級。"
+    },
+    {
+      "priority": 1,
+      "rule": "系所:限電機工程學系博士班、電機工程學系產業博士班。年級:限一年級、二年級、三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限電機工程學系碩士班、電機工程學系博士班、電機工程學系產業博士班。"
+    }
+  ]
+}

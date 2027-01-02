@@ -1,0 +1,18 @@
+{
+  "serial_no": "08006",
+  "objectives": "帶領同學探討各式天氣、氣候議題，將強其與日常生活的連結，並將所學推廣至日常生活中。",
+  "content": "氣候議題探討\n\n演講邀請",
+  "books": "無",
+  "teaching_method": "講授\n研討",
+  "grading_policy": "30％ 出席\n70％ 期末成果",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限大氣科學學系。年級:限一年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限大氣科學學系。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "serial_no": "34024",
+  "objectives": "This course is to help students to understand the basic concept of polymeric material.",
+  "content": "1. Introduction of Polymer Science\n2. Polymer Chain Conformation\n3. Molecular Weight and Size\n4. Phase Seperation\n5. Amorphous and Crystal Phase",
+  "books": "1. William D. Callister Jr., David G. Rethwisch, Materials Science and Engineering: An Introduction, 10th Edition, John Wiley＆ Sons Ltd. 2. Ian W. Hamley, Introduction to Soft Matter Revised Edition, Synthetic and Biological Seld-Assembling Materials, John Wiley＆ Sons Ltd.",
+  "teaching_method": "講授",
+  "grading_policy": "Midterm Exam: 40％\nFinal Presentation: 40％\nTerm paper: 20%",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。"
+    }
+  ]
+}

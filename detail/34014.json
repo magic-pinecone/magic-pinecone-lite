@@ -1,0 +1,22 @@
+{
+  "serial_no": "34014",
+  "objectives": "The course aims to introduce the fundamental physical principles of the mass transfer and the unit operations of chemical engineering based on the transport phenomenon.",
+  "content": "1. Principles of Diffusion and Mass Transfer between Phases\n2. Gas Absorption\n3. Equilibrium-Stage Operations\n4. Distillation\n5. Adsorption and Fixed-Bed Separations\n6. Membrane Separation Processes",
+  "books": "Unit Operations of Chemical Engineering, 7th Edition by W. L. McCabe et. al., McGraw-Hill, ISBN 0071247106.",
+  "teaching_method": "講授",
+  "grading_policy": "In-class quiz 11％; homework 3％; midterm 43％; final 43％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系。年級:限三年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學工程與材料工程學系。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限工學院學士班。"
+    }
+  ]
+}

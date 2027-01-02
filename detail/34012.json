@@ -1,0 +1,22 @@
+{
+  "serial_no": "34012",
+  "objectives": "本課程旨在介紹觸媒的基本概念與應用，幫助學生深入理解催化原理、觸媒種類以及工業上的應用，並學習觸媒材料的製備方法和分析技術，例如X射線繞射儀、X射線光電子能譜、掃描與穿隧式電子顯微鏡、和原子力顯微鏡等。",
+  "content": "1\t催化的基本原理\n1.1\t觸媒的關鍵角色\n1.2\t觸媒研究的歷史\n1.3\t觸媒的工業應用\n1.4\t觸媒性能指標：活性、選擇性和穩定性\n1.5\t觸媒的分類\n2\t觸媒結構與異相催化的步驟\n2.1\t異相觸媒的一般結構\n2.2\t異相催化中的各個步驟\n2.3\t同相催化與異相催化中各個步驟的比較\n3\t異相催化的機制\n3.1\t吸附的基本原理\n3.2\t物理吸附與化學吸附\n3.3\tLangmuir 吸附模型及其他化學吸附模型\n3.4\t氣相中異相催化反應的機制\n4\t異相催化的概念\n4.1\t立體效應\n4.2\t電子效應——d帶模型\n4.3\t金屬催化劑\n4.4\t雙金屬催化劑\n4.5\t單原子催化劑\n5\t觸媒合成：方法與策略\n5.1\t浸漬法\n5.2\t沉澱法\n5.3\t金屬離子還原\n5.4\t吸附劑誘導的表面分離法\n5.5\t溶熱法\n5.6\t物理氣相沉積——濺射與蒸發\n6\t觸媒材料分析\n6.1\tX光繞射\n6.2\tX射線光電子能譜\n6.3\t穿隧式電子顯微鏡與掃描式電子顯微鏡\n6.4\t原子力顯微鏡\n6.5\t案例研究\n7\t專題：二氧化碳還原\n8\t專題：費托合成",
+  "books": "Concepts of Modern Catalysis and Kinetics, I. Chorkendorff, J.W. Niemantsverdriet, Wiley-VCH (2003).\nIndustrial Catalysis: A Practical Approach, Jens Hagen, Wiley (2005).\nElements of Chemical Reaction Engineering, , 5th Edition., H. Scott Fogler (2016).\nFundamental Concepts in Heterogeneous Catalysis, Jens K. Nørskov, Felix Studt, Frank Abild-Pedersen, Thomas Bligaard, Wiley (2014).",
+  "teaching_method": "講授",
+  "grading_policy": "課堂出席: 10％\n期中考:30％\n期末口頭報告: 30％\n期末書面報告:30％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學工程與材料工程學系。年級:限三年級、四年級。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學工程與材料工程學系。"
+    },
+    {
+      "priority": 3,
+      "rule": "系所:限非化學工程與材料工程學系。"
+    }
+  ]
+}

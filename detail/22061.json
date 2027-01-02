@@ -1,0 +1,9 @@
+{
+  "serial_no": "22061",
+  "objectives": "To understand the theoretical foundation of quantum computation and quantum information.",
+  "content": "Lecture schedule:\nLecture 1: Quantum Mechanics: The Essentials\nLecture 2: Composite Systems and Quantum Entanglement\nLecture 3: Bell Inequalities and Quantum Communication\nLecture 4: Density Matrices I\nLecture 5: Density Matrices II and Quantum Entanglement Revisited\nLecture 6: Open Quantum Systems I\nLecture 7: Open Quantum Systems II\nLecture 8: Open Quantum Systems III: Examples\nLecture 9: Generalized Measurement\nLecture 10: Quantum Algorithms I\nLecture 11: Quantum Algorithms II\nLecture 12: Quantum Algorithms III\nLecture 13: Quantum Error Correction\nLecture 14: Adiabatic Quantum Computation and Quantum Simulation\n\nPrerequisites: Undergraduate Quantum Physics is required. Graduate Quantum Mechanics I may be helpful. Graduate Quantum Mechanics II is not a prerequisite.",
+  "books": "TBA.",
+  "teaching_method": "講授",
+  "grading_policy": "TBA.",
+  "distribution_conditions": []
+}

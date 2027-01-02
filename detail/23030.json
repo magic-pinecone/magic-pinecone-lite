@@ -1,0 +1,18 @@
+{
+  "serial_no": "23030",
+  "objectives": "讓學生學習基本分子光譜學理論並了解在實際研究問題上的應用",
+  "content": "本課程將介紹分子光譜學之基本理論與實驗方法主要內容:\n1. 轉動光譜、振動光譜及電子光譜之基本量子模型\n2. 各種光譜中的選擇律(Selection Rules)\n3. 對稱性(Group Theory)在光譜學中的應用\n4. 現代光譜學實驗方法",
+  "books": "“建議參考書目:\n1. P. F. Bernath, “Spectra of Atoms and Molecules“\n2. F. A. Cotton, “Chemical Applications of Group Theory“\n3. J. D. Graybeal, “Molecular Spectroscopy“\n4. G. Herzberg, “Molecular Spectra and Molecular Structure“, Vol. I, II, and III“",
+  "teaching_method": "講授",
+  "grading_policy": "期中考  40％\n期末考  50％\n學習精神(出席)  10％",
+  "distribution_conditions": [
+    {
+      "priority": 1,
+      "rule": "系所:限化學學系碩士班、化學學系博士班。"
+    },
+    {
+      "priority": 2,
+      "rule": "系所:限化學學系。年級:限四年級、延修生。"
+    }
+  ]
+}
